@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-11-28T14:20:45.279033+00:00",
-  "latest_generated_at": "2026-11-28T14:20:34.477998+00:00",
+  "generated_at": "2026-11-29T14:23:59.491523+00:00",
+  "latest_generated_at": "2026-11-29T14:23:47.183280+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 17,
+    "grants-opportunities": 20,
     "research-papers": 36,
-    "planning-infrastructure": 20,
-    "ireland-catchment-practice": 19,
-    "waterbody-evidence-alerts": 23
+    "planning-infrastructure": 21,
+    "ireland-catchment-practice": 11,
+    "waterbody-evidence-alerts": 27
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 35
+      "count": 37
+    },
+    {
+      "pressure": "planning / infrastructure",
+      "count": 33
     },
     {
       "pressure": "policy / governance",
-      "count": 32
+      "count": 31
     },
     {
       "pressure": "NbS / restoration",
       "count": 31
-    },
-    {
-      "pressure": "planning / infrastructure",
-      "count": 29
     },
     {
       "pressure": "citizen science / monitoring",
@@ -36,12 +36,12 @@
       "count": 25
     },
     {
-      "pressure": "agricultural runoff",
-      "count": 22
+      "pressure": "funding / grant",
+      "count": 23
     },
     {
-      "pressure": "funding / grant",
-      "count": 19
+      "pressure": "agricultural runoff",
+      "count": 20
     },
     {
       "pressure": "nutrients",
@@ -49,15 +49,15 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 10
-    },
-    {
-      "pressure": "general catchment signal",
-      "count": 5
+      "count": 6
     },
     {
       "pressure": "sediment / hydromorphology",
       "count": 4
+    },
+    {
+      "pressure": "research evidence",
+      "count": 3
     }
   ],
   "items": [
@@ -70,7 +70,7 @@
       "published": "2026-10-29",
       "score": 97,
       "practical_score": 130.0,
-      "freshness_label": "30 days old",
+      "freshness_label": "31 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -87,32 +87,36 @@
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
     },
     {
-      "id": "eacb66a6299c9e28",
-      "title": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZrVlZDRndycFNvWVlfZThjWkM1TUtOOGZ4RUNYeTc4TzRGeFpMZmZjcWtBXy0wb1VPUDQ5dG1Ea3hnQVlXTVlDWEY3d21ZeTRNN3hJbTdFc2gwWTFyX2xhVzR1VC1tMDFiS3RxeG9BWWZNb1NyUThUNW1LTGQyVXFBU0REMW9kZHR4X1VfYVB2eUIydkFDSzdmb29OYUF3aWFzZjdKWnFLZ1RaRm1YVlJleFVUYXJTUUhBUlEydDZxVE9oQ0F5aDE2dmI0M0FpZzFpRTJ1ZTk3UHRRWXRR?oc=5",
+      "id": "5a44b9fad9f13f70",
+      "title": "Connecting a local community to their river in Co Tyrone - Department of Agriculture, Environment and Rural Affairs",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFNxRVdlMG1CWV9feVY2YXBvUng4dHJjMVdjM2ttVXFQUXdhQjRWa2oyUWlPYWNkYmtZaEVEbDE1WHM1dElVVThLbVQ2UTRRU3JYV3RSZ05IWXk5dks4d2Q1OXFkUHNUSF9OSTlYbU5odnhlTDBuZWdOQnJZQ1Z3aVlXY3dwcEEyWUNINXpB?oc=5",
       "section": "waterbody-evidence-alerts",
-      "source_name": "Google News: Meath Louth Fingal catchment signals",
-      "published": "2026-09-22",
-      "score": 97,
-      "practical_score": 137.0,
-      "freshness_label": "67 days old",
+      "source_name": "Google News: water and biodiversity grants Ireland",
+      "published": "2026-09-21",
+      "score": 76,
+      "practical_score": 130.0,
+      "freshness_label": "69 days old",
       "pressure_categories": [
-        "incident / alert"
+        "agricultural runoff",
+        "habitat / biodiversity",
+        "funding / grant",
+        "policy / governance"
       ],
       "local_relevance": {
-        "score": 90,
-        "label": "High local relevance",
+        "score": 10,
+        "label": "Ireland-wide relevance",
         "matched_terms": [
-          "Ireland",
-          "fingal",
-          "louth",
-          "louth county council",
-          "meath"
+          "Ireland"
         ]
       },
-      "opportunity_fit": null,
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 95,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      },
       "research_use_type": null,
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+      "action_relevance": "Funding signal for the Trust: check whether this can support agricultural runoff, habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions."
     },
     {
       "id": "b0251d564a177c36",
@@ -123,7 +127,7 @@
       "published": "2026-09-29",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "60 days old",
+      "freshness_label": "61 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -153,7 +157,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "4 days old",
+      "freshness_label": "5 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
