@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:00:18.792726+00:00",
+  "generated_at": "2026-12-03T05:15:53.810800+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -49,7 +49,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "7 days old",
+      "freshness_label": "9 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -88,7 +88,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "12 days old",
+      "freshness_label": "14 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -106,6 +106,35 @@
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
+    },
+    {
+      "id": "5dd62ba826a7c1b1",
+      "title": "Inland Fisheries Ireland commits more than €1m to river restoration in 2027 - Water Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0xOSy1zY3djbWU3YlJqQjlIckpVUlkydmZudzBHc2lVODRYWFhNMk9ZTlFkVmdoTXJiSDA3VFZFdmFJcTJnSVRDbkMwOEh1aXE5NEhRcHBJWk9rRmt0Ty1SX2MxOTNvd2RrMnZtMGQtWkppMXNBclh4eVFVVTdoU2hfcmYzdl9ER2p4b2ZHWC1RTGlnWldHR01GSkoxODM5Y1RtQzEyb3hvSkV3bGtBdzdYcG9IbGZqWnhV?oc=5",
+      "summary": "Inland Fisheries Ireland commits more than €1m to river restoration in 2027 Water Magazine",
+      "published": "2026-11-11",
+      "source_id": "google-news-nbs-water-ireland",
+      "source_name": "Google News: Ireland water NbS",
+      "publisher": "Google News: Ireland water NbS",
+      "section": "ireland-catchment-practice",
+      "theme": "river-restoration",
+      "tags": [
+        "river-restoration"
+      ],
+      "score": 100,
+      "freshness_status": "fresh",
+      "freshness_label": "22 days old",
+      "pressure_categories": [
+        "NbS / restoration"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
     },
     {
       "id": "43b0c4caaea28a32",
@@ -143,6 +172,48 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, citizen science / monitoring, habitat / biodiversity."
     },
     {
+      "id": "b87558ef7a1709f1",
+      "title": "Julianstown Traffic Relief Scheme backed after HGV vote, residents say - Drogheda Life",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzNEZjUEJIekhhTWJFUXVQMTRMQ0tFYTgtNXpIUjc1aEJveVUtS3ppeDQzSHpjMHozM2ExTjdPalR5YzhKa3hyY21EQzA4U1Y3NmVBZGFSeXBGLU9MVExwYmM0RzFuX3A2THZqeE50OVV0dl9LeTlj?oc=5",
+      "summary": "Julianstown Traffic Relief Scheme backed after HGV vote, residents say Drogheda Life",
+      "published": "2026-10-13",
+      "source_id": "google-news-east-meath-planning-infrastructure",
+      "source_name": "Google News: East Meath planning and infrastructure",
+      "publisher": "Google News: East Meath planning and infrastructure",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 100,
+      "freshness_status": "fresh",
+      "freshness_label": "51 days old",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "delvin",
+          "east meath",
+          "julianstown",
+          "julianstown traffic relief scheme",
+          "meath",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
       "id": "b0251d564a177c36",
       "title": "Julianstown Traffic Relief Scheme at heart of new residents’ group - Drogheda Life",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVZlVGFaTVRSTGZEemFob1E3ZkRCQ2NuaXU0M2ktdW5rR1lCWU1QWFBZYzJ1N3JCV2w4dTRRdVlidmFvaDVBVkNGVjNTSlk5QTNPanlzM3Z6dU5GMjdxSm9QSjlZTF9sWmxoanNKTEZiVEZZLWEweE9KZHRIWWJrVEc0Rm1oQQ?oc=5",
@@ -159,7 +230,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "63 days old",
+      "freshness_label": "65 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -201,7 +272,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "63 days old",
+      "freshness_label": "65 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -237,7 +308,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "66 days old",
+      "freshness_label": "68 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -279,7 +350,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "76 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -315,7 +386,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "78 days old",
+      "freshness_label": "80 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -335,9 +406,9 @@
     },
     {
       "id": "64ce489e9a7ee108",
-      "title": "Julianstown Traffic Relief Scheme: Wider review urged - Drogheda Life",
+      "title": "Julianstown meeting calls for wider review before traffic relief route is chosen - Drogheda Life",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zZVJNWFRKMkhDQ1FHR2RONGxBbFdybUE5RWt3VGgxZnFiWVBqSW9ncWRKQzl2akplTkFBa3E1ZlY3bHdFc2laTHdlZ1BEQW9kNFR1bk9NS1l0ODB4VTNQM0NPdUwtRlA1eXRfN3VrSWZMeEhHUnR3RTFjZmM?oc=5",
-      "summary": "Julianstown Traffic Relief Scheme: Wider review urged Drogheda Life",
+      "summary": "Julianstown meeting calls for wider review before traffic relief route is chosen Drogheda Life",
       "published": "2026-09-07",
       "source_id": "google-news-julianstown-traffic-relief",
       "source_name": "Google News: Julianstown Traffic Relief Scheme",
@@ -350,7 +421,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "85 days old",
+      "freshness_label": "87 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -390,7 +461,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "91 days old · background",
+      "freshness_label": "93 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -431,7 +502,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "105 days old · background",
+      "freshness_label": "107 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -462,9 +533,9 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbmtFMHZrWDA3dUFNS2lha2JLeTN5X2VoeGtYM3c1MzRLYmE3b0pZbGVNWE9ZNGhiNVQ4T29VWnBhbkNzN3VtRkk0MzVONnJ6NWNsblA0a1haVVpoSmNvTmhqTW1RejZyeWZtR3dxUWR2TFM5V3k3Y2FnVDE1WGVqU29SbWNpblBXMXBqbTM5dUV5Y0tiQ0hxNFZvVkMzRWtIU1lrdl9wVXJ4NGZJbS1Od0ZUeE93LTRNTlBSeEV2bWNtUnNpWnhuUE4zQmg?oc=5",
       "summary": "'No to another bypass' ... Julianstown residents want all Traffic Relief Scheme options explored Meath Chronicle",
       "published": "2026-08-03",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
       "section": "planning-infrastructure",
       "theme": "planning-infrastructure",
       "tags": [
@@ -473,7 +544,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "120 days old · background",
+      "freshness_label": "122 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -482,14 +553,20 @@
         "label": "High local relevance",
         "matched_terms": [
           "delvin",
-          "east meath",
           "julianstown",
+          "julianstown traffic relief scheme",
           "meath",
           "nanny",
           "nanny-delvin"
         ]
       },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
     },
     {
       "id": "7fd9e1e6fe6d8ae7",
@@ -508,49 +585,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "126 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "east meath",
-          "julianstown",
-          "meath",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
-      }
-    },
-    {
-      "id": "c4ededa33daaed89",
-      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
-      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
-      "published": "2026-07-21",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "133 days old · background",
+      "freshness_label": "128 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -592,7 +627,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "166 days old · background",
+      "freshness_label": "168 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -669,7 +704,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "285 days old · background",
+      "freshness_label": "287 days old · background",
       "pressure_categories": [
         "funding / grant",
         "planning / infrastructure"
@@ -718,7 +753,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "286 days old · background",
+      "freshness_label": "288 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -783,10 +818,10 @@
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxObFRUaTl0MEdDRzdac2ZMUzdWYXRyRktEd3NjX3I0S0d6WDFfVHB5ZUdPS2pTTnZiNksxUXVuSFVWLThTZ3VfdEN5MG1mb3dNcjJSWTBYTXJfTVB6M0pXWUhXNGtMbEVnNnN1dFNrQjZ1dlVFaWptd3RPYXdtWnByTlRYMkJnNnpVRHMyUFdoMWVZVkxPVnJtdF9XMnlwekJ2eFJRZHY2eUlyS3B0N01feGEyYW5jS0FfVElGT1RoRm53ZDV2MzBBblVUY3RQX25KNzJkSjd2cW11MmtfWWRONjFrTlhOUDZMREtDTzJrUDV1aDFtdGxGZ3V2NktOb1ZaaXN4b05B?oc=5",
       "summary": "Wetland restoration can reduce nitrogen pollution and improve water quality in major European rivers European Commission",
       "published": "2025-08-19",
-      "source_id": "google-news-nbs-water-ireland",
-      "source_name": "Google News: Ireland water NbS",
-      "publisher": "Google News: Ireland water NbS",
-      "section": "ireland-catchment-practice",
+      "source_id": "google-news-estuary-lagoon-ireland",
+      "source_name": "Google News: Ireland estuaries and lagoons",
+      "publisher": "Google News: Ireland estuaries and lagoons",
+      "section": "waterbody-evidence-alerts",
       "theme": "water-quality",
       "tags": [
         "river-restoration",
@@ -795,7 +830,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "469 days old · background",
+      "freshness_label": "471 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -1215,11 +1250,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2020 · 80 citations · open access",
+      "freshness_label": "2020 · 81 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.1002/jeq2.20155",
-      "cited_by_count": 80,
+      "cited_by_count": 81,
       "openalex_id": "https://openalex.org/W3088387940",
       "pressure_categories": [
         "water quality",
@@ -2730,7 +2765,7 @@
       ],
       "score": 99,
       "freshness_status": "reference",
-      "freshness_label": "253 days old · background",
+      "freshness_label": "255 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2743,6 +2778,47 @@
           "julianstown",
           "julianstown traffic relief scheme",
           "meath",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
+      "id": "c4ededa33daaed89",
+      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
+      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
+      "published": "2026-07-21",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 98,
+      "freshness_status": "reference",
+      "freshness_label": "135 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "delvin",
+          "julianstown",
+          "julianstown traffic relief scheme",
           "nanny",
           "nanny-delvin"
         ]
@@ -2771,7 +2847,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "33 days old",
+      "freshness_label": "35 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2839,7 +2915,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "135 days old · background",
+      "freshness_label": "137 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2899,6 +2975,43 @@
       "research_use_type": "Monitoring method"
     },
     {
+      "id": "8a891ab0beb58335",
+      "title": "Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ?oc=5",
+      "summary": "Divided opinion on bypass options for Meath 'bottleneck' RTE.ie",
+      "published": "2026-11-20",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
+      "section": "planning-infrastructure",
+      "theme": "planning-infrastructure",
+      "tags": [
+        "planning-infrastructure"
+      ],
+      "score": 94,
+      "freshness_status": "fresh",
+      "freshness_label": "13 days old",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 96,
+        "label": "High local relevance",
+        "matched_terms": [
+          "julianstown",
+          "julianstown traffic relief scheme",
+          "meath"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
       "id": "7bb6b10fd0ff213f",
       "title": "Community groups in Longford invited to apply for funding to protect and improve local water quality - Longford Leader",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQlRaV2hMWHlYX2tsbmdQQ3pSZkVuMHlGYTFLbWpHNC1jQ2JDQkdOYzFfX3BfakJlV2ZtMmFuN2pmSVpnSjZGWTJhdXpoSXR0MlNDNXlxVTJXVTRkdWItbUxwdVIyQ3U4MFZxSjRlNXNGc3RDU0RvdjRQNld6bUJoRDVabHBYUVdJOGxHRlNMbEdTYXNPVXM2UlFfUDhJbGo0NlBDSVlKWmNXdlZYWjN3WndwZ18xSEl0cFZtV2ktSER6WHhMaHRUNUtLb1NrQ1FpdDUyczlVQThyWi1hTElNWHJhLU5OSFpHNlln?oc=5",
@@ -2915,7 +3028,7 @@
       ],
       "score": 93,
       "freshness_status": "fresh",
-      "freshness_label": "13 days old",
+      "freshness_label": "15 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -2951,7 +3064,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "355 days old · background",
+      "freshness_label": "357 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2986,7 +3099,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "481 days old · background",
+      "freshness_label": "483 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3021,7 +3134,7 @@
       ],
       "score": 92,
       "freshness_status": "fresh",
-      "freshness_label": "7 days old",
+      "freshness_label": "9 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3059,7 +3172,7 @@
       ],
       "score": 92,
       "freshness_status": "reference",
-      "freshness_label": "124 days old · background",
+      "freshness_label": "126 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3099,7 +3212,7 @@
       ],
       "score": 92,
       "freshness_status": "reference",
-      "freshness_label": "180 days old · background",
+      "freshness_label": "182 days old · background",
       "pressure_categories": [
         "river ecology",
         "funding / grant",
@@ -3174,7 +3287,7 @@
       ],
       "score": 91,
       "freshness_status": "reference",
-      "freshness_label": "132 days old · background",
+      "freshness_label": "134 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3185,41 +3298,6 @@
           "delvin",
           "east meath",
           "julianstown",
-          "meath",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
-    },
-    {
-      "id": "eb2788abced8f997",
-      "title": "East Meath Bridge Club - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRVJFZXhBZzFKTEpRbGw2RzlHQ29QeDJrQ2poUGpsblI2bU5yWHkxU2haUFZYQ2t5dXMzdWFfa3VtUXlPNm5mZEhYb21PYVV6b3ZQTEVFXzBSVlVMaGU1WEJ4VVRrR19rSEZfbzlMY1UyS204OUlhUVdhYmxlU0hiMDB3c2NXUjlSTy1JY2RvQ2JTcllfY0doRQ?oc=5",
-      "summary": "East Meath Bridge Club Irish Independent",
-      "published": "2011-01-19",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 90,
-      "freshness_status": "reference",
-      "freshness_label": "5795 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "east meath",
           "meath",
           "nanny",
           "nanny-delvin"
@@ -3243,7 +3321,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "59 days old",
+      "freshness_label": "61 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3275,7 +3353,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "73 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3322,6 +3400,42 @@
       }
     },
     {
+      "id": "bbaef8519f815e4a",
+      "title": "Calls for safer pedestrian access under Laytown railway bridge after ‘near miss’ - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdXhOZ0pLUW5BSVZXZTF2UDNKMGtGVU9HbEpuaXNRUW1rWU56blZDMnZRWm0yRVdCRkNpMTBibnU5eUpnNW56VlNKaXNHVG93WUdKX3ltcjY5M0h0a0h4VlJfb2tlaGNRN3puSTI0bXFROWFqMndvRndkYXBkdnpSZEJEMmctN1lMb1gxN3puUFRueGtUV3FndDJ4emttSTFpRUpYM1V6V2FMb3JfdmZiSlBGVEhMZkduVm1LS2ZmbHlER0tMeXVvWDY3ZU9uTnpBR3I3RE1RWFZueGRMOHkwSlJtSQ?oc=5",
+      "summary": "Calls for safer pedestrian access under Laytown railway bridge after ‘near miss’ Irish Independent",
+      "published": "2026-05-13",
+      "source_id": "google-news-east-meath-planning-infrastructure",
+      "source_name": "Google News: East Meath planning and infrastructure",
+      "publisher": "Google News: East Meath planning and infrastructure",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 88,
+      "freshness_status": "reference",
+      "freshness_label": "204 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "delvin",
+          "east meath",
+          "laytown",
+          "meath",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
+    },
+    {
       "id": "heritage-council-grants-watch",
       "title": "Heritage Council grants watch item",
       "url": "https://www.heritagecouncil.ie/funding",
@@ -3360,6 +3474,43 @@
       }
     },
     {
+      "id": "a48bc3bd36777dbd",
+      "title": "Calls for septic tank grants to be extended to Mayo holiday homes - The Mayo News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamhxWnNUQTJwMTVaUE14aW9ZaE1yRUxFS2VtS2JvbU5QQXB1MHlnYnFUa19ZbW1FVWt5ZXVFOTdVY1R1d3JjT1c0WnF6UXl3SkZUbTRIaXFfV0NIZnJ4bWp3UjFtT2o5VEU2SVpNYU9GTlZGT21FSW55VmhPekFzUjdqeTBxY0JsR3ZYSDUwV0VEd0ZqTUdKQ1BmODUzT01RdUV4Sg?oc=5",
+      "summary": "Calls for septic tank grants to be extended to Mayo holiday homes The Mayo News",
+      "published": "2026-11-13",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "septic-wastewater",
+        "grant"
+      ],
+      "score": 87,
+      "freshness_status": "fresh",
+      "freshness_label": "20 days old",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
       "id": "09e109d73c5e2985",
       "title": "Naul man angry over Delvin River pollution incidents - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWRRRmtVMWJkQTJNNHRSdUpFcExILVVYeUtENWdhbDRSVU9VRnotZFBEektIVWN2TnJDbW9JYUg3WUV3S1FFLTkzbDZfNUJxQmZJX25zN2MwZzVhMGZ3dUhyRERMZVVjcjdMTDJLampSQ3BYWFlzeEFoV3U0MUpROWEzQ0V6ZmkxSkFnb1IxZ3ZKWXc1TmptZjdFX3ZHNWFGNHBqSzc1dS1lYTcyS1Fj?oc=5",
@@ -3377,7 +3528,7 @@
       ],
       "score": 87,
       "freshness_status": "reference",
-      "freshness_label": "2362 days old · background",
+      "freshness_label": "2364 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -3411,7 +3562,7 @@
       ],
       "score": 86,
       "freshness_status": "reference",
-      "freshness_label": "196 days old · background",
+      "freshness_label": "198 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater"
       ],
@@ -3423,6 +3574,44 @@
         ]
       },
       "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
+    },
+    {
+      "id": "3ff82f0663e2a9ce",
+      "title": "Minister Muir announces £380,000 in funding to improve water quality in Northern Ireland - Water Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOU28wd01uanpRMk9kdmVzSGdBNERGaVFGWUdNZlc5ZXdKVU94RUgxSURKaXhONXVnSkN1bVYxUURSc0FBVy1DbEZuNnZQTjc5VVpuSlplcXFnYUJhYVloQW51MVFDMFBFUjhLZW1ERmlsSlY3bUxVLXA0MlMxc0wzN2tCZ2tIclo0eUwwMmtsbDR0UU1WaFNicmstamwzNG45bFllTHJZdWs4ay03UzBNc2hWNFBORnVucVdTYVVSWS05UWswdEZRdUN3?oc=5",
+      "summary": "Minister Muir announces £380,000 in funding to improve water quality in Northern Ireland Water Magazine",
+      "published": "2026-05-22",
+      "source_id": "google-news-nbs-water-ireland",
+      "source_name": "Google News: Ireland water NbS",
+      "publisher": "Google News: Ireland water NbS",
+      "section": "grants-opportunities",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "grant",
+        "planning-infrastructure"
+      ],
+      "score": 85,
+      "freshness_status": "reference",
+      "freshness_label": "195 days old · background",
+      "pressure_categories": [
+        "funding / grant",
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, planning / infrastructure, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
     },
     {
       "id": "ee2422d7ab141f0d",
@@ -3600,7 +3789,7 @@
       ],
       "score": 84,
       "freshness_status": "fresh",
-      "freshness_label": "13 days old",
+      "freshness_label": "15 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3617,46 +3806,6 @@
         "score": 35,
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "1dd78f74f9e40971",
-      "title": "McKee questions whether Julianstown bypass options will ease local traffic - Drogheda Life",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUjZWLXlUWTJxcUlGWXktQzN5NXV5QWtGMldEcHdQV2VkTWxURDVNOUpseWlPM0JFMTVaeUNGY0lDa0RQb3V6RFZIVFRNeW41LUxHQndOcDVsTjgwNzc2OUVubXpnSUw5dW1wOTdBckViUGE0YTY5M2E2cFFxdVJMdlhMY2hZMUdLd2w5dFVWSEhrMWdwTmtLaw?oc=5",
-      "summary": "McKee questions whether Julianstown bypass options will ease local traffic Drogheda Life",
-      "published": "2026-07-22",
-      "source_id": "google-news-julianstown-traffic-relief",
-      "source_name": "Google News: Julianstown Traffic Relief Scheme",
-      "publisher": "Google News: Julianstown Traffic Relief Scheme",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 84,
-      "freshness_status": "reference",
-      "freshness_label": "132 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "delvin",
-          "julianstown",
-          "julianstown traffic relief scheme",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
       }
     },
     {
@@ -3677,7 +3826,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "194 days old · background",
+      "freshness_label": "196 days old · background",
       "pressure_categories": [
         "agricultural runoff",
         "funding / grant",
@@ -3717,7 +3866,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "371 days old · background",
+      "freshness_label": "373 days old · background",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant"
@@ -3815,7 +3964,7 @@
       ],
       "score": 82,
       "freshness_status": "fresh",
-      "freshness_label": "19 days old",
+      "freshness_label": "21 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "planning / infrastructure"
@@ -3936,7 +4085,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "117 days old · background",
+      "freshness_label": "119 days old · background",
       "pressure_categories": [
         "invasive species",
         "habitat / biodiversity",
@@ -3993,6 +4142,43 @@
       }
     },
     {
+      "id": "0f201908378b2d37",
+      "title": "Frustration growing over lack of access to septic tank grants - Tuam Herald",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3hSOU5pdnZ5RnBHNlA3alhNLWdHWEdFSVpoQXdZcFNBRlZHcGprM25HTHZhalp6OV9MQmxXV2pNcF9LYXpKSXUyMGVtMVRqV0NFY2hNcVg5bTh0U0JPLVYzWG5XSm04NmlGbEdaUUYwLWFiMTVQZnhCNnRIaERiZWdGVjZBLUhpQk9GWGJPMlVsa2VvYjE3ZEtxa09QWi1i?oc=5",
+      "summary": "Frustration growing over lack of access to septic tank grants Tuam Herald",
+      "published": "2026-10-13",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "septic-wastewater",
+        "grant"
+      ],
+      "score": 79,
+      "freshness_status": "fresh",
+      "freshness_label": "51 days old",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
       "id": "71277a42e6a18e51",
       "title": "New citizen science project launched to help Mayo communities monitor rivers - The Mayo News",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE1DN01hajF2MmNkOE5NRjZONGpOT1VKRVhka19Id3gwdko4aG1BVWlLQW5jS0VWS0NHSE53UDA2Ty1XcGYxd0g2NGRaekpISE0ybkNjdTRjMmRydjB1a1lIQnAtcGlBeDBpSE8xcVlWNWxoZmlCMFZOOG5mdno4ZW5mX09RZmRyWlZZbF9wSGNxd3F4T2ZsS2xwM2ZnejhwWkVSbHV5NDl0aWRGTEU5WGg4WQ?oc=5",
@@ -4008,7 +4194,7 @@
       ],
       "score": 78,
       "freshness_status": "fresh",
-      "freshness_label": "65 days old",
+      "freshness_label": "67 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -4029,177 +4215,6 @@
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       },
       "research_use_type": "Monitoring method"
-    },
-    {
-      "id": "ce31c91be025b881",
-      "title": "Updated statement on fish kill at Lough Ramor, Co Cavan",
-      "url": "https://www.fisheriesireland.ie/news/media-releases/updated-statement-on-fish-kill-at-lough-ramor-co-cavan",
-      "summary": "Updated statement on fish kill at Lough Ramor, Co Cavan",
-      "published": null,
-      "source_id": "inland-fisheries-ireland",
-      "source_name": "Inland Fisheries Ireland",
-      "publisher": "Inland Fisheries Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "lake",
-      "tags": [
-        "lake",
-        "incident-alert"
-      ],
-      "score": 78,
-      "freshness_status": "reference",
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
-      "id": "115628dbe70505ad",
-      "title": "Nature Trail: Ireland strategically important for wintering wetland birds - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY29za2Y1WXpGTGV6LVFncGpXV0pNNEpwYnIwTjF0U0pmTzFIWWV4NUVNMXVwMjNMSk1PMDRseFJvbjRKTHFUMFRmY2o4eTBucUtvSl9RZ01MLXdIRHVJekN5N3gzMTlyaWVmWDV5dWU4RXZXSVBNaVdZTTIySmJkT0l0N0lQcjhWMUpiTUZHc3pRVXNpV2ttZDdZazh0OUc4cGw1aTgtLW50cFduRjNlWFZWRUFMbGdHQkNVTVpHT1NDSUZNMVBscWVBeDY3ZXFDVVk5aTR5dlNRX0pvRzRnVURn?oc=5",
-      "summary": "Nature Trail: Ireland strategically important for wintering wetland birds Irish Independent",
-      "published": "2025-11-15",
-      "source_id": "google-news-wetland-birds-ireland",
-      "source_name": "Google News: wetland and estuary birds Ireland",
-      "publisher": "Google News: wetland and estuary birds Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "wetland-nbs",
-      "tags": [
-        "wetland-nbs",
-        "birds-wetlands"
-      ],
-      "score": 77,
-      "freshness_status": "reference",
-      "freshness_label": "381 days old · background",
-      "pressure_categories": [
-        "birds / wetland ecology",
-        "habitat / biodiversity"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Ecology signal: bird and wetland indicators can help connect river, estuary, lagoon, saltmarsh, and habitat condition to visible biodiversity outcomes."
-    },
-    {
-      "id": "238561121bcf4e2a",
-      "title": "Minister rules out changes to grants for septic tanks - Agriland",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemxFWlp1Z1NMNmE3VmRuM1dzeUl6bnNnNFNiTEhqU2hPNlhTaWNxLUE2WVF4a2dROHZxd1lfZTZWMkp3OGZQa29sSmNsVmVJMU1GLXF1STR1SmVvMlZKM2VWVUI4Q0FBa1FwMXZiVjhhYV9MdWloWnhTUDYwcTVlX1prOFdQWTRDNVc5V3BqT1lfNG5CZVE?oc=5",
-      "summary": "Minister rules out changes to grants for septic tanks Agriland",
-      "published": "2024-05-03",
-      "source_id": "google-news-septic-tank-grants-ireland",
-      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
-      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
-      "section": "grants-opportunities",
-      "theme": "septic-wastewater",
-      "tags": [
-        "septic-wastewater",
-        "grant",
-        "planning-infrastructure"
-      ],
-      "score": 77,
-      "freshness_status": "reference",
-      "freshness_label": "942 days old · background",
-      "pressure_categories": [
-        "septic / domestic wastewater",
-        "funding / grant",
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, planning / infrastructure, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Medium",
-        "score": 63,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "5a44b9fad9f13f70",
-      "title": "Connecting a local community to their river in Co Tyrone - Department of Agriculture, Environment and Rural Affairs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFNxRVdlMG1CWV9feVY2YXBvUng4dHJjMVdjM2ttVXFQUXdhQjRWa2oyUWlPYWNkYmtZaEVEbDE1WHM1dElVVThLbVQ2UTRRU3JYV3RSZ05IWXk5dks4d2Q1OXFkUHNUSF9OSTlYbU5odnhlTDBuZWdOQnJZQ1Z3aVlXY3dwcEEyWUNINXpB?oc=5",
-      "summary": "Connecting a local community to their river in Co Tyrone Department of Agriculture, Environment and Rural Affairs",
-      "published": "2026-09-21",
-      "source_id": "google-news-community-water-grants",
-      "source_name": "Google News: water and biodiversity grants Ireland",
-      "publisher": "Google News: water and biodiversity grants Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "catchment",
-      "tags": [
-        "catchment"
-      ],
-      "score": 76,
-      "freshness_status": "fresh",
-      "freshness_label": "71 days old",
-      "pressure_categories": [
-        "agricultural runoff",
-        "habitat / biodiversity",
-        "funding / grant",
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support agricultural runoff, habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 95,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
-      "id": "f18f11527f0bdb9b",
-      "title": "Minister O’Sullivan launches two landmark publications to support Ireland’s biodiversity and nature restoration efforts",
-      "url": "https://www.npws.ie/news/minister-o’sullivan-launches-two-landmark-publications-support-ireland’s-biodiversity-and",
-      "summary": "Minister O’Sullivan launches two landmark publications to support Ireland’s biodiversity and nature restoration efforts 02 May 2025",
-      "published": "2025-05-02",
-      "source_id": "npws",
-      "source_name": "NPWS",
-      "publisher": "NPWS",
-      "section": "waterbody-evidence-alerts",
-      "theme": "river-restoration",
-      "tags": [
-        "river-restoration",
-        "biodiversity",
-        "planning-infrastructure"
-      ],
-      "score": 75,
-      "freshness_status": "reference",
-      "freshness_label": "578 days old · background",
-      "pressure_categories": [
-        "habitat / biodiversity",
-        "policy / governance",
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track habitat / biodiversity, policy / governance, planning / infrastructure, policy, funding, monitoring, or community action."
     }
   ]
 }

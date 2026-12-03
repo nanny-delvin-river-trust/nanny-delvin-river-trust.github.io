@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T00:00:34.873644+00:00",
-  "latest_generated_at": "2026-12-02T00:00:18.792726+00:00",
+  "generated_at": "2026-12-03T05:16:06.088545+00:00",
+  "latest_generated_at": "2026-12-03T05:15:53.810800+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 20,
-    "research-papers": 36,
-    "planning-infrastructure": 21,
+    "grants-opportunities": 22,
     "ireland-catchment-practice": 11,
-    "waterbody-evidence-alerts": 27
+    "research-papers": 36,
+    "planning-infrastructure": 22,
+    "waterbody-evidence-alerts": 24
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 38
+      "count": 35
     },
     {
       "pressure": "planning / infrastructure",
@@ -21,38 +21,38 @@
     },
     {
       "pressure": "NbS / restoration",
-      "count": 33
+      "count": 34
     },
     {
       "pressure": "policy / governance",
-      "count": 32
+      "count": 30
     },
     {
       "pressure": "citizen science / monitoring",
       "count": 29
     },
     {
+      "pressure": "funding / grant",
+      "count": 24
+    },
+    {
       "pressure": "water quality",
       "count": 24
     },
     {
-      "pressure": "funding / grant",
-      "count": 23
-    },
-    {
       "pressure": "agricultural runoff",
-      "count": 19
+      "count": 18
     },
     {
       "pressure": "nutrients",
       "count": 12
     },
     {
-      "pressure": "incident / alert",
-      "count": 6
+      "pressure": "sediment / hydromorphology",
+      "count": 5
     },
     {
-      "pressure": "sediment / hydromorphology",
+      "pressure": "incident / alert",
       "count": 5
     },
     {
@@ -62,17 +62,16 @@
   ],
   "items": [
     {
-      "id": "b1a780cd84a20d90",
-      "title": "Reflections on the last two months of Mainstreaming Nature-based Solutions in Northern Ireland - The Rivers Trust",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWNFLXFMU2t6LXJJMFlCRERoMTZPcU9nOXZZR2swZm1xY1dzX2VkWFJrR2puaWVmYmZrTXNYejBJUTBLSV9lemN6MnNZdzNwWVMzb3BPRUlOQ1ptVUF4a1RsNnVQOGlZbmR2OGJ2QzhFc21BRUd4QUlUdUFjZVotbXFmNmF2M3ZSRThVQjhkU2w5VjBMV0ZCdXd1VFNCdw?oc=5",
+      "id": "5dd62ba826a7c1b1",
+      "title": "Inland Fisheries Ireland commits more than €1m to river restoration in 2027 - Water Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0xOSy1zY3djbWU3YlJqQjlIckpVUlkydmZudzBHc2lVODRYWFhNMk9ZTlFkVmdoTXJiSDA3VFZFdmFJcTJnSVRDbkMwOEh1aXE5NEhRcHBJWk9rRmt0Ty1SX2MxOTNvd2RrMnZtMGQtWkppMXNBclh4eVFVVTdoU2hfcmYzdl9ER2p4b2ZHWC1RTGlnWldHR01GSkoxODM5Y1RtQzEyb3hvSkV3bGtBdzdYcG9IbGZqWnhV?oc=5",
       "section": "ireland-catchment-practice",
       "source_name": "Google News: Ireland water NbS",
-      "published": "2026-10-29",
-      "score": 97,
+      "published": "2026-11-11",
+      "score": 100,
       "practical_score": 130.0,
-      "freshness_label": "33 days old",
+      "freshness_label": "22 days old",
       "pressure_categories": [
-        "habitat / biodiversity",
         "NbS / restoration"
       ],
       "local_relevance": {
@@ -83,51 +82,46 @@
         ]
       },
       "opportunity_fit": null,
-      "research_use_type": "NbS effectiveness",
+      "research_use_type": null,
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
     },
     {
-      "id": "5a44b9fad9f13f70",
-      "title": "Connecting a local community to their river in Co Tyrone - Department of Agriculture, Environment and Rural Affairs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUFNxRVdlMG1CWV9feVY2YXBvUng4dHJjMVdjM2ttVXFQUXdhQjRWa2oyUWlPYWNkYmtZaEVEbDE1WHM1dElVVThLbVQ2UTRRU3JYV3RSZ05IWXk5dks4d2Q1OXFkUHNUSF9OSTlYbU5odnhlTDBuZWdOQnJZQ1Z3aVlXY3dwcEEyWUNINXpB?oc=5",
+      "id": "5821ef6dd0c20b6f",
+      "title": "Agri jobs: Meath water quality EIP seeks community animator - Irish Farmers Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZON2w4WXFFUUZYNmpwaXNEdkNFN3l5cldIajhBWXo0aDBPd0g3elFESFFoeW51bkRUaFZ1UHptVUVnaXVwcF9WVnRMbGIwODVKR1hPTlRRcUNsMkdOWlVuUXFUWk02SDhtYWFiTU5KMTBoRmZlRlRhYW9OSjJEOHE2VUthOHdHSGhrajk0X1VpVnBZQjN2cDkxVmgwR0N6UE5HLVViQ2M?oc=5",
       "section": "waterbody-evidence-alerts",
-      "source_name": "Google News: water and biodiversity grants Ireland",
-      "published": "2026-09-21",
-      "score": 76,
-      "practical_score": 130.0,
-      "freshness_label": "71 days old",
+      "source_name": "Google News: Meath Louth Fingal catchment signals",
+      "published": "2026-10-03",
+      "score": 89,
+      "practical_score": 129.0,
+      "freshness_label": "61 days old",
       "pressure_categories": [
-        "agricultural runoff",
-        "habitat / biodiversity",
-        "funding / grant",
-        "policy / governance"
+        "agricultural runoff"
       ],
       "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
+        "score": 72,
+        "label": "High local relevance",
         "matched_terms": [
-          "Ireland"
+          "Ireland",
+          "fingal",
+          "louth",
+          "meath"
         ]
       },
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 95,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      },
+      "opportunity_fit": null,
       "research_use_type": null,
-      "action_relevance": "Funding signal for the Trust: check whether this can support agricultural runoff, habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions."
+      "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
     },
     {
-      "id": "b0251d564a177c36",
-      "title": "Julianstown Traffic Relief Scheme at heart of new residents’ group - Drogheda Life",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVZlVGFaTVRSTGZEemFob1E3ZkRCQ2NuaXU0M2ktdW5rR1lCWU1QWFBZYzJ1N3JCV2w4dTRRdVlidmFvaDVBVkNGVjNTSlk5QTNPanlzM3Z6dU5GMjdxSm9QSjlZTF9sWmxoanNKTEZiVEZZLWEweE9KZHRIWWJrVEc0Rm1oQQ?oc=5",
+      "id": "b87558ef7a1709f1",
+      "title": "Julianstown Traffic Relief Scheme backed after HGV vote, residents say - Drogheda Life",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzNEZjUEJIekhhTWJFUXVQMTRMQ0tFYTgtNXpIUjc1aEJveVUtS3ppeDQzSHpjMHozM2ExTjdPalR5YzhKa3hyY21EQzA4U1Y3NmVBZGFSeXBGLU9MVExwYmM0RzFuX3A2THZqeE50OVV0dl9LeTlj?oc=5",
       "section": "planning-infrastructure",
       "source_name": "Google News: East Meath planning and infrastructure",
-      "published": "2026-09-29",
+      "published": "2026-10-13",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "63 days old",
+      "freshness_label": "51 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -157,7 +151,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "7 days old",
+      "freshness_label": "9 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
