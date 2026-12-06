@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:30:25.134245+00:00",
+  "generated_at": "2026-12-06T14:31:27.677116+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -49,7 +49,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "11 days old",
+      "freshness_label": "12 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -88,7 +88,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "16 days old",
+      "freshness_label": "17 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -123,7 +123,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "24 days old",
+      "freshness_label": "25 days old",
       "pressure_categories": [
         "NbS / restoration"
       ],
@@ -188,7 +188,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "52 days old",
+      "freshness_label": "53 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -223,7 +223,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "53 days old",
+      "freshness_label": "54 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -265,7 +265,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "67 days old",
+      "freshness_label": "68 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -307,7 +307,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "67 days old",
+      "freshness_label": "68 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -343,7 +343,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "70 days old",
+      "freshness_label": "71 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -385,7 +385,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "80 days old",
+      "freshness_label": "81 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -421,7 +421,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "82 days old",
+      "freshness_label": "83 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -456,7 +456,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "89 days old",
+      "freshness_label": "90 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -496,7 +496,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "95 days old · background",
+      "freshness_label": "96 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -537,7 +537,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "109 days old · background",
+      "freshness_label": "110 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -579,7 +579,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "124 days old · background",
+      "freshness_label": "125 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -620,7 +620,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "130 days old · background",
+      "freshness_label": "131 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -662,7 +662,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "170 days old · background",
+      "freshness_label": "171 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -738,7 +738,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "290 days old · background",
+      "freshness_label": "291 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -815,7 +815,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "473 days old · background",
+      "freshness_label": "474 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -829,41 +829,6 @@
         ]
       },
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
-    },
-    {
-      "id": "29890635d72d419a",
-      "title": "Evaluating the Effectiveness of Forest‐to‐Bog Restoration on Carbon Sequestration, Water Chemistry, and Biodiversity in Irish and British Peatlands",
-      "url": "https://doi.org/10.1002/wcc.70016",
-      "summary": "Globally, 3%–4% of the peatland area has been drained for forestry, and in temperate oceanic regions, treeless bogs were historically converted to non‐native forest plantations. This has caused carbon‐rich peat oxidation, heightened fire risk, and water and biodiversity degradation. Restoration to open‐treeless bog through clear‐felling and re‐wetting (forest‐to‐bog) aims to reverse forestry impacts and restore biodiversity, carbon sequestration, and water quality functions. However, a comprehensive evaluation of its effectiveness and timelines is lacking. This review systematically synthesizes restoration outcomes in temperate oceanic peatlands, revealing mixed success over a multi‐decadal scale. Despite a global search, findings were geographically limited to the Irish and British Isles. Post restoration, onsite land‐atmosphere greenhouse gas (GHG) net flux approaches net‐zero within 11–13 ± 2 years (75% CI), largely driven by water t",
-      "published": "2025-07-01",
-      "source_id": "openalex",
-      "source_name": "Wiley Interdisciplinary Reviews Climate Change",
-      "publisher": "Wiley Interdisciplinary Reviews Climate Change",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "review",
-        "ireland-first"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2025 · 9 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.1002/wcc.70016",
-      "cited_by_count": 9,
-      "openalex_id": "https://openalex.org/W4413458650",
-      "pressure_categories": [
-        "water quality",
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
     },
     {
       "id": "c3e66f63591e6856",
@@ -934,6 +899,41 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around citizen science / monitoring."
     },
     {
+      "id": "4f19082db5e8db86",
+      "title": "Water Quality Assessment and Forecasting Along the Liffey and Andarax Rivers by Artificial Neural Network Techniques Toward Sustainable Water Resources Management",
+      "url": "https://doi.org/10.3390/w17030453",
+      "summary": "This research evaluates water quality in two contrasting hydro-climatic regions: the River Liffey in Ireland and the Andarax River in Spain. It utilizes an Artificial Neural Network (ANN) to simulate potential changes in key water-quality parameters based on field measurements. The ANN models showed strong predictive efficiency and performance, achieving R2 values of 0.89 for dissolved oxygen (DO), 0.98 for electrical conductivity (EC), 0.87 for pH, 0.95 for total dissolved solids (TDS), and 0.96 for turbidity. The root mean-square-error (RMSE) values for important parameters were DO (1.25 mg/L), EC (48.06 µS/cm), and turbidity (8.9 FNU). The models were able to capture complex nonlinear relationships under different environmental conditions. The results showed that DO levels in the Liffey will decline by up to 20% over the next decade due to rising nutrient pollution, while TDS levels in the Andarax River are expected to rise by approx",
+      "published": "2025-02-06",
+      "source_id": "openalex",
+      "source_name": "Water",
+      "publisher": "Water",
+      "section": "research-papers",
+      "theme": "water-quality",
+      "tags": [
+        "research",
+        "ireland",
+        "water-quality",
+        "catchment",
+        "agriculture",
+        "open-access",
+        "ireland-first"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2025 · 14 citations · open access",
+      "practical_fit": "High practical fit · Ireland / direct relevance",
+      "geographic_relevance": "Ireland / direct relevance",
+      "doi": "https://doi.org/10.3390/w17030453",
+      "cited_by_count": 14,
+      "openalex_id": "https://openalex.org/W4407226042",
+      "pressure_categories": [
+        "water quality",
+        "agricultural runoff"
+      ],
+      "research_use_type": "Supporting evidence",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff."
+    },
+    {
       "id": "0ffb74b652b1edc2",
       "title": "FreshWater Watch: Investigating the Health of Freshwater Ecosystems, from the Bottom Up",
       "url": "https://doi.org/10.5334/cstp.754",
@@ -968,38 +968,38 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, citizen science / monitoring."
     },
     {
-      "id": "222dfd4a03906478",
-      "title": "Agriculture and Water Quality in Ireland: New Ideas for Policy",
-      "url": "https://doi.org/10.1353/bae.2024.a930314",
-      "summary": "Agricultural production is a major pressure on water quality. A multitude of policies and programmes have been designed across the world to mitigate this risk. Although many initiatives have been helpful, they have not sufficiently addressed water quality problems. Overall, progress to mitigate risk to water quality has been generally slow. We advocate for a new framework for mitigating the risk to water quality resulting from agricultural production, essentially moving the focus from mitigation actions at the farm level to water quality targets at the catchment level. Specifically, we argue for a broader perspective capable of removing the ambiguity, confusion and administrative burden inherent in the variety of agri-environment management plans that farmers have to adopt (voluntarily or via regulations) but also incorporate insights from behavioural sciences to provide a better understanding of the motivations behind (non)compliance w",
-      "published": "2024-01-01",
+      "id": "9f1293ec41781892",
+      "title": "Drought impacts on river water temperature: A process‐based understanding from temperate climates",
+      "url": "https://doi.org/10.1002/hyp.14958",
+      "summary": "High river water temperature (Tw) extremes have been widely reported during drought conditions as extreme low‐flows often coincide with high atmospheric energy inputs. This has significant implications for freshwater ecosystem health and sustainable river management practices globally. However, the extent to which different meteorological and hydrological processes interact during droughts to govern Tw dynamics, and how this varies between environmental contexts, remains poorly understood. Here, we review the mechanisms controlling Tw dynamics during droughts across temperate, maritime environments, using the United Kingdom as a detailed case study. We evidence that Tw spikes have widely occurred during extreme low‐flow events observed within droughts, but such trends have been inconsistent due to varying hydroclimatic conditions and river basin controls. To better understand this, we re‐conceptualize the mechanisms governing drought‐in",
+      "published": "2023-10-01",
       "source_id": "openalex",
-      "source_name": "Biology & Environment Proceedings of the Royal Irish Academy",
-      "publisher": "Biology & Environment Proceedings of the Royal Irish Academy",
+      "source_name": "Hydrological Processes",
+      "publisher": "Hydrological Processes",
       "section": "research-papers",
       "theme": "river-restoration",
       "tags": [
         "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
+        "temperate",
+        "europe",
+        "nbs",
         "open-access",
-        "ireland-first"
+        "review",
+        "temperate-transfer"
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2024 · 7 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.1353/bae.2024.a930314",
-      "cited_by_count": 7,
-      "openalex_id": "https://openalex.org/W4399894119",
+      "freshness_label": "2023 · 42 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1002/hyp.14958",
+      "cited_by_count": 42,
+      "openalex_id": "https://openalex.org/W4387731345",
       "pressure_categories": [
-        "water quality",
-        "agricultural runoff"
+        "research evidence"
       ],
-      "research_use_type": "Policy / governance",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff."
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for research evidence."
     },
     {
       "id": "f0321dffa6fd3996",
@@ -1072,6 +1072,78 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around citizen science / monitoring."
     },
     {
+      "id": "510755cfa1fa8c83",
+      "title": "A call for refining the peatland restoration strategy in Europe",
+      "url": "https://doi.org/10.1111/1365-2664.14261",
+      "summary": "Substantial amounts of money have been invested in peatland restoration over the last decades to address the current challenges of global changes and to enhance biodiversity. Given the magnitude of financial investments and the pressing societal needs, it is essential that appropriate decisions are made about the restoration techniques employed to avoid negative consequences and to optimise the benefits to human society. Based on the knowledge and expertise that has been developed over recent decades, three approaches to peatland restoration are discussed regarding their implications for climate change, nutrient fluxes and biodiversity: peatland inundation, topsoil removal and slow rewetting. Considered over the long term, for instance tens or hundreds of years, rewetted peatlands have the potential to fulfil multiple restoration goals, including those targeting climate change mitigation, water quality protection and species conservatio",
+      "published": "2022-09-05",
+      "source_id": "openalex",
+      "source_name": "Journal of Applied Ecology",
+      "publisher": "Journal of Applied Ecology",
+      "section": "research-papers",
+      "theme": "river-restoration",
+      "tags": [
+        "research",
+        "temperate",
+        "europe",
+        "nbs",
+        "open-access",
+        "highly-cited",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2022 · 87 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1111/1365-2664.14261",
+      "cited_by_count": 87,
+      "openalex_id": "https://openalex.org/W4294832401",
+      "pressure_categories": [
+        "water quality",
+        "habitat / biodiversity"
+      ],
+      "research_use_type": "Supporting evidence",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, habitat / biodiversity."
+    },
+    {
+      "id": "fbbb3861e1bde3e5",
+      "title": "Opportunities, approaches and challenges to the engagement of citizens in filling small water body data gaps",
+      "url": "https://doi.org/10.1007/s10750-022-04973-y",
+      "summary": "Monitoring the condition (water quality, biodiversity, hydromorphology) of small water bodies presents a challenge for the relevant authorities in terms of time and resources (labour and financial) due to the extensive length of the stream network or the sheer number of small standing water bodies. Citizen science can help address information gaps, but the effort required should not be underestimated if such projects are to generate reliable and sustained data collection. The overall aim of this paper is to propose a framework for operationalisation of citizen science targeting collection of data from small water bodies. We first consider the data gaps and the elements (water chemistry, ecology, hydromorphology) to be addressed, in order to define where citizen science could best make an impact. We review examples of tools and methods that are appropriate for small water bodies, based on experience from a selection of freshwater citizen",
+      "published": "2022-08-31",
+      "source_id": "openalex",
+      "source_name": "Hydrobiologia",
+      "publisher": "Hydrobiologia",
+      "section": "research-papers",
+      "theme": "citizen-science",
+      "tags": [
+        "research",
+        "ireland",
+        "citizen-science",
+        "monitoring",
+        "open-access",
+        "review",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2022 · 47 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1007/s10750-022-04973-y",
+      "cited_by_count": 47,
+      "openalex_id": "https://openalex.org/W4293802432",
+      "pressure_categories": [
+        "water quality",
+        "sediment / hydromorphology",
+        "citizen science / monitoring",
+        "habitat / biodiversity"
+      ],
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, sediment / hydromorphology, citizen science / monitoring."
+    },
+    {
       "id": "a004ebb6ae505845",
       "title": "A novel hybrid coagulation-constructed wetland system for the treatment of dairy wastewater",
       "url": "https://doi.org/10.1016/j.scitotenv.2022.157567",
@@ -1109,74 +1181,6 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
     },
     {
-      "id": "cfec4caedcfc0e9c",
-      "title": "Back to Ecology: Reference Conditions as a Basis for Assessment, Restoration and Sustainable Management of Large Rivers",
-      "url": "https://doi.org/10.3390/w13182596",
-      "summary": "Under the EU Water Framework Directive, ecological assessment and management are based on type-specific reference conditions. In the EU it may be difficult to find sites in large rivers with at least near-natural conditions, though this is not the case in southeast Europe, where stretches of large rivers still exist with at least near-natural conditions, meaning that there is little or no disturbance from hydromorphological alteration, water quality, land use in the catchment and alien species. We examined benthic invertebrate assemblages in 45 samples collected from near-natural sites of several large rivers: Sava, Drava, Mura, Kupa and Una. The near-natural benthic invertebrate assemblages of large rivers contained several rare or remarkable species, especially among stoneflies, e.g., Marthamea vitripennis, Xanthoperla apicalis. We compared benthic invertebrate communities in river sections with fine and coarse substrates and in three",
-      "published": "2021-09-20",
-      "source_id": "openalex",
-      "source_name": "Water",
-      "publisher": "Water",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "ireland-first"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2021 · 8 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.3390/w13182596",
-      "cited_by_count": 8,
-      "openalex_id": "https://openalex.org/W3199362446",
-      "pressure_categories": [
-        "water quality",
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Policy / governance",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
-    },
-    {
-      "id": "85f163f1d27401f4",
-      "title": "River Basin Management Planning in the Republic of Ireland: Past, Present and the Future",
-      "url": "https://doi.org/10.3390/w13152074",
-      "summary": "The River Basin Management Plan (RBMP) is an essential component of the European Union Water Framework Directive that details an integrated approach required to protect, improve and sustainably manage water resources. RBMP were intended to be produced for the periods 2009–2015, 2016–2021 and 2022–2027. However, after two years of delays in the development processes, the Republic of Ireland produced its first RBMP in 2010. The second RBMP cycle was also implemented in 2018 and is expected to run until the end of 2021 to give way to the third RBMP, whose consultation processes have been ongoing since December 2019. This paper contributes to the forthcoming RBMP by assessing stakeholders’ perspectives on the second RBMP through a desk-based review and by conducting interviews with nine institutions (14 interviewees). The qualitatively analysed interviews reveal a broad spectrum of actors associated with water management and governance in t",
-      "published": "2021-07-29",
-      "source_id": "openalex",
-      "source_name": "Water",
-      "publisher": "Water",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "review",
-        "ireland-first"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2021 · 31 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.3390/w13152074",
-      "cited_by_count": 31,
-      "openalex_id": "https://openalex.org/W3172499273",
-      "pressure_categories": [
-        "research evidence"
-      ],
-      "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around research evidence."
-    },
-    {
       "id": "06e7b5a6586f23cd",
       "title": "Catchment water quality in the year preceding and immediately following restoration of a drained afforested blanket bog",
       "url": "https://doi.org/10.1007/s10533-021-00782-y",
@@ -1212,38 +1216,107 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff."
     },
     {
-      "id": "f03554bbeb7bcd48",
-      "title": "Optimising Water Quality Returns from Peatland Management while Delivering Co-Benefits for Climate and Biodiversity.",
-      "url": "https://doi.org/10.13140/rg.2.2.11059.96807",
-      "summary": "Irish peatlands are of national and international importance. Half of the blanket bogs considered to be of conservation importance in the European Atlantic Biogeographic Region are found on this island, along with some of the last Oceanic raised bog remaining in the EU. Irish peatlands are also a significant carbon store, containing ¾ of the total soil carbon stock in the Republic of Ireland. Healthy peatlands help provide natural filtration processes to clean water and reduce the quantity of water entering rivers and lakes; they help regulate the global climate and mitigate climate change; they support unique flora and fauna; and provide multiple social and cultural services to society.",
+      "id": "70881a6d56c01a4f",
+      "title": "An evaluation of the potential applications of nature-based solutions for water quality protection: Ireland as a case study",
+      "url": "https://doi.org/10.1353/bae.2021.0015",
+      "summary": "Ireland as a case study.",
       "published": "2021-01-01",
       "source_id": "openalex",
-      "source_name": "Research Repository UCD (University College Dublin)",
-      "publisher": "Research Repository UCD (University College Dublin)",
+      "source_name": "Biology & Environment Proceedings of the Royal Irish Academy",
+      "publisher": "Biology & Environment Proceedings of the Royal Irish Academy",
       "section": "research-papers",
-      "theme": "river-restoration",
+      "theme": "citizen-science",
       "tags": [
         "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
+        "ireland",
+        "citizen-science",
+        "monitoring",
         "open-access",
         "ireland-first"
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2021 · 5 citations · open access",
+      "freshness_label": "2021 · 13 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.13140/rg.2.2.11059.96807",
-      "cited_by_count": 5,
-      "openalex_id": "https://openalex.org/W3173839709",
+      "doi": "https://doi.org/10.1353/bae.2021.0015",
+      "cited_by_count": 13,
+      "openalex_id": "https://openalex.org/W4205762223",
       "pressure_categories": [
         "water quality",
-        "habitat / biodiversity"
+        "NbS / restoration",
+        "citizen science / monitoring"
+      ],
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, NbS / restoration, citizen science / monitoring."
+    },
+    {
+      "id": "a0ea9f46a707aea7",
+      "title": "Citizen Science Monitoring for Sustainable Development Goal Indicator 6.3.2 in England and Zambia",
+      "url": "https://doi.org/10.3390/su122410271",
+      "summary": "Citizen science has the potential to support the delivery of the United Nations Sustainable Development Goals (SDGs) through its integration into national monitoring schemes. In this study, we explored the opportunities and biases of citizen science (CS) data when used either as a primary or secondary source for SDG 6.3.2 reporting. We used data from waterbodies with both CS and regulatory monitoring in England and Zambia to explore their biases and complementarity. A comparative analysis of regulatory and CS data provided key information on appropriate sampling frequency, site selection, and measurement parameters necessary for robust SDG reporting. The results showed elevated agreement for pass/fail ratios and indicator scores for English waterbodies (80%) and demonstrated that CS data improved for granularity and spatial coverage for SDG indicator scoring, even when extensive statutory monitoring programs were present. In Zambia, man",
+      "published": "2020-12-09",
+      "source_id": "openalex",
+      "source_name": "Sustainability",
+      "publisher": "Sustainability",
+      "section": "research-papers",
+      "theme": "citizen-science",
+      "tags": [
+        "research",
+        "ireland",
+        "citizen-science",
+        "monitoring",
+        "open-access",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2020 · 49 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.3390/su122410271",
+      "cited_by_count": 49,
+      "openalex_id": "https://openalex.org/W3096139760",
+      "pressure_categories": [
+        "citizen science / monitoring"
+      ],
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for citizen science / monitoring."
+    },
+    {
+      "id": "be9d0c179df182d3",
+      "title": "Biogeochemical and climate drivers of wetland phosphorus and nitrogen release: Implications for nutrient legacies and eutrophication risk",
+      "url": "https://doi.org/10.1002/jeq2.20155",
+      "summary": "The dynamics and processes of nutrient cycling and release were examined for a lowland wetland-pond system, draining woodland in southern England. Hydrochemical and meteorological data were analyzed from 1997 to 2017, along with high-resolution in situ sensor measurements from 2016 to 2017. The results showed that even a relatively pristine wetland can become a source of highly bioavailable phosphorus (P), nitrogen (N), and silicon (Si) during low-flow periods of high ecological sensitivity. The drivers of nutrient release were primary production and accumulation of biomass, which provided a carbon (C) source for microbial respiration and, via mineralization, a source of bioavailable nutrients for P and N co-limited microorganisms. During high-intensity nutrient release events, the dominant N-cycling process switched from denitrification to nitrate ammonification, and a positive feedback cycle of P and N release was sustained over sever",
+      "published": "2020-11-01",
+      "source_id": "openalex",
+      "source_name": "Journal of Environmental Quality",
+      "publisher": "Journal of Environmental Quality",
+      "section": "research-papers",
+      "theme": "wetland-nbs",
+      "tags": [
+        "research",
+        "ireland",
+        "constructed-wetland",
+        "nutrients",
+        "open-access",
+        "highly-cited",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2020 · 81 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1002/jeq2.20155",
+      "cited_by_count": 81,
+      "openalex_id": "https://openalex.org/W3088387940",
+      "pressure_categories": [
+        "water quality",
+        "NbS / restoration"
       ],
       "research_use_type": "Supporting evidence",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, NbS / restoration."
     },
     {
       "id": "847ef26fdbfe7fc2",
@@ -1362,9 +1435,9 @@
       "theme": "river-restoration",
       "tags": [
         "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
+        "temperate",
+        "europe",
+        "nbs",
         "open-access",
         "ireland-first"
       ],
@@ -1530,6 +1603,42 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
     },
     {
+      "id": "b384a6bfc8d77ed1",
+      "title": "Sediment and nutrient storage in a beaver engineered wetland",
+      "url": "https://doi.org/10.1002/esp.4398",
+      "summary": "Beavers, primarily through the building of dams, can deliver significant geomorphic modifications and result in changes to nutrient and sediment fluxes. Research is required to understand the implications and possible benefits of widespread beaver reintroduction across Europe. This study surveyed sediment depth, extent and carbon/nitrogen content in a sequence of beaver pond and dam structures in South West England, where a pair of Eurasian beavers (Castor fiber) were introduced to a controlled 1.8 ha site in 2011. Results showed that the 13 beaver ponds subsequently created hold a total of 101.53 ± 16.24 t of sediment, equating to a normalised average of 71.40 ± 39.65 kg m2. The ponds also hold 15.90 ± 2.50 t of carbon and 0.91 ± 0.15 t of nitrogen within the accumulated pond sediment. The size of beaver pond appeared to be the main control over sediment storage, with larger ponds holding a greater mass of sediment per unit area. Furth",
+      "published": "2018-05-16",
+      "source_id": "openalex",
+      "source_name": "Earth Surface Processes and Landforms",
+      "publisher": "Earth Surface Processes and Landforms",
+      "section": "research-papers",
+      "theme": "wetland-nbs",
+      "tags": [
+        "research",
+        "review",
+        "riparian-buffer",
+        "nutrients",
+        "open-access",
+        "highly-cited",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2018 · 101 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1002/esp.4398",
+      "cited_by_count": 101,
+      "openalex_id": "https://openalex.org/W2795535061",
+      "pressure_categories": [
+        "water quality",
+        "sediment / hydromorphology",
+        "NbS / restoration"
+      ],
+      "research_use_type": "Review / evidence synthesis",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, sediment / hydromorphology, NbS / restoration."
+    },
+    {
       "id": "b5b6cc54f6cf7e1e",
       "title": "Restoration in Integrated River Basin Management",
       "url": "https://doi.org/10.1007/978-3-319-73250-3_15",
@@ -1635,39 +1744,6 @@
       "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, citizen science / monitoring."
     },
     {
-      "id": "482ae75b02cde4a5",
-      "title": "Water matters: An assessment of opinion on water management and community engagement in the Republic of Ireland and the United Kingdom",
-      "url": "https://doi.org/10.1371/journal.pone.0174957",
-      "summary": "Internationally, water management is moving from the traditional top-down approach to more integrated initiatives focussing on community-led action. With inadequacies in previous engagement initiatives undertaken through the first cycle of River Basin Management Planning for the EU Water Framework Directive (WFD), the Republic of Ireland has only recently embraced this bottom-up approach. The attempted introduction of national charging for domestic water use in 2015 has resulted in significant public disquiet and protest movements against the national government. In April 2015 we undertook a survey of current opinion on water management and community engagement initiatives in the Republic of Ireland and the United Kingdom. A total of 520 survey responses identified that although freshwater bodies are important in peoples' lives, respondents were typically unaware of global initiatives such as Integrated Water Resources Management and In",
-      "published": "2017-04-03",
-      "source_id": "openalex",
-      "source_name": "PLoS ONE",
-      "publisher": "PLoS ONE",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "ireland-first"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2017 · 48 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.1371/journal.pone.0174957",
-      "cited_by_count": 48,
-      "openalex_id": "https://openalex.org/W2605067342",
-      "pressure_categories": [
-        "research evidence"
-      ],
-      "research_use_type": "Policy / governance",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around research evidence."
-    },
-    {
       "id": "d9b93ebbfa9923e6",
       "title": "The science, policy and practice of nature-based solutions: An interdisciplinary perspective",
       "url": "https://doi.org/10.1016/j.scitotenv.2016.11.106",
@@ -1724,11 +1800,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2016 · 301 citations · open access",
+      "freshness_label": "2016 · 302 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.1186/s13750-016-0060-0",
-      "cited_by_count": 301,
+      "cited_by_count": 302,
       "openalex_id": "https://openalex.org/W2109326402",
       "pressure_categories": [
         "water quality",
@@ -2675,7 +2751,7 @@
       ],
       "score": 99,
       "freshness_status": "reference",
-      "freshness_label": "257 days old · background",
+      "freshness_label": "258 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2701,40 +2777,6 @@
       }
     },
     {
-      "id": "66d674cc90713c2e",
-      "title": "Application of the River Habitat Survey Method in the Assessment of the Human Pressure Within the Lowland River Catchment: The Mollusc Biodiversity Versus Habitat Features",
-      "url": "https://doi.org/10.3390/w16233448",
-      "summary": "The objectives of our study were to analyse the degree of human pressure within the lowland river catchment in relation to the mollusc communities and to assess the usefulness of the River Habitat Survey as a field method in determining the human pressure in the mollusc biodiversity context. The River Habitat Survey (RHS), an essential method for hydromorphological studies of rivers under the requirements of the European Union Water Framework Directive, was applied. This study showed that the diversity of molluscs was impacted by several environmental factors acting simultaneously, including pH, concentration of ammonium nitrogen in water, and the habitat features depending on the degree of human pressure on the river. The result of the RHS method confirmed that the occurrence of molluscs including Unio crassus and Pseudanodonta complanata, the endangered species on a global scale, was associated with the extensive presence of several n",
-      "published": "2024-11-30",
-      "source_id": "openalex",
-      "source_name": "Water",
-      "publisher": "Water",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "ireland-first"
-      ],
-      "score": 99,
-      "freshness_status": "reference",
-      "freshness_label": "2024 · 2 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.3390/w16233448",
-      "cited_by_count": 2,
-      "openalex_id": "https://openalex.org/W4404914099",
-      "pressure_categories": [
-        "water quality",
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Policy / governance",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
-    },
-    {
       "id": "c4ededa33daaed89",
       "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
@@ -2751,7 +2793,7 @@
       ],
       "score": 98,
       "freshness_status": "reference",
-      "freshness_label": "137 days old · background",
+      "freshness_label": "138 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2776,40 +2818,6 @@
       }
     },
     {
-      "id": "b0da4bc4ba89ae35",
-      "title": "The Biodiversity Crisis - A Perspective From Ireland",
-      "url": "https://doi.org/10.5281/zenodo.20381342",
-      "summary": "This report examines the biodiversity crisis and how we can respond to it. It reviews recent developments in Ireland and outlines the lessons we can draw from these to help us address the crisis everywhere. The introduction locates the island of Ireland and our country focus, Ireland, and outlines the importance of the natural world to our health and wellbeing, our economy, society and very existence. The challenging trends in biodiversity globally and in protected areas, the tropics, and the EU are discussed along with Ireland's poor record on biodiversity despite being one of the richest countries in the world and one of the most highly regarded for its natural environment and landscape. Following this we examine the case of the North Bull Island Nature Reserve to help us better understand the nature of the challenge on the ground. This small reserve is one of the most important city wildlife spaces in the world and the most designate",
-      "published": "2026-05-26",
-      "source_id": "openalex",
-      "source_name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "review",
-        "ireland-first"
-      ],
-      "score": 98,
-      "freshness_status": "reference",
-      "freshness_label": "2026 · 0 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.5281/zenodo.20381342",
-      "cited_by_count": 0,
-      "openalex_id": "https://openalex.org/W7162417856",
-      "pressure_categories": [
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around habitat / biodiversity."
-    },
-    {
       "id": "b1a780cd84a20d90",
       "title": "Reflections on the last two months of Mainstreaming Nature-based Solutions in Northern Ireland - The Rivers Trust",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWNFLXFMU2t6LXJJMFlCRERoMTZPcU9nOXZZR2swZm1xY1dzX2VkWFJrR2puaWVmYmZrTXNYejBJUTBLSV9lemN6MnNZdzNwWVMzb3BPRUlOQ1ptVUF4a1RsNnVQOGlZbmR2OGJ2QzhFc21BRUd4QUlUdUFjZVotbXFmNmF2M3ZSRThVQjhkU2w5VjBMV0ZCdXd1VFNCdw?oc=5",
@@ -2825,7 +2833,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "37 days old",
+      "freshness_label": "38 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2856,7 +2864,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "74 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -2926,7 +2934,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "139 days old · background",
+      "freshness_label": "140 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2947,6 +2955,44 @@
         "target": "water-nbs-story-radar",
         "status": "candidate",
         "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
+      "id": "38ead0bdd3ed16af",
+      "title": "Funding Available for Small Dam Removal and River Restoration - fundsforNGOs - Grants and Resources for Sustainability",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGkyWWU2a0lRbGsyMU1PNGItUC13elJDdm95VU9LZnNFbXdVYUFPdHg3Z2JKMWh1QTFUNzRRMlY4NUIwa2JkRGNpcm5HbjR1aEhQbXFGMmprNGgtMDZWRFc4b0NUZG1lYlNaa2Fqekc3RDh0UVB5dEllNldnSjVOVC1adUpzbmY2MzIwQUY3aldYdFlHYkdWMnhQaUhwMUctbkR2QTYxLUlEZ9IBrwFBVV95cUxQSVktMUx2T0dCVXhEaG9sNEdJMmdSMXdxSncyYUdGQ2JQU0RhODV0TTlXNFNxcmZUM2k0UFZOTkkxdmtYcUhYZmxSeGNVRlBiajVhejlmOUNnOGc1WDI0UmlqSlYtWldzTHhUWVd1bEowWjVxY29CaEZxakg1QnhiekZST1NPLXRCRDF5QUV2VkxBSzZGRnVELW5nWVAyTmp0SlppT1R1Q0ZuUS1SSXRz?oc=5",
+      "summary": "Funding Available for Small Dam Removal and River Restoration fundsforNGOs - Grants and Resources for Sustainability",
+      "published": "2026-06-26",
+      "source_id": "google-news-river-ecology-ireland",
+      "source_name": "Google News: river ecology Ireland",
+      "publisher": "Google News: river ecology Ireland",
+      "section": "grants-opportunities",
+      "theme": "grant",
+      "tags": [
+        "river-restoration",
+        "grant"
+      ],
+      "score": 96,
+      "freshness_status": "reference",
+      "freshness_label": "163 days old · background",
+      "pressure_categories": [
+        "river ecology",
+        "funding / grant",
+        "NbS / restoration"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support river ecology, funding / grant, NbS / restoration, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
     },
     {
@@ -3001,7 +3047,7 @@
       ],
       "score": 94,
       "freshness_status": "fresh",
-      "freshness_label": "15 days old",
+      "freshness_label": "16 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3039,7 +3085,7 @@
       ],
       "score": 93,
       "freshness_status": "fresh",
-      "freshness_label": "17 days old",
+      "freshness_label": "18 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -3075,7 +3121,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "359 days old · background",
+      "freshness_label": "360 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3095,40 +3141,6 @@
       "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
     },
     {
-      "id": "54003a180edcf2bb",
-      "title": "River Delvin protected as Stamullen plant is closed - Dublin People",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0ZhYm5RbV93Z25TUlc3X0p0bkhVTlVMbVhmYTdNQ05LbVFlaUJBQVNzb3l3OUxabmtMdm9nc2g5VWNIVUFvZXhiaVdnVTJvOFNEX2xQUWJJWjlKaVUzdkU0XzZteWRlUUlhX3c4ck0tQVRPYTJxbmR2eW5XUkM1RTZJWEMxTEpnR1RGTzhyUGHSAZABQVVfeXFMUEdGYWJuUW1fd2duU1JXN19KdG5IVU5VTG1YZmE3TUNOS21RZWlCQUFTc295dzlMWm5rTHZvZ3NoOVVjSFVBb2V4YmlXZ1UybzhTRF9sUFFiSVo5SmlVM3ZFNF82bXlkZVFJYV93OHJNLUFUT2EycW5kdnluV1JDNUU2SVhDMUxKZ0dURk84clBh?oc=5",
-      "summary": "River Delvin protected as Stamullen plant is closed Dublin People",
-      "published": "2025-08-07",
-      "source_id": "google-news-nanny-delvin-local",
-      "source_name": "Google News: Nanny-Delvin local catchment",
-      "publisher": "Google News: Nanny-Delvin local catchment",
-      "section": "ireland-catchment-practice",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local"
-      ],
-      "score": 93,
-      "freshness_status": "reference",
-      "freshness_label": "485 days old · background",
-      "pressure_categories": [
-        "general catchment signal"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "nanny",
-          "nanny-delvin",
-          "river delvin",
-          "stamullen"
-        ]
-      },
-      "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
-    },
-    {
       "id": "ffa79caa7800ec63",
       "title": "Minister O’Sullivan publishes Ireland’s draft Nature Restoration Plan and announces €20m pathfinder fund",
       "url": "https://www.npws.ie/news/minister-o’sullivan-publishes-ireland’s-draft-nature-restoration-plan-and-announces-€20m",
@@ -3145,7 +3157,7 @@
       ],
       "score": 92,
       "freshness_status": "fresh",
-      "freshness_label": "11 days old",
+      "freshness_label": "12 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3183,7 +3195,7 @@
       ],
       "score": 92,
       "freshness_status": "reference",
-      "freshness_label": "128 days old · background",
+      "freshness_label": "129 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3207,42 +3219,40 @@
       }
     },
     {
-      "id": "38ead0bdd3ed16af",
-      "title": "Funding Available for Small Dam Removal and River Restoration - fundsforNGOs - Grants and Resources for Sustainability",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGkyWWU2a0lRbGsyMU1PNGItUC13elJDdm95VU9LZnNFbXdVYUFPdHg3Z2JKMWh1QTFUNzRRMlY4NUIwa2JkRGNpcm5HbjR1aEhQbXFGMmprNGgtMDZWRFc4b0NUZG1lYlNaa2Fqekc3RDh0UVB5dEllNldnSjVOVC1adUpzbmY2MzIwQUY3aldYdFlHYkdWMnhQaUhwMUctbkR2QTYxLUlEZ9IBrwFBVV95cUxQSVktMUx2T0dCVXhEaG9sNEdJMmdSMXdxSncyYUdGQ2JQU0RhODV0TTlXNFNxcmZUM2k0UFZOTkkxdmtYcUhYZmxSeGNVRlBiajVhejlmOUNnOGc1WDI0UmlqSlYtWldzTHhUWVd1bEowWjVxY29CaEZxakg1QnhiekZST1NPLXRCRDF5QUV2VkxBSzZGRnVELW5nWVAyTmp0SlppT1R1Q0ZuUS1SSXRz?oc=5",
-      "summary": "Funding Available for Small Dam Removal and River Restoration fundsforNGOs - Grants and Resources for Sustainability",
-      "published": "2026-06-04",
-      "source_id": "google-news-river-ecology-ireland",
-      "source_name": "Google News: river ecology Ireland",
-      "publisher": "Google News: river ecology Ireland",
-      "section": "grants-opportunities",
-      "theme": "grant",
+      "id": "54003a180edcf2bb",
+      "title": "River Delvin protected as Stamullen plant is closed - Dublin People",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR0ZhYm5RbV93Z25TUlc3X0p0bkhVTlVMbVhmYTdNQ05LbVFlaUJBQVNzb3l3OUxabmtMdm9nc2g5VWNIVUFvZXhiaVdnVTJvOFNEX2xQUWJJWjlKaVUzdkU0XzZteWRlUUlhX3c4ck0tQVRPYTJxbmR2eW5XUkM1RTZJWEMxTEpnR1RGTzhyUGHSAZABQVVfeXFMUEdGYWJuUW1fd2duU1JXN19KdG5IVU5VTG1YZmE3TUNOS21RZWlCQUFTc295dzlMWm5rTHZvZ3NoOVVjSFVBb2V4YmlXZ1UybzhTRF9sUFFiSVo5SmlVM3ZFNF82bXlkZVFJYV93OHJNLUFUT2EycW5kdnluV1JDNUU2SVhDMUxKZ0dURk84clBh?oc=5",
+      "summary": "River Delvin protected as Stamullen plant is closed Dublin People",
+      "published": "2025-08-07",
+      "source_id": "google-news-east-meath-water",
+      "source_name": "Google News: East Meath water and ecology",
+      "publisher": "Google News: East Meath water and ecology",
+      "section": "ireland-catchment-practice",
+      "theme": "nanny-delvin-local",
       "tags": [
-        "river-restoration",
-        "grant"
+        "nanny-delvin-local"
       ],
       "score": 92,
       "freshness_status": "reference",
-      "freshness_label": "184 days old · background",
+      "freshness_label": "486 days old · background",
       "pressure_categories": [
-        "river ecology",
-        "funding / grant",
-        "NbS / restoration"
+        "general catchment signal"
       ],
       "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
+        "score": 100,
+        "label": "High local relevance",
         "matched_terms": [
-          "Ireland"
+          "Ireland",
+          "delvin",
+          "east meath",
+          "meath",
+          "nanny",
+          "nanny-delvin",
+          "river delvin",
+          "stamullen"
         ]
       },
-      "action_relevance": "Funding signal for the Trust: check whether this can support river ecology, funding / grant, NbS / restoration, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Medium",
-        "score": 63,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
+      "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
     },
     {
       "id": "21ff63a6bc12bb25",
@@ -3282,37 +3292,6 @@
       "research_use_type": "Policy / governance"
     },
     {
-      "id": "f41921847d1879e6",
-      "title": "Northern Ireland farmer fined after slurry pollution causes fish kill - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGRTSi1mOTNseVdXMmhOakhwemtMcEhQSm1PRU50MFNOZHAwNlpuY29JX1VtUWotSnFSckx2a0lYelhEbERsNHhwVWtyLWpWQjFWVUtDc1JxU2ZFcjFIUl9YSTVCRFpPaV9rUk1zM1JMMnkzakZiOEN2VDM5RTljY3pNMmliY2lkT01PdkhQNnhaYVdIZUpNazBsamNzSXJvQVV4QjBTdmtkcWx2N3E3TGRUbw?oc=5",
-      "summary": "Northern Ireland farmer fined after slurry pollution causes fish kill Water Magazine",
-      "published": "2026-09-28",
-      "source_id": "google-news-fish-kill-pollution",
-      "source_name": "Google News: fish kills and pollution",
-      "publisher": "Google News: fish kills and pollution",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "incident-alert"
-      ],
-      "score": 90,
-      "freshness_status": "fresh",
-      "freshness_label": "68 days old",
-      "pressure_categories": [
-        "agricultural runoff",
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
       "id": "5821ef6dd0c20b6f",
       "title": "Agri jobs: Meath water quality EIP seeks community animator - Irish Farmers Journal",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZON2w4WXFFUUZYNmpwaXNEdkNFN3l5cldIajhBWXo0aDBPd0g3elFESFFoeW51bkRUaFZ1UHptVUVnaXVwcF9WVnRMbGIwODVKR1hPTlRRcUNsMkdOWlVuUXFUWk02SDhtYWFiTU5KMTBoRmZlRlRhYW9OSjJEOHE2VUthOHdHSGhrajk0X1VpVnBZQjN2cDkxVmgwR0N6UE5HLVViQ2M?oc=5",
@@ -3328,7 +3307,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "63 days old",
+      "freshness_label": "64 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3361,7 +3340,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "74 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "agricultural runoff",
         "policy / governance"
@@ -3392,7 +3371,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "78 days old",
+      "freshness_label": "79 days old",
       "pressure_categories": [
         "agricultural runoff",
         "policy / governance"
@@ -3440,6 +3419,38 @@
       }
     },
     {
+      "id": "dc69883252f20230",
+      "title": "Protecting the River Licky: Farmer-led action supporting water quality and Freshwater Pearl Mussel habitat - Farming Life",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPXzU3Z3ctMFJRa3Z0WUY5MmRueGZZZXFKSjVYTTFXMUVuOG9XRm9JU2xESEpWbnJ2RWtUeUpYZ09QYW03N01GUTdieHltUFNicWRJM1ZTczdfNzdwVjNQMlhsa3E4MFNpX2Jva2dXRmpLTmZPdWt2NTczR0R3dHdmV0RXVHRScDlaWC0wOEd1M0RucE1udHdqXzhqQnVOc0duYnhtREZ6ZHZ5dHdSZmJsb3A3Q2p2VTFKTXNtSzljcFJrZG5NUFNIaWhGMWNSWHg4aC15ak9JejBJRGpvNVk0STVGak9sZw?oc=5",
+      "summary": "Protecting the River Licky: Farmer-led action supporting water quality and Freshwater Pearl Mussel habitat Farming Life",
+      "published": "2026-10-23",
+      "source_id": "google-news-river-ecology-ireland",
+      "source_name": "Google News: river ecology Ireland",
+      "publisher": "Google News: river ecology Ireland",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "biodiversity"
+      ],
+      "score": 88,
+      "freshness_status": "fresh",
+      "freshness_label": "44 days old",
+      "pressure_categories": [
+        "river ecology",
+        "agricultural runoff",
+        "habitat / biodiversity"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "River ecology signal: useful for understanding habitat condition, macroinvertebrates, fish passage, ecological status, and monitoring priorities for Nanny Watch."
+    },
+    {
       "id": "bbaef8519f815e4a",
       "title": "Calls for safer pedestrian access under Laytown railway bridge after ‘near miss’ - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdXhOZ0pLUW5BSVZXZTF2UDNKMGtGVU9HbEpuaXNRUW1rWU56blZDMnZRWm0yRVdCRkNpMTBibnU5eUpnNW56VlNKaXNHVG93WUdKX3ltcjY5M0h0a0h4VlJfb2tlaGNRN3puSTI0bXFROWFqMndvRndkYXBkdnpSZEJEMmctN1lMb1gxN3puUFRueGtUV3FndDJ4emttSTFpRUpYM1V6V2FMb3JfdmZiSlBGVEhMZkduVm1LS2ZmbHlER0tMeXVvWDY3ZU9uTnpBR3I3RE1RWFZueGRMOHkwSlJtSQ?oc=5",
@@ -3456,7 +3467,7 @@
       ],
       "score": 88,
       "freshness_status": "reference",
-      "freshness_label": "206 days old · background",
+      "freshness_label": "207 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3530,7 +3541,7 @@
       ],
       "score": 87,
       "freshness_status": "fresh",
-      "freshness_label": "22 days old",
+      "freshness_label": "23 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3566,7 +3577,7 @@
       ],
       "score": 85,
       "freshness_status": "fresh",
-      "freshness_label": "74 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "agricultural runoff",
         "policy / governance"
@@ -3598,7 +3609,7 @@
       ],
       "score": 85,
       "freshness_status": "reference",
-      "freshness_label": "197 days old · background",
+      "freshness_label": "198 days old · background",
       "pressure_categories": [
         "funding / grant",
         "planning / infrastructure"
@@ -3794,7 +3805,7 @@
       ],
       "score": 84,
       "freshness_status": "fresh",
-      "freshness_label": "17 days old",
+      "freshness_label": "18 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3830,7 +3841,7 @@
       ],
       "score": 84,
       "freshness_status": "reference",
-      "freshness_label": "170 days old · background",
+      "freshness_label": "171 days old · background",
       "pressure_categories": [
         "incident / alert",
         "citizen science / monitoring"
@@ -3859,7 +3870,7 @@
       ],
       "score": 84,
       "freshness_status": "reference",
-      "freshness_label": "171 days old · background",
+      "freshness_label": "172 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3890,7 +3901,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "198 days old · background",
+      "freshness_label": "199 days old · background",
       "pressure_categories": [
         "agricultural runoff",
         "funding / grant",
@@ -3930,7 +3941,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "375 days old · background",
+      "freshness_label": "376 days old · background",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant"
@@ -4028,7 +4039,7 @@
       ],
       "score": 82,
       "freshness_status": "fresh",
-      "freshness_label": "23 days old",
+      "freshness_label": "24 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "planning / infrastructure"
@@ -4132,23 +4143,27 @@
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
     },
     {
-      "id": "21cb28869d35cf6d",
-      "title": "Apply for funding via our Grants Portal here",
-      "url": "https://communityfoundation.smartsimple.ie/s_Login.jsp?lang=1&prole=0",
-      "summary": "Apply for funding via our Grants Portal here",
-      "published": null,
-      "source_id": "community-foundation-ireland-grants",
-      "source_name": "Community Foundation Ireland Grants",
-      "publisher": "Community Foundation Ireland Grants",
+      "id": "41839ab83c04c57c",
+      "title": "River Tees invasive plant species project awarded £3m funding - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnJXUEpwbV9sdE04dHF5ZXRkNFVyZFJPV2gtX0FVaFVTYWR0UVpRMTJqcldGeUVYaWJyVW5PVHF0MzRmZmxPaWRJR3ZvUG9lcnpTaFZNR3ctQQ?oc=5",
+      "summary": "River Tees invasive plant species project awarded £3m funding BBC",
+      "published": "2026-08-06",
+      "source_id": "google-news-invasive-species-water-ireland",
+      "source_name": "Google News: invasive aquatic species Ireland",
+      "publisher": "Google News: invasive aquatic species Ireland",
       "section": "grants-opportunities",
-      "theme": "grant",
+      "theme": "biodiversity",
       "tags": [
+        "biodiversity",
+        "invasive-species",
         "grant"
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "Date unknown",
+      "freshness_label": "122 days old · background",
       "pressure_categories": [
+        "invasive species",
+        "habitat / biodiversity",
         "funding / grant"
       ],
       "local_relevance": {
@@ -4158,10 +4173,10 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, citizen science, engagement, or small catchment actions.",
+      "action_relevance": "Funding signal for the Trust: check whether this can support invasive species, habitat / biodiversity, funding / grant, citizen science, engagement, or small catchment actions.",
       "opportunity_fit": {
-        "fit": "Medium",
-        "score": 63,
+        "fit": "High",
+        "score": 77,
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }

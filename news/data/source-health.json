@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T14:30:37.355232+00:00",
-  "latest_generated_at": "2026-12-05T14:30:25.134245+00:00",
+  "generated_at": "2026-12-06T14:31:38.030035+00:00",
+  "latest_generated_at": "2026-12-06T14:31:27.677116+00:00",
   "total_items": 115,
   "total_sources": 33,
-  "sources_active": 20,
+  "sources_active": 19,
   "sources_checked_no_current_items": 12,
-  "sources_failed": 1,
+  "sources_failed": 2,
   "items_by_section": {
     "grants-opportunities": 20,
     "ireland-catchment-practice": 14,
@@ -20,7 +20,7 @@
     "opportunity_fit": 20,
     "research_use_type": 57
   },
-  "archive_snapshots": 124,
+  "archive_snapshots": 125,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -30,11 +30,11 @@
       "scope": "nanny-delvin local",
       "url": "https://news.google.com/rss/search?q=%28%22Nanny%20Delvin%22%20OR%20%22Nanny-Delvin%22%20OR%20%22River%20Nanny%22%20OR%20%22River%20Delvin%22%20OR%20%22Nanny%20estuary%22%20OR%20%22Delvin%20river%22%29%20%28water%20OR%20river%20OR%20catchment%20OR%20pollution%20OR%20biodiversity%20OR%20restoration%20OR%20flooding%20OR%20estuary%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
+      "status": "checked-no-current-items",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 0,
       "discovered_hint_count": 11,
-      "elapsed_ms": 77,
+      "elapsed_ms": 427,
       "error": null
     },
     {
@@ -45,11 +45,11 @@
       "scope": "east meath local",
       "url": "https://news.google.com/rss/search?q=%28%22East%20Meath%22%20OR%20Laytown%20OR%20Bettystown%20OR%20Mornington%20OR%20Julianstown%20OR%20Gormanston%20OR%20Stamullen%20OR%20Duleek%20OR%20Sonairte%29%20%28water%20quality%20OR%20river%20OR%20estuary%20OR%20biodiversity%20OR%20pollution%20OR%20wetland%20OR%20flooding%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 1,
       "discovered_hint_count": 51,
-      "elapsed_ms": 98,
+      "elapsed_ms": 49,
       "error": null
     },
     {
@@ -60,11 +60,11 @@
       "scope": "julianstown watched project local infrastructure",
       "url": "https://news.google.com/rss/search?q=(%22Julianstown%20Traffic%20Relief%20Scheme%22%20OR%20%22Julianstown%20bypass%22%20OR%20(%22Julianstown%22%20%22R132%22)%20OR%20(%22Julianstown%22%20%22route%20option%22)%20OR%20(%22Julianstown%22%20%22route%20options%22)%20OR%20(%22Julianstown%22%20%22M1%22))&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
-      "http_status": 200,
+      "status": "failed",
+      "http_status": 429,
       "current_item_count": 9,
-      "discovered_hint_count": 14,
-      "elapsed_ms": 87,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 221,
       "error": null
     },
     {
@@ -78,8 +78,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 12,
-      "discovered_hint_count": 58,
-      "elapsed_ms": 124,
+      "discovered_hint_count": 54,
+      "elapsed_ms": 48,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 13,
-      "elapsed_ms": 89,
+      "elapsed_ms": 27,
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 78,
-      "elapsed_ms": 106,
+      "elapsed_ms": 60,
       "error": null
     },
     {
@@ -123,8 +123,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 74,
-      "elapsed_ms": 127,
+      "discovered_hint_count": 73,
+      "elapsed_ms": 56,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 100,
-      "elapsed_ms": 138,
+      "elapsed_ms": 72,
       "error": null
     },
     {
@@ -153,8 +153,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 8,
-      "discovered_hint_count": 71,
-      "elapsed_ms": 100,
+      "discovered_hint_count": 69,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 62,
-      "elapsed_ms": 120,
+      "discovered_hint_count": 60,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -182,9 +182,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
+      "current_item_count": 1,
       "discovered_hint_count": 48,
-      "elapsed_ms": 87,
+      "elapsed_ms": 44,
       "error": null
     },
     {
@@ -199,7 +199,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 78,
-      "elapsed_ms": 121,
+      "elapsed_ms": 60,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 95,
-      "elapsed_ms": 782,
+      "elapsed_ms": 616,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 307,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 191,
+      "elapsed_ms": 93,
       "error": null
     },
     {
@@ -242,9 +242,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 2,
       "discovered_hint_count": 47,
-      "elapsed_ms": 93,
+      "elapsed_ms": 43,
       "error": null
     },
     {
@@ -258,8 +258,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 73,
-      "elapsed_ms": 138,
+      "discovered_hint_count": 74,
+      "elapsed_ms": 58,
       "error": null
     },
     {
@@ -273,8 +273,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 99,
+      "discovered_hint_count": 54,
+      "elapsed_ms": 47,
       "error": null
     },
     {
@@ -285,11 +285,11 @@
       "scope": "ireland invasive ecology",
       "url": "https://news.google.com/rss/search?q=%28invasive%20species%20OR%20invasive%20plant%20OR%20invasive%20aquatic%20OR%20spartina%20OR%20japanese%20knotweed%20OR%20himalayan%20balsam%20OR%20zebra%20mussel%29%20%28river%20OR%20estuary%20OR%20lagoon%20OR%20wetland%20OR%20water%29%20%28Ireland%20OR%20Irish%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
-      "discovered_hint_count": 9,
-      "elapsed_ms": 94,
+      "current_item_count": 1,
+      "discovered_hint_count": 10,
+      "elapsed_ms": 25,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 24,
-      "elapsed_ms": 95,
+      "elapsed_ms": 33,
       "error": null
     },
     {
@@ -319,7 +319,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 49,
-      "elapsed_ms": 81,
+      "elapsed_ms": 44,
       "error": null
     },
     {
@@ -334,7 +334,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 48,
-      "elapsed_ms": 101,
+      "elapsed_ms": 46,
       "error": null
     },
     {
@@ -348,8 +348,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 43,
-      "elapsed_ms": 96,
+      "discovered_hint_count": 42,
+      "elapsed_ms": 44,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 130,
-      "elapsed_ms": 1097,
+      "elapsed_ms": 991,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1095,
+      "elapsed_ms": 915,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 224,
-      "elapsed_ms": 349,
+      "elapsed_ms": 269,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 805,
+      "elapsed_ms": 576,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 932,
+      "elapsed_ms": 889,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 83,
-      "elapsed_ms": 569,
+      "elapsed_ms": 736,
       "error": null
     },
     {
@@ -450,11 +450,11 @@
       "scope": "funding ireland",
       "url": "https://www.communityfoundation.ie/grants/",
       "host": "www.communityfoundation.ie",
-      "status": "active",
+      "status": "checked-no-current-items",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 0,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2332,
+      "elapsed_ms": 1743,
       "error": null
     },
     {
@@ -469,7 +469,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 142,
+      "elapsed_ms": 26,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 74,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 650,
+      "elapsed_ms": 824,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 953,
+      "elapsed_ms": 854,
       "error": null
     }
   ]
