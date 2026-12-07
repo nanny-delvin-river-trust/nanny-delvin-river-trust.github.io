@@ -1,20 +1,16 @@
 {
-  "generated_at": "2026-12-06T14:31:38.031668+00:00",
-  "latest_generated_at": "2026-12-06T14:31:27.677116+00:00",
+  "generated_at": "2026-12-07T17:15:30.401020+00:00",
+  "latest_generated_at": "2026-12-07T17:15:17.487363+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 20,
-    "ireland-catchment-practice": 14,
+    "grants-opportunities": 18,
+    "ireland-catchment-practice": 16,
     "research-papers": 36,
-    "planning-infrastructure": 21,
-    "waterbody-evidence-alerts": 24
+    "planning-infrastructure": 22,
+    "waterbody-evidence-alerts": 23
   },
   "top_pressure_categories": [
-    {
-      "pressure": "NbS / restoration",
-      "count": 34
-    },
     {
       "pressure": "habitat / biodiversity",
       "count": 33
@@ -28,12 +24,16 @@
       "count": 33
     },
     {
+      "pressure": "NbS / restoration",
+      "count": 32
+    },
+    {
       "pressure": "citizen science / monitoring",
-      "count": 29
+      "count": 27
     },
     {
       "pressure": "water quality",
-      "count": 25
+      "count": 26
     },
     {
       "pressure": "agricultural runoff",
@@ -41,49 +41,53 @@
     },
     {
       "pressure": "funding / grant",
-      "count": 20
+      "count": 19
     },
     {
       "pressure": "nutrients",
-      "count": 12
+      "count": 13
     },
     {
       "pressure": "incident / alert",
-      "count": 6
-    },
-    {
-      "pressure": "sediment / hydromorphology",
-      "count": 5
+      "count": 7
     },
     {
       "pressure": "general catchment signal",
+      "count": 4
+    },
+    {
+      "pressure": "sediment / hydromorphology",
       "count": 3
     }
   ],
   "items": [
     {
-      "id": "5dd62ba826a7c1b1",
-      "title": "Inland Fisheries Ireland commits more than €1m to river restoration in 2027 - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0xOSy1zY3djbWU3YlJqQjlIckpVUlkydmZudzBHc2lVODRYWFhNMk9ZTlFkVmdoTXJiSDA3VFZFdmFJcTJnSVRDbkMwOEh1aXE5NEhRcHBJWk9rRmt0Ty1SX2MxOTNvd2RrMnZtMGQtWkppMXNBclh4eVFVVTdoU2hfcmYzdl9ER2p4b2ZHWC1RTGlnWldHR01GSkoxODM5Y1RtQzEyb3hvSkV3bGtBdzdYcG9IbGZqWnhV?oc=5",
+      "id": "561944e2b37bab8b",
+      "title": "Algal Bloom Prompts Water Quality Alert at Mornington’s Mothers Beach - STPL News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTBpdUFmRTRFU3RnUlJTNm5tQ1paOWxWODY2RW9Hd0cyWTFhdXM0X1dMRFNKT1dCTUZ6RXpnNmVsREV0Z1VBaG52OE5XM1lzQ1oxdUFVaGtBT1VkTGdYaWg2cnZGTXh2UE9XZ0N3bXBkWUNQaVhlUXppbXhWZ3NpZllPTVY1elhFS1c4TUoxRWt3Vjc1X0pUWGVmbHdNZzFzTDV5a1FEdVdWSkFmMTZXYkhoNHFIYkE4aG92RlRrOHptaUwzSzI4?oc=5",
       "section": "ireland-catchment-practice",
-      "source_name": "Google News: Ireland water NbS",
-      "published": "2026-11-11",
-      "score": 100,
-      "practical_score": 130.0,
-      "freshness_label": "25 days old",
+      "source_name": "Google News: East Meath water and ecology",
+      "published": "2026-12-07",
+      "score": 88,
+      "practical_score": 136.0,
+      "freshness_label": "0 days old",
       "pressure_categories": [
-        "NbS / restoration"
+        "nutrients",
+        "incident / alert"
       ],
       "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
+        "score": 86,
+        "label": "High local relevance",
         "matched_terms": [
-          "Ireland"
+          "Ireland",
+          "east meath",
+          "meath",
+          "mornington"
         ]
       },
       "opportunity_fit": null,
       "research_use_type": null,
-      "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
       "id": "eacb66a6299c9e28",
@@ -94,7 +98,7 @@
       "published": "2026-09-22",
       "score": 97,
       "practical_score": 137.0,
-      "freshness_label": "75 days old",
+      "freshness_label": "76 days old",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -122,7 +126,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "53 days old",
+      "freshness_label": "54 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -151,7 +155,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "12 days old",
+      "freshness_label": "13 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -175,24 +179,25 @@
       "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, funding / grant, policy / governance, citizen science, engagement, or small catchment actions."
     },
     {
-      "id": "a004ebb6ae505845",
-      "title": "A novel hybrid coagulation-constructed wetland system for the treatment of dairy wastewater",
-      "url": "https://doi.org/10.1016/j.scitotenv.2022.157567",
+      "id": "3e5b259ec20db37b",
+      "title": "Examination of nutrient and sediment loss mitigation for farm roadway runoff on an Irish dairy farm",
+      "url": "https://doi.org/10.1016/j.agwat.2025.110007",
       "section": "research-papers",
-      "source_name": "The Science of The Total Environment",
-      "published": "2022-07-23",
+      "source_name": "Agricultural Water Management",
+      "published": "2025-11-27",
       "score": 100,
-      "practical_score": 139.0,
-      "freshness_label": "2022 · 86 citations · open access",
+      "practical_score": 146.0,
+      "freshness_label": "2025 · 1 citations · open access",
       "pressure_categories": [
         "water quality",
         "agricultural runoff",
         "sediment / hydromorphology",
-        "NbS / restoration"
+        "NbS / restoration",
+        "citizen science / monitoring"
       ],
       "local_relevance": null,
       "opportunity_fit": null,
-      "research_use_type": "NbS effectiveness",
+      "research_use_type": "Review / evidence synthesis",
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, sediment / hydromorphology."
     }
   ]
