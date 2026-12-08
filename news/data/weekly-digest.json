@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-07T17:15:30.401020+00:00",
-  "latest_generated_at": "2026-12-07T17:15:17.487363+00:00",
+  "generated_at": "2026-12-08T16:54:14.212862+00:00",
+  "latest_generated_at": "2026-12-08T16:54:01.128278+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
     "grants-opportunities": 18,
-    "ireland-catchment-practice": 16,
+    "ireland-catchment-practice": 15,
     "research-papers": 36,
-    "planning-infrastructure": 22,
-    "waterbody-evidence-alerts": 23
+    "planning-infrastructure": 21,
+    "waterbody-evidence-alerts": 25
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 33
+      "count": 34
     },
     {
       "pressure": "policy / governance",
@@ -37,11 +37,11 @@
     },
     {
       "pressure": "agricultural runoff",
-      "count": 23
+      "count": 24
     },
     {
       "pressure": "funding / grant",
-      "count": 19
+      "count": 20
     },
     {
       "pressure": "nutrients",
@@ -52,11 +52,11 @@
       "count": 7
     },
     {
-      "pressure": "general catchment signal",
-      "count": 4
+      "pressure": "sediment / hydromorphology",
+      "count": 3
     },
     {
-      "pressure": "sediment / hydromorphology",
+      "pressure": "research evidence",
       "count": 3
     }
   ],
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "0 days old",
+      "freshness_label": "1 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -90,32 +90,35 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
-      "id": "eacb66a6299c9e28",
-      "title": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZrVlZDRndycFNvWVlfZThjWkM1TUtOOGZ4RUNYeTc4TzRGeFpMZmZjcWtBXy0wb1VPUDQ5dG1Ea3hnQVlXTVlDWEY3d21ZeTRNN3hJbTdFc2gwWTFyX2xhVzR1VC1tMDFiS3RxeG9BWWZNb1NyUThUNW1LTGQyVXFBU0REMW9kZHR4X1VfYVB2eUIydkFDSzdmb29OYUF3aWFzZjdKWnFLZ1RaRm1YVlJleFVUYXJTUUhBUlEydDZxVE9oQ0F5aDE2dmI0M0FpZzFpRTJ1ZTk3UHRRWXRR?oc=5",
+      "id": "a38c861f5124c0a5",
+      "title": "New citizen science app launched to help communities monitor Ireland’s rivers - Farming Life",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRm05Q2dfQUlxZ0t0R1V4WXpmV3Fza2JaRHJrSTNIMTF5OGtvODlldjR2djRQeEhXUER6MWY5SDB3UGE4Z1ZVZUE2ZGlGODN3VHdKei1HNnNpdUw2S2dmWjg4VmZzLWNUT21GWmNKMEF5emFRLVZEUHBlbG5lN1NZeXNqb3hyc2FQanRiNWgwRGRYY2d1VlBOMWN2QWFISmEzbHJFT1BsM1YxZS1QTTh3N09kYnpKcHNDZ0Q3U01xeUxWZFVBNDdYZ1Q5RUc?oc=5",
       "section": "waterbody-evidence-alerts",
-      "source_name": "Google News: Meath Louth Fingal catchment signals",
-      "published": "2026-09-22",
-      "score": 97,
-      "practical_score": 137.0,
-      "freshness_label": "76 days old",
+      "source_name": "Google News: water and biodiversity grants Ireland",
+      "published": "2026-09-28",
+      "score": 90,
+      "practical_score": 140.0,
+      "freshness_label": "71 days old",
       "pressure_categories": [
-        "incident / alert"
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "funding / grant"
       ],
       "local_relevance": {
-        "score": 90,
-        "label": "High local relevance",
+        "score": 10,
+        "label": "Ireland-wide relevance",
         "matched_terms": [
-          "Ireland",
-          "fingal",
-          "louth",
-          "louth county council",
-          "meath"
+          "Ireland"
         ]
       },
-      "opportunity_fit": null,
-      "research_use_type": null,
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 89,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      },
+      "research_use_type": "Monitoring method",
+      "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, citizen science / monitoring, funding / grant, citizen science, engagement, or small catchment actions."
     },
     {
       "id": "56b9c538d44d60e6",
@@ -126,7 +129,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "54 days old",
+      "freshness_label": "55 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -155,7 +158,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "13 days old",
+      "freshness_label": "14 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",

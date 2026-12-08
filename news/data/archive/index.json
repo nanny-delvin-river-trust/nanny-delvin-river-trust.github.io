@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-07T17:15:17.495180+00:00",
+  "generated_at": "2026-12-08T16:54:01.137046+00:00",
   "snapshots": [
+    {
+      "date": "2026-12-08",
+      "path": "data/archive/2026-12-08.json",
+      "count": 115,
+      "generated_at": "2026-12-08T16:54:01.128278+00:00"
+    },
     {
       "date": "2026-12-07",
       "path": "data/archive/2026-12-07.json",
