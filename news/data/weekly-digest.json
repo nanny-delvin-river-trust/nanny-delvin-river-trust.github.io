@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-08T16:54:14.212862+00:00",
-  "latest_generated_at": "2026-12-08T16:54:01.128278+00:00",
+  "generated_at": "2026-12-09T19:07:06.430760+00:00",
+  "latest_generated_at": "2026-12-09T19:06:53.382191+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
     "grants-opportunities": 18,
-    "ireland-catchment-practice": 15,
+    "ireland-catchment-practice": 16,
     "research-papers": 36,
-    "planning-infrastructure": 21,
+    "planning-infrastructure": 20,
     "waterbody-evidence-alerts": 25
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 34
+      "count": 36
     },
     {
       "pressure": "policy / governance",
@@ -21,11 +21,11 @@
     },
     {
       "pressure": "planning / infrastructure",
-      "count": 33
+      "count": 32
     },
     {
       "pressure": "NbS / restoration",
-      "count": 32
+      "count": 31
     },
     {
       "pressure": "citizen science / monitoring",
@@ -33,11 +33,11 @@
     },
     {
       "pressure": "water quality",
-      "count": 26
+      "count": 25
     },
     {
       "pressure": "agricultural runoff",
-      "count": 24
+      "count": 25
     },
     {
       "pressure": "funding / grant",
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "1 days old",
+      "freshness_label": "2 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -98,7 +98,7 @@
       "published": "2026-09-28",
       "score": 90,
       "practical_score": 140.0,
-      "freshness_label": "71 days old",
+      "freshness_label": "72 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -129,7 +129,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "55 days old",
+      "freshness_label": "56 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -158,7 +158,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "14 days old",
+      "freshness_label": "15 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
