@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T19:07:06.429317+00:00",
-  "latest_generated_at": "2026-12-09T19:06:53.382191+00:00",
+  "generated_at": "2026-12-10T21:00:48.879245+00:00",
+  "latest_generated_at": "2026-12-10T21:00:33.384711+00:00",
   "total_items": 115,
   "total_sources": 33,
-  "sources_active": 19,
-  "sources_checked_no_current_items": 13,
-  "sources_failed": 1,
+  "sources_active": 21,
+  "sources_checked_no_current_items": 10,
+  "sources_failed": 2,
   "items_by_section": {
-    "grants-opportunities": 18,
-    "ireland-catchment-practice": 16,
+    "grants-opportunities": 20,
+    "ireland-catchment-practice": 13,
     "research-papers": 36,
-    "planning-infrastructure": 20,
+    "planning-infrastructure": 21,
     "waterbody-evidence-alerts": 25
   },
   "annotation_coverage": {
     "action_relevance": 115,
     "pressure_categories": 115,
     "local_relevance": 79,
-    "opportunity_fit": 20,
+    "opportunity_fit": 22,
     "research_use_type": 58
   },
-  "archive_snapshots": 128,
+  "archive_snapshots": 129,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -30,11 +30,11 @@
       "scope": "nanny-delvin local",
       "url": "https://news.google.com/rss/search?q=%28%22Nanny%20Delvin%22%20OR%20%22Nanny-Delvin%22%20OR%20%22River%20Nanny%22%20OR%20%22River%20Delvin%22%20OR%20%22Nanny%20estuary%22%20OR%20%22Delvin%20river%22%29%20%28water%20OR%20river%20OR%20catchment%20OR%20pollution%20OR%20biodiversity%20OR%20restoration%20OR%20flooding%20OR%20estuary%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
-      "discovered_hint_count": 11,
-      "elapsed_ms": 304,
+      "current_item_count": 1,
+      "discovered_hint_count": 12,
+      "elapsed_ms": 88,
       "error": null
     },
     {
@@ -47,9 +47,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
-      "discovered_hint_count": 54,
-      "elapsed_ms": 52,
+      "current_item_count": 1,
+      "discovered_hint_count": 55,
+      "elapsed_ms": 127,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "http_status": 200,
       "current_item_count": 7,
       "discovered_hint_count": 11,
-      "elapsed_ms": 35,
+      "elapsed_ms": 68,
       "error": null
     },
     {
@@ -77,9 +77,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 13,
+      "current_item_count": 14,
       "discovered_hint_count": 55,
-      "elapsed_ms": 55,
+      "elapsed_ms": 119,
       "error": null
     },
     {
@@ -93,8 +93,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 14,
-      "elapsed_ms": 33,
+      "discovered_hint_count": 15,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 79,
-      "elapsed_ms": 59,
+      "elapsed_ms": 127,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 73,
-      "elapsed_ms": 58,
+      "elapsed_ms": 128,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 6,
+      "current_item_count": 3,
       "discovered_hint_count": 100,
-      "elapsed_ms": 82,
+      "elapsed_ms": 120,
       "error": null
     },
     {
@@ -150,11 +150,11 @@
       "scope": "ireland",
       "url": "https://news.google.com/rss/search?q=%28nature-based%20solutions%20OR%20wetland%20OR%20riparian%20buffer%20OR%20pond%20OR%20rewetting%20OR%20river%20restoration%29%20%28water%20OR%20catchment%20OR%20river%29%20Ireland&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
-      "http_status": 200,
+      "status": "failed",
+      "http_status": 429,
       "current_item_count": 6,
-      "discovered_hint_count": 71,
-      "elapsed_ms": 57,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 282,
       "error": null
     },
     {
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 59,
-      "elapsed_ms": 57,
+      "discovered_hint_count": 60,
+      "elapsed_ms": 116,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 49,
-      "elapsed_ms": 47,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -198,8 +198,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 79,
-      "elapsed_ms": 62,
+      "discovered_hint_count": 78,
+      "elapsed_ms": 124,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 95,
-      "elapsed_ms": 886,
+      "elapsed_ms": 790,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 349,
-      "elapsed_ms": 1293,
+      "elapsed_ms": 2072,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 48,
-      "elapsed_ms": 50,
+      "elapsed_ms": 106,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 57,
+      "elapsed_ms": 119,
       "error": null
     },
     {
@@ -273,8 +273,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 45,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 89,
       "error": null
     },
     {
@@ -285,11 +285,11 @@
       "scope": "ireland invasive ecology",
       "url": "https://news.google.com/rss/search?q=%28invasive%20species%20OR%20invasive%20plant%20OR%20invasive%20aquatic%20OR%20spartina%20OR%20japanese%20knotweed%20OR%20himalayan%20balsam%20OR%20zebra%20mussel%29%20%28river%20OR%20estuary%20OR%20lagoon%20OR%20wetland%20OR%20water%29%20%28Ireland%20OR%20Irish%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 1,
       "discovered_hint_count": 9,
-      "elapsed_ms": 79,
+      "elapsed_ms": 87,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 25,
-      "elapsed_ms": 39,
+      "elapsed_ms": 69,
       "error": null
     },
     {
@@ -318,8 +318,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 51,
-      "elapsed_ms": 47,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 94,
       "error": null
     },
     {
@@ -333,8 +333,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 46,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 107,
       "error": null
     },
     {
@@ -348,8 +348,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 45,
-      "elapsed_ms": 47,
+      "discovered_hint_count": 46,
+      "elapsed_ms": 102,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 130,
-      "elapsed_ms": 1279,
+      "elapsed_ms": 1688,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1051,
+      "elapsed_ms": 1306,
       "error": null
     },
     {
@@ -393,8 +393,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 6,
-      "discovered_hint_count": 224,
-      "elapsed_ms": 355,
+      "discovered_hint_count": 223,
+      "elapsed_ms": 471,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 702,
+      "elapsed_ms": 810,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 907,
+      "elapsed_ms": 947,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 718,
+      "elapsed_ms": 706,
       "error": null
     },
     {
@@ -450,11 +450,11 @@
       "scope": "funding ireland",
       "url": "https://www.communityfoundation.ie/grants/",
       "host": "www.communityfoundation.ie",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2064,
+      "elapsed_ms": 2428,
       "error": null
     },
     {
@@ -466,10 +466,10 @@
       "url": "https://cinea.ec.europa.eu/programmes/life/calls-proposals_en",
       "host": "cinea.ec.europa.eu",
       "status": "failed",
-      "http_status": 429,
+      "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 494,
+      "elapsed_ms": 99,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 76,
+      "elapsed_ms": 88,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 747,
+      "elapsed_ms": 861,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 899,
+      "elapsed_ms": 853,
       "error": null
     }
   ]
