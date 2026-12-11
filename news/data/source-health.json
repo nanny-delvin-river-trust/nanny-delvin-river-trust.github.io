@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-10T21:00:48.879245+00:00",
-  "latest_generated_at": "2026-12-10T21:00:33.384711+00:00",
+  "generated_at": "2026-12-11T22:07:32.745643+00:00",
+  "latest_generated_at": "2026-12-11T22:07:18.048575+00:00",
   "total_items": 115,
   "total_sources": 33,
   "sources_active": 21,
   "sources_checked_no_current_items": 10,
   "sources_failed": 2,
   "items_by_section": {
-    "grants-opportunities": 20,
-    "ireland-catchment-practice": 13,
+    "grants-opportunities": 19,
+    "ireland-catchment-practice": 15,
+    "planning-infrastructure": 20,
     "research-papers": 36,
-    "planning-infrastructure": 21,
     "waterbody-evidence-alerts": 25
   },
   "annotation_coverage": {
     "action_relevance": 115,
     "pressure_categories": 115,
     "local_relevance": 79,
-    "opportunity_fit": 22,
-    "research_use_type": 58
+    "opportunity_fit": 21,
+    "research_use_type": 59
   },
-  "archive_snapshots": 129,
+  "archive_snapshots": 130,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -33,8 +33,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 12,
-      "elapsed_ms": 88,
+      "discovered_hint_count": 11,
+      "elapsed_ms": 54,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 55,
-      "elapsed_ms": 127,
+      "discovered_hint_count": 63,
+      "elapsed_ms": 84,
       "error": null
     },
     {
@@ -62,9 +62,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 7,
-      "discovered_hint_count": 11,
-      "elapsed_ms": 68,
+      "current_item_count": 8,
+      "discovered_hint_count": 12,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -77,9 +77,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 14,
-      "discovered_hint_count": 55,
-      "elapsed_ms": 119,
+      "current_item_count": 12,
+      "discovered_hint_count": 66,
+      "elapsed_ms": 108,
       "error": null
     },
     {
@@ -93,8 +93,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 15,
-      "elapsed_ms": 66,
+      "discovered_hint_count": 14,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -108,8 +108,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 79,
-      "elapsed_ms": 127,
+      "discovered_hint_count": 78,
+      "elapsed_ms": 74,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 73,
-      "elapsed_ms": 128,
+      "elapsed_ms": 76,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 3,
+      "current_item_count": 5,
       "discovered_hint_count": 100,
-      "elapsed_ms": 120,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -150,11 +150,11 @@
       "scope": "ireland",
       "url": "https://news.google.com/rss/search?q=%28nature-based%20solutions%20OR%20wetland%20OR%20riparian%20buffer%20OR%20pond%20OR%20rewetting%20OR%20river%20restoration%29%20%28water%20OR%20catchment%20OR%20river%29%20Ireland&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "failed",
-      "http_status": 429,
+      "status": "active",
+      "http_status": 200,
       "current_item_count": 6,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 282,
+      "discovered_hint_count": 71,
+      "elapsed_ms": 73,
       "error": null
     },
     {
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 60,
-      "elapsed_ms": 116,
+      "discovered_hint_count": 61,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 49,
-      "elapsed_ms": 85,
+      "elapsed_ms": 59,
       "error": null
     },
     {
@@ -199,7 +199,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 78,
-      "elapsed_ms": 124,
+      "elapsed_ms": 74,
       "error": null
     },
     {
@@ -213,8 +213,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 95,
-      "elapsed_ms": 790,
+      "discovered_hint_count": 96,
+      "elapsed_ms": 1163,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 349,
-      "elapsed_ms": 2072,
+      "elapsed_ms": 1770,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 48,
-      "elapsed_ms": 106,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 119,
+      "elapsed_ms": 78,
       "error": null
     },
     {
@@ -273,8 +273,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 48,
-      "elapsed_ms": 89,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 57,
       "error": null
     },
     {
@@ -288,8 +288,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 9,
-      "elapsed_ms": 87,
+      "discovered_hint_count": 10,
+      "elapsed_ms": 49,
       "error": null
     },
     {
@@ -300,11 +300,11 @@
       "scope": "ireland agriculture policy",
       "url": "https://news.google.com/rss/search?q=%28Nitrates%20Action%20Programme%20OR%20nitrates%20derogation%20OR%20closed%20period%20OR%20slurry%20spreading%20dates%20OR%20fertiliser%20spreading%20dates%29%20%28Ireland%20OR%20Irish%29%20%28water%20quality%20OR%20rain%20OR%20runoff%20OR%20farmers%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "checked-no-current-items",
-      "http_status": 200,
+      "status": "failed",
+      "http_status": 429,
       "current_item_count": 0,
-      "discovered_hint_count": 25,
-      "elapsed_ms": 69,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 463,
       "error": null
     },
     {
@@ -318,8 +318,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 94,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -333,8 +333,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 107,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 46,
-      "elapsed_ms": 102,
+      "elapsed_ms": 59,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 130,
-      "elapsed_ms": 1688,
+      "elapsed_ms": 1126,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1306,
+      "elapsed_ms": 1202,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 471,
+      "elapsed_ms": 437,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 810,
+      "elapsed_ms": 1162,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 947,
+      "elapsed_ms": 981,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 706,
+      "elapsed_ms": 723,
       "error": null
     },
     {
@@ -450,11 +450,11 @@
       "scope": "funding ireland",
       "url": "https://www.communityfoundation.ie/grants/",
       "host": "www.communityfoundation.ie",
-      "status": "active",
+      "status": "checked-no-current-items",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 0,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2428,
+      "elapsed_ms": 2234,
       "error": null
     },
     {
@@ -469,7 +469,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 99,
+      "elapsed_ms": 43,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 88,
+      "elapsed_ms": 67,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 861,
+      "elapsed_ms": 798,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 853,
+      "elapsed_ms": 1046,
       "error": null
     }
   ]
