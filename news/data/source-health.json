@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:53:43.261206+00:00",
-  "latest_generated_at": "2026-12-12T20:53:29.062601+00:00",
+  "generated_at": "2026-12-13T20:04:36.620211+00:00",
+  "latest_generated_at": "2026-12-13T20:04:21.302676+00:00",
   "total_items": 115,
   "total_sources": 33,
   "sources_active": 21,
@@ -8,19 +8,19 @@
   "sources_failed": 1,
   "items_by_section": {
     "grants-opportunities": 19,
-    "ireland-catchment-practice": 15,
-    "planning-infrastructure": 21,
+    "ireland-catchment-practice": 16,
+    "planning-infrastructure": 19,
     "research-papers": 36,
-    "waterbody-evidence-alerts": 24
+    "waterbody-evidence-alerts": 25
   },
   "annotation_coverage": {
     "action_relevance": 115,
     "pressure_categories": 115,
     "local_relevance": 79,
     "opportunity_fit": 21,
-    "research_use_type": 58
+    "research_use_type": 59
   },
-  "archive_snapshots": 131,
+  "archive_snapshots": 132,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -34,7 +34,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 11,
-      "elapsed_ms": 60,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 57,
-      "elapsed_ms": 74,
+      "discovered_hint_count": 61,
+      "elapsed_ms": 79,
       "error": null
     },
     {
@@ -62,9 +62,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 8,
-      "discovered_hint_count": 12,
-      "elapsed_ms": 50,
+      "current_item_count": 6,
+      "discovered_hint_count": 11,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -78,8 +78,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 13,
-      "discovered_hint_count": 59,
-      "elapsed_ms": 78,
+      "discovered_hint_count": 60,
+      "elapsed_ms": 79,
       "error": null
     },
     {
@@ -93,8 +93,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 13,
-      "elapsed_ms": 57,
+      "discovered_hint_count": 12,
+      "elapsed_ms": 58,
       "error": null
     },
     {
@@ -108,8 +108,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 78,
-      "elapsed_ms": 84,
+      "discovered_hint_count": 79,
+      "elapsed_ms": 83,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 72,
-      "elapsed_ms": 82,
+      "elapsed_ms": 84,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
+      "current_item_count": 6,
       "discovered_hint_count": 100,
-      "elapsed_ms": 90,
+      "elapsed_ms": 102,
       "error": null
     },
     {
@@ -152,9 +152,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 7,
-      "discovered_hint_count": 65,
-      "elapsed_ms": 77,
+      "current_item_count": 6,
+      "discovered_hint_count": 63,
+      "elapsed_ms": 80,
       "error": null
     },
     {
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 62,
-      "elapsed_ms": 87,
+      "discovered_hint_count": 58,
+      "elapsed_ms": 69,
       "error": null
     },
     {
@@ -183,8 +183,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 72,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 63,
       "error": null
     },
     {
@@ -198,8 +198,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 78,
-      "elapsed_ms": 90,
+      "discovered_hint_count": 79,
+      "elapsed_ms": 80,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 93,
-      "elapsed_ms": 830,
+      "elapsed_ms": 761,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 349,
-      "elapsed_ms": 762,
+      "elapsed_ms": 2757,
       "error": null
     },
     {
@@ -242,9 +242,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 48,
-      "elapsed_ms": 63,
+      "current_item_count": 2,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 83,
       "error": null
     },
     {
@@ -258,8 +258,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 76,
-      "elapsed_ms": 82,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -273,8 +273,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 75,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 59,
       "error": null
     },
     {
@@ -289,7 +289,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 10,
-      "elapsed_ms": 66,
+      "elapsed_ms": 47,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 25,
-      "elapsed_ms": 53,
+      "elapsed_ms": 51,
       "error": null
     },
     {
@@ -318,8 +318,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 48,
-      "elapsed_ms": 61,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -333,8 +333,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 50,
-      "elapsed_ms": 66,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 64,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 130,
-      "elapsed_ms": 1079,
+      "elapsed_ms": 1163,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1102,
+      "elapsed_ms": 1170,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 407,
+      "elapsed_ms": 381,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 921,
+      "elapsed_ms": 872,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 979,
+      "elapsed_ms": 1003,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 728,
+      "elapsed_ms": 653,
       "error": null
     },
     {
@@ -454,7 +454,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2702,
+      "elapsed_ms": 2320,
       "error": null
     },
     {
@@ -469,7 +469,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 1020,
+      "elapsed_ms": 777,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 55,
+      "elapsed_ms": 81,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 1093,
+      "elapsed_ms": 889,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 890,
+      "elapsed_ms": 888,
       "error": null
     }
   ]
