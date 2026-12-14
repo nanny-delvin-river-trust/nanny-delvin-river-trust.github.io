@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T20:04:36.620211+00:00",
-  "latest_generated_at": "2026-12-13T20:04:21.302676+00:00",
+  "generated_at": "2026-12-14T22:56:31.189218+00:00",
+  "latest_generated_at": "2026-12-14T22:56:18.622706+00:00",
   "total_items": 115,
   "total_sources": 33,
   "sources_active": 21,
-  "sources_checked_no_current_items": 11,
-  "sources_failed": 1,
+  "sources_checked_no_current_items": 10,
+  "sources_failed": 2,
   "items_by_section": {
     "grants-opportunities": 19,
-    "ireland-catchment-practice": 16,
-    "planning-infrastructure": 19,
+    "ireland-catchment-practice": 13,
+    "planning-infrastructure": 22,
     "research-papers": 36,
     "waterbody-evidence-alerts": 25
   },
@@ -18,9 +18,9 @@
     "pressure_categories": 115,
     "local_relevance": 79,
     "opportunity_fit": 21,
-    "research_use_type": 59
+    "research_use_type": 57
   },
-  "archive_snapshots": 132,
+  "archive_snapshots": 133,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -34,7 +34,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 11,
-      "elapsed_ms": 55,
+      "elapsed_ms": 37,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 61,
-      "elapsed_ms": 79,
+      "discovered_hint_count": 58,
+      "elapsed_ms": 114,
       "error": null
     },
     {
@@ -62,9 +62,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 6,
+      "current_item_count": 7,
       "discovered_hint_count": 11,
-      "elapsed_ms": 55,
+      "elapsed_ms": 30,
       "error": null
     },
     {
@@ -77,9 +77,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 13,
+      "current_item_count": 15,
       "discovered_hint_count": 60,
-      "elapsed_ms": 79,
+      "elapsed_ms": 60,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 12,
-      "elapsed_ms": 58,
+      "elapsed_ms": 31,
       "error": null
     },
     {
@@ -108,8 +108,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 79,
-      "elapsed_ms": 83,
+      "discovered_hint_count": 78,
+      "elapsed_ms": 121,
       "error": null
     },
     {
@@ -123,8 +123,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 72,
-      "elapsed_ms": 84,
+      "discovered_hint_count": 73,
+      "elapsed_ms": 56,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 6,
+      "current_item_count": 5,
       "discovered_hint_count": 100,
-      "elapsed_ms": 102,
+      "elapsed_ms": 64,
       "error": null
     },
     {
@@ -153,8 +153,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 6,
-      "discovered_hint_count": 63,
-      "elapsed_ms": 80,
+      "discovered_hint_count": 64,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 58,
-      "elapsed_ms": 69,
+      "discovered_hint_count": 60,
+      "elapsed_ms": 116,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 50,
-      "elapsed_ms": 63,
+      "elapsed_ms": 42,
       "error": null
     },
     {
@@ -198,8 +198,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 2,
-      "discovered_hint_count": 79,
-      "elapsed_ms": 80,
+      "discovered_hint_count": 78,
+      "elapsed_ms": 56,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 93,
-      "elapsed_ms": 761,
+      "elapsed_ms": 753,
       "error": null
     },
     {
@@ -228,8 +228,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 349,
-      "elapsed_ms": 2757,
+      "discovered_hint_count": 350,
+      "elapsed_ms": 1219,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 49,
-      "elapsed_ms": 83,
+      "elapsed_ms": 46,
       "error": null
     },
     {
@@ -258,8 +258,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 77,
-      "elapsed_ms": 85,
+      "discovered_hint_count": 76,
+      "elapsed_ms": 55,
       "error": null
     },
     {
@@ -273,8 +273,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 48,
-      "elapsed_ms": 59,
+      "discovered_hint_count": 49,
+      "elapsed_ms": 43,
       "error": null
     },
     {
@@ -289,7 +289,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 10,
-      "elapsed_ms": 47,
+      "elapsed_ms": 29,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 25,
-      "elapsed_ms": 51,
+      "elapsed_ms": 40,
       "error": null
     },
     {
@@ -318,8 +318,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 66,
+      "discovered_hint_count": 48,
+      "elapsed_ms": 41,
       "error": null
     },
     {
@@ -332,9 +332,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 49,
-      "elapsed_ms": 64,
+      "current_item_count": 2,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 47,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 45,
-      "elapsed_ms": 69,
+      "elapsed_ms": 47,
       "error": null
     },
     {
@@ -360,11 +360,11 @@
       "scope": "ireland institutional",
       "url": "https://www.catchments.ie/",
       "host": "www.catchments.ie",
-      "status": "active",
-      "http_status": 200,
-      "current_item_count": 5,
-      "discovered_hint_count": 130,
-      "elapsed_ms": 1163,
+      "status": "failed",
+      "http_status": 403,
+      "current_item_count": 0,
+      "discovered_hint_count": 0,
+      "elapsed_ms": 322,
       "error": null
     },
     {
@@ -377,9 +377,9 @@
       "host": "lawaters.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 117,
-      "elapsed_ms": 1170,
+      "current_item_count": 2,
+      "discovered_hint_count": 116,
+      "elapsed_ms": 2168,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 381,
+      "elapsed_ms": 335,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 872,
+      "elapsed_ms": 665,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 1003,
+      "elapsed_ms": 864,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 653,
+      "elapsed_ms": 502,
       "error": null
     },
     {
@@ -450,11 +450,11 @@
       "scope": "funding ireland",
       "url": "https://www.communityfoundation.ie/grants/",
       "host": "www.communityfoundation.ie",
-      "status": "checked-no-current-items",
+      "status": "active",
       "http_status": 200,
-      "current_item_count": 0,
+      "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2320,
+      "elapsed_ms": 2433,
       "error": null
     },
     {
@@ -466,10 +466,10 @@
       "url": "https://cinea.ec.europa.eu/programmes/life/calls-proposals_en",
       "host": "cinea.ec.europa.eu",
       "status": "failed",
-      "http_status": 404,
+      "http_status": 429,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 777,
+      "elapsed_ms": 460,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 81,
+      "elapsed_ms": 67,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 94,
-      "elapsed_ms": 889,
+      "elapsed_ms": 767,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 888,
+      "elapsed_ms": 684,
       "error": null
     }
   ]
