@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-16T01:23:06.114888+00:00",
-  "latest_generated_at": "2026-12-16T01:22:35.353304+00:00",
+  "generated_at": "2026-12-16T16:06:53.971018+00:00",
+  "latest_generated_at": "2026-12-16T16:06:41.489455+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 18,
-    "ireland-catchment-practice": 12,
-    "planning-infrastructure": 23,
+    "ireland-catchment-practice": 17,
+    "grants-opportunities": 19,
+    "planning-infrastructure": 14,
     "research-papers": 36,
-    "waterbody-evidence-alerts": 26
+    "waterbody-evidence-alerts": 29
   },
   "top_pressure_categories": [
     {
       "pressure": "habitat / biodiversity",
-      "count": 37
-    },
-    {
-      "pressure": "planning / infrastructure",
-      "count": 35
+      "count": 38
     },
     {
       "pressure": "policy / governance",
-      "count": 28
+      "count": 31
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 27
+      "count": 29
+    },
+    {
+      "pressure": "planning / infrastructure",
+      "count": 28
     },
     {
       "pressure": "water quality",
       "count": 25
     },
     {
-      "pressure": "NbS / restoration",
+      "pressure": "agricultural runoff",
       "count": 22
     },
     {
-      "pressure": "agricultural runoff",
+      "pressure": "funding / grant",
       "count": 21
     },
     {
-      "pressure": "funding / grant",
-      "count": 20
+      "pressure": "NbS / restoration",
+      "count": 21
     },
     {
       "pressure": "nutrients",
@@ -53,11 +53,11 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 10
+      "count": 11
     },
     {
-      "pressure": "sediment / hydromorphology",
-      "count": 4
+      "pressure": "septic / domestic wastewater",
+      "count": 5
     }
   ],
   "items": [
@@ -121,15 +121,15 @@
       "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, citizen science / monitoring, funding / grant, citizen science, engagement, or small catchment actions."
     },
     {
-      "id": "56b9c538d44d60e6",
-      "title": "Road layout and limited land availability may hamper safe pedestrian crossing works at Laytown station, cllrs told - Meath Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkNSeGNWMW9BdFpvejVtZjd2aGdxMnlndF9Da2ZEYWgxRy11WVAycUJIQk0wRW5aamRrcDJINWdlVXdZdGQxeUZ0bHZsek9GQng0b2JKV0t1dUdYeGUtWjNjNkFOMnNmNEQ1UnBDSlR3MnNic1plVGRCUGwtVDE0cEVpNzVYYXhMR21jcjN0WFFjX1RuVjE2VFhJOVZzSExyZmkyNktLM2xWTF9RVW0tTlpmbF9ySWFvVHZCN2FyaEl3MVBsV1dGZ2M0YVVBTkdKa2lfNkNQekFaN2NLOWlKbkpkQ1hxRDhkU3lV?oc=5",
+      "id": "b0251d564a177c36",
+      "title": "Julianstown Traffic Relief Scheme at heart of new residents’ group - Drogheda Life",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOVZlVGFaTVRSTGZEemFob1E3ZkRCQ2NuaXU0M2ktdW5rR1lCWU1QWFBZYzJ1N3JCV2w4dTRRdVlidmFvaDVBVkNGVjNTSlk5QTNPanlzM3Z6dU5GMjdxSm9QSjlZTF9sWmxoanNKTEZiVEZZLWEweE9KZHRIWWJrVEc0Rm1oQQ?oc=5",
       "section": "planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "published": "2026-10-14",
+      "source_name": "Google News: Meath Council Julianstown scheme",
+      "published": "2026-09-29",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "63 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -138,8 +138,8 @@
         "label": "High local relevance",
         "matched_terms": [
           "delvin",
-          "east meath",
-          "laytown",
+          "julianstown",
+          "julianstown traffic relief scheme",
           "meath",
           "nanny",
           "nanny-delvin"
