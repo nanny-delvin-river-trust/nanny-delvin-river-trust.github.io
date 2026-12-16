@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:56:18.622706+00:00",
+  "generated_at": "2026-12-16T01:22:35.353304+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -49,7 +49,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "20 days old",
+      "freshness_label": "22 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -88,7 +88,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "25 days old",
+      "freshness_label": "27 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -123,7 +123,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "33 days old",
+      "freshness_label": "35 days old",
       "pressure_categories": [
         "NbS / restoration"
       ],
@@ -153,7 +153,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "61 days old",
+      "freshness_label": "63 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -188,7 +188,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "62 days old",
+      "freshness_label": "64 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -230,7 +230,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "76 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -272,7 +272,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "76 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -308,7 +308,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "79 days old",
+      "freshness_label": "81 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -334,42 +334,6 @@
       }
     },
     {
-      "id": "532cf8685669d419",
-      "title": "€9m Balbriggan road scheme gets green light with up to 1,200 jobs promised - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU0xWSVNaMDdyV0ZWRFB3NEgzQS1IQUptZXg4YzBZYllsRjBOUEpQdmRybmtUZ2piMHVGR29GYWMtQWZINTFZY014ZzhjSHJqV1ZrRFlpMTg5UnVWVkZuYTNId08waDZWZTJwbVlQQnFyODByN1FLLXdCeXNhMkh3amMzQXIxMjIxbDFVY2xabnRmRnUzSFU1SnRLR1dDQzlUcmNaQXNMN1ZFbWdCS0RSUnpyTmU4ZENScjM3ZnhDbXlELTVSYUUzbGFB?oc=5",
-      "summary": "€9m Balbriggan road scheme gets green light with up to 1,200 jobs promised Irish Independent",
-      "published": "2026-09-16",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 100,
-      "freshness_status": "fresh",
-      "freshness_label": "89 days old",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "balbriggan",
-          "delvin",
-          "east meath",
-          "meath",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
-    },
-    {
       "id": "490e83c525854e5c",
       "title": "Councillors back no confidence motion in traffic relief options for East Meath village plagued by congestion - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSlBPbmF4RmRuTkptQXBZbVVnX09OUEJkNW1QXzBnYlFsdEpETWJZbUt1RnViVWVHcS0yZTRrYmFOYjNlMFMzX2ZFVllBN0txMzhCRHNJSWJ2MmtyOUJ4dkNlOFk3cWtMMThUZVZXUnIxc2pwT2ZUYXB4TU1xVU03eUl4WXRyTW9LaGZzRWxxTFlidjRQd2NMc1ZSS21wczlnb3ZYcm9iNklJbmZyaHliUHZtUGNjdm9KU0IwMGNNcmZNNEdTWTdROF8wdWZUZUJjeGRqR0dOenhvSzVfYnN3VVoyTklTTmRLdXBDU0dkWEx5dlVxc3hUcg?oc=5",
@@ -386,7 +350,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "91 days old · background",
+      "freshness_label": "93 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -421,7 +385,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "98 days old · background",
+      "freshness_label": "100 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -461,7 +425,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "104 days old · background",
+      "freshness_label": "106 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -502,7 +466,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "118 days old · background",
+      "freshness_label": "120 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -544,7 +508,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "133 days old · background",
+      "freshness_label": "135 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -585,7 +549,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "139 days old · background",
+      "freshness_label": "141 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -627,7 +591,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "179 days old · background",
+      "freshness_label": "181 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -739,7 +703,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "298 days old · background",
+      "freshness_label": "300 days old · background",
       "pressure_categories": [
         "funding / grant",
         "planning / infrastructure"
@@ -788,7 +752,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "299 days old · background",
+      "freshness_label": "301 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -902,7 +866,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "482 days old · background",
+      "freshness_label": "484 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -1231,40 +1195,6 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, NbS / restoration, habitat / biodiversity."
     },
     {
-      "id": "cfec4caedcfc0e9c",
-      "title": "Back to Ecology: Reference Conditions as a Basis for Assessment, Restoration and Sustainable Management of Large Rivers",
-      "url": "https://doi.org/10.3390/w13182596",
-      "summary": "Under the EU Water Framework Directive, ecological assessment and management are based on type-specific reference conditions. In the EU it may be difficult to find sites in large rivers with at least near-natural conditions, though this is not the case in southeast Europe, where stretches of large rivers still exist with at least near-natural conditions, meaning that there is little or no disturbance from hydromorphological alteration, water quality, land use in the catchment and alien species. We examined benthic invertebrate assemblages in 45 samples collected from near-natural sites of several large rivers: Sava, Drava, Mura, Kupa and Una. The near-natural benthic invertebrate assemblages of large rivers contained several rare or remarkable species, especially among stoneflies, e.g., Marthamea vitripennis, Xanthoperla apicalis. We compared benthic invertebrate communities in river sections with fine and coarse substrates and in three",
-      "published": "2021-09-20",
-      "source_id": "openalex",
-      "source_name": "Water",
-      "publisher": "Water",
-      "section": "research-papers",
-      "theme": "river-restoration",
-      "tags": [
-        "research",
-        "uk-ireland",
-        "river-restoration",
-        "catchment",
-        "open-access",
-        "ireland-first"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2021 · 9 citations · open access",
-      "practical_fit": "High practical fit · Ireland / direct relevance",
-      "geographic_relevance": "Ireland / direct relevance",
-      "doi": "https://doi.org/10.3390/w13182596",
-      "cited_by_count": 9,
-      "openalex_id": "https://openalex.org/W3199362446",
-      "pressure_categories": [
-        "water quality",
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Policy / governance",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
-    },
-    {
       "id": "85f163f1d27401f4",
       "title": "River Basin Management Planning in the Republic of Ireland: Past, Present and the Future",
       "url": "https://doi.org/10.3390/w13152074",
@@ -1577,6 +1507,42 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
     },
     {
+      "id": "e7286ed0a2b84da9",
+      "title": "Identification of conservation and restoration priority areas in the Danube River based on the multi-functionality of river-floodplain systems",
+      "url": "https://doi.org/10.1016/j.scitotenv.2018.10.322",
+      "summary": "Large river-floodplain systems are hotspots of biodiversity and ecosystem services but are also used for multiple human activities, making them one of the most threatened ecosystems worldwide. There is wide evidence that reconnecting river channels with their floodplains is an effective measure to increase their multi-functionality, i.e., ecological integrity, habitats for multiple species and the multiple functions and services of river-floodplain systems, although, the selection of promising sites for restoration projects can be a demanding task. In the case of the Danube River in Europe, planning and implementation of restoration projects is substantially hampered by the complexity and heterogeneity of the environmental problems, lack of data and strong differences in socio-economic conditions as well as inconsistencies in legislation related to river management. We take a quantitative approach based on best-available data to assess",
+      "published": "2018-10-30",
+      "source_id": "openalex",
+      "source_name": "The Science of The Total Environment",
+      "publisher": "The Science of The Total Environment",
+      "section": "research-papers",
+      "theme": "river-restoration",
+      "tags": [
+        "research",
+        "temperate",
+        "europe",
+        "nbs",
+        "open-access",
+        "highly-cited",
+        "temperate-transfer"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "2018 · 133 citations · open access",
+      "practical_fit": "High practical fit · Comparable temperate relevance",
+      "geographic_relevance": "Comparable temperate relevance",
+      "doi": "https://doi.org/10.1016/j.scitotenv.2018.10.322",
+      "cited_by_count": 133,
+      "openalex_id": "https://openalex.org/W2899179560",
+      "pressure_categories": [
+        "sediment / hydromorphology",
+        "NbS / restoration",
+        "habitat / biodiversity"
+      ],
+      "research_use_type": "Supporting evidence",
+      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for sediment / hydromorphology, NbS / restoration, habitat / biodiversity."
+    },
+    {
       "id": "9dcd394f95c4613e",
       "title": "Challenges of Reducing Phosphorus Based Water Eutrophication in the Agricultural Landscapes of Northwest Europe",
       "url": "https://doi.org/10.3389/fmars.2018.00276",
@@ -1774,11 +1740,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2016 · 1716 citations · open access",
+      "freshness_label": "2016 · 1719 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.1016/j.scitotenv.2016.11.106",
-      "cited_by_count": 1716,
+      "cited_by_count": 1719,
       "openalex_id": "https://openalex.org/W2557411037",
       "pressure_categories": [
         "NbS / restoration"
@@ -1939,8 +1905,8 @@
       "summary": "Fens represent a large array of ecosystem services, including the highest biodiversity found among wetlands, hydrological services, water purification and carbon sequestration. Land-use change and drainage has severely damaged or annihilated these services in many parts of North America and Europe; restoration plans are urgently needed at the landscape level. We review the major constraints on the restoration of rich fens and fen water bodies in agricultural areas in Europe and disturbed landscapes in North America: (i) habitat quality problems: drought, eutrophication, acidification, and toxicity, and (ii) recolonization problems: species pools, ecosystem fragmentation and connectivity, genetic variability, and invasive species; and here provide possible solutions. We discuss both positive and negative consequences of restoration measures, and their causes. The restoration of wetland ecosystem functioning and services has, for a long t",
       "published": "2014-04-04",
       "source_id": "openalex",
-      "source_name": "Biological reviews/Biological reviews of the Cambridge Philosophical Society",
-      "publisher": "Biological reviews/Biological reviews of the Cambridge Philosophical Society",
+      "source_name": "Biological Reviews",
+      "publisher": "Biological Reviews",
       "section": "research-papers",
       "theme": "river-restoration",
       "tags": [
@@ -2211,7 +2177,7 @@
       "id": "4f44253263213588",
       "title": "Biodiversity Net Gain",
       "url": "https://theriverstrust.org/about-us/news?c=101202",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2230,11 +2196,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2243,14 +2209,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "e7c5419887f19cb2",
       "title": "Community Engagement",
       "url": "https://theriverstrust.org/about-us/news?c=5235",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2269,11 +2235,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2282,14 +2248,92 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
+      "research_use_type": "Monitoring method"
+    },
+    {
+      "id": "0d7e1b395190388d",
+      "title": "Invasive non-native species",
+      "url": "https://theriverstrust.org/about-us/news?c=160996",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
+      "published": null,
+      "source_id": "rivers-trust-news",
+      "source_name": "The Rivers Trust News",
+      "publisher": "The Rivers Trust News",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "river-restoration",
+        "water-quality",
+        "citizen-science",
+        "wetland-nbs",
+        "biodiversity",
+        "planning-infrastructure"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "invasive species",
+        "nutrients",
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
+      "research_use_type": "Monitoring method"
+    },
+    {
+      "id": "f78d0fb11f436d4e",
+      "title": "Nature & wildlife",
+      "url": "https://theriverstrust.org/about-us/news?c=5336",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
+      "published": null,
+      "source_id": "rivers-trust-news",
+      "source_name": "The Rivers Trust News",
+      "publisher": "The Rivers Trust News",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "river-restoration",
+        "water-quality",
+        "citizen-science",
+        "wetland-nbs",
+        "biodiversity",
+        "planning-infrastructure"
+      ],
+      "score": 100,
+      "freshness_status": "reference",
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "invasive species",
+        "nutrients",
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "policy / governance"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "eb715ea248c86af1",
       "title": "Nature-Based Solutions",
       "url": "https://theriverstrust.org/about-us/news?c=33585",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2308,11 +2352,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2321,14 +2365,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "88af00feef889694",
       "title": "Northern Ireland",
       "url": "https://theriverstrust.org/about-us/news?c=46717",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2347,11 +2391,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2360,14 +2404,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "ec8f30afea9b62a7",
       "title": "Nutrient Neutrality",
       "url": "https://theriverstrust.org/about-us/news?c=46939",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2386,11 +2430,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2399,14 +2443,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "b573912aa50f6be0",
       "title": "Planning and Infrastructure Bill",
       "url": "https://theriverstrust.org/about-us/news?c=101203",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2425,11 +2469,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2438,53 +2482,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
-      "research_use_type": "Monitoring method"
-    },
-    {
-      "id": "635a732b3168613b",
-      "title": "Plastic Pollution",
-      "url": "https://theriverstrust.org/about-us/news?c=46709",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
-      "published": null,
-      "source_id": "rivers-trust-news",
-      "source_name": "The Rivers Trust News",
-      "publisher": "The Rivers Trust News",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "river-restoration",
-        "water-quality",
-        "citizen-science",
-        "wetland-nbs",
-        "biodiversity",
-        "planning-infrastructure"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "nutrients",
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "5439804a3bae6e06",
       "title": "Policy & Advocacy",
       "url": "https://theriverstrust.org/about-us/news?c=98799",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2503,11 +2508,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2516,14 +2521,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
-      "id": "d2a22c14a8b8f34e",
-      "title": "Raw sewage in our rivers",
-      "url": "https://theriverstrust.org/about-us/news?c=46810",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "id": "41af6aeec756bad6",
+      "title": "Policy & Water Management",
+      "url": "https://theriverstrust.org/about-us/news?c=160991",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2542,11 +2547,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2555,14 +2560,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "b31cf059b3ab140c",
       "title": "River Restoration",
       "url": "https://theriverstrust.org/about-us/news?c=4564",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2581,11 +2586,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2594,14 +2599,14 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
       "id": "abfbb1834f76a679",
       "title": "Water Stewardship",
       "url": "https://theriverstrust.org/about-us/news?c=5329",
-      "summary": "Biodiversity Net Gain Chemicals Citizen Science Community Engagement Drought Events Flooding Ireland Nature-Based Solutions Northern Ireland Nutrient Neutrality Planning and Infrastructure Bill Plastic Pollution Policy & Advocacy Raw sewage in our rivers River Restoration Water Quality Water Stewardship Wild Swimming Wildlife",
+      "summary": "Agricultural All-Ireland Aquatic species Biodiversity Net Gain Chalk streams Chemicals Citizen Science Climate change Community Engagement Drought Events Flooding Habitats Invasive non-native species Ireland Mammals Nature & wildlife Nature-Based Solutions Northern Ireland Nutrient Neutrality Peatlands Planning and Infrastructure Bill Plastic Policy & Advocacy Policy & Water Management Pollution River Restoration Sewage Water Quality Water security Water Stewardship Wild Swimming",
       "published": null,
       "source_id": "rivers-trust-news",
       "source_name": "The Rivers Trust News",
@@ -2620,11 +2625,11 @@
       "freshness_status": "reference",
       "freshness_label": "Date unknown",
       "pressure_categories": [
+        "invasive species",
         "nutrients",
         "habitat / biodiversity",
         "citizen science / monitoring",
-        "policy / governance",
-        "NbS / restoration"
+        "policy / governance"
       ],
       "local_relevance": {
         "score": 10,
@@ -2633,7 +2638,7 @@
           "Ireland"
         ]
       },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "action_relevance": "Ecological pressure signal: invasive species such as Spartina, knotweed, balsam, or aquatic invaders can affect habitats, access, estuary condition, and restoration priorities.",
       "research_use_type": "Monitoring method"
     },
     {
@@ -2684,7 +2689,7 @@
       ],
       "score": 99,
       "freshness_status": "reference",
-      "freshness_label": "266 days old · background",
+      "freshness_label": "268 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2759,7 +2764,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "46 days old",
+      "freshness_label": "48 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2773,39 +2778,6 @@
       },
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures.",
       "research_use_type": "NbS effectiveness"
-    },
-    {
-      "id": "eacb66a6299c9e28",
-      "title": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZrVlZDRndycFNvWVlfZThjWkM1TUtOOGZ4RUNYeTc4TzRGeFpMZmZjcWtBXy0wb1VPUDQ5dG1Ea3hnQVlXTVlDWEY3d21ZeTRNN3hJbTdFc2gwWTFyX2xhVzR1VC1tMDFiS3RxeG9BWWZNb1NyUThUNW1LTGQyVXFBU0REMW9kZHR4X1VfYVB2eUIydkFDSzdmb29OYUF3aWFzZjdKWnFLZ1RaRm1YVlJleFVUYXJTUUhBUlEydDZxVE9oQ0F5aDE2dmI0M0FpZzFpRTJ1ZTk3UHRRWXRR?oc=5",
-      "summary": "Louth County Council told first sign of life evident in River Glyde after 20,000 fish kill Irish Independent",
-      "published": "2026-09-22",
-      "source_id": "google-news-meath-louth-fingal-catchment",
-      "source_name": "Google News: Meath Louth Fingal catchment signals",
-      "publisher": "Google News: Meath Louth Fingal catchment signals",
-      "section": "waterbody-evidence-alerts",
-      "theme": "incident-alert",
-      "tags": [
-        "incident-alert"
-      ],
-      "score": 97,
-      "freshness_status": "fresh",
-      "freshness_label": "83 days old",
-      "pressure_categories": [
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 90,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "fingal",
-          "louth",
-          "louth county council",
-          "meath"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
       "id": "c4ededa33daaed89",
@@ -2824,7 +2796,7 @@
       ],
       "score": 97,
       "freshness_status": "reference",
-      "freshness_label": "146 days old · background",
+      "freshness_label": "148 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2902,7 +2874,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "148 days old · background",
+      "freshness_label": "150 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2942,7 +2914,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "171 days old · background",
+      "freshness_label": "173 days old · background",
       "pressure_categories": [
         "river ecology",
         "funding / grant",
@@ -3000,6 +2972,43 @@
       "research_use_type": "Monitoring method"
     },
     {
+      "id": "8a891ab0beb58335",
+      "title": "Divided opinion on bypass options for Meath 'bottleneck' - RTE.ie",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONVB1YjFGQnBaMHVPa05VUEtnbmZUYzRMLThyN19qZVEwYlNMNkY5YU01eHEtTGhIQUlxdk9lUzJIcmpjRHVqakx4WDlBbGktMWRObFZ5d0txQnVuczZsNHVkSjdLMVR0M2p4T1J3dU15cGcyVzhGWkJhSWVLdV9fSFhQUQ?oc=5",
+      "summary": "Divided opinion on bypass options for Meath 'bottleneck' RTE.ie",
+      "published": "2026-11-20",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
+      "section": "planning-infrastructure",
+      "theme": "planning-infrastructure",
+      "tags": [
+        "planning-infrastructure"
+      ],
+      "score": 94,
+      "freshness_status": "fresh",
+      "freshness_label": "26 days old",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 96,
+        "label": "High local relevance",
+        "matched_terms": [
+          "julianstown",
+          "julianstown traffic relief scheme",
+          "meath"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
       "id": "8ca1831d502d0bca",
       "title": "Major traffic relief scheme for Julianstown in Meath moves forward - Irish Independent",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTRXY29hNGZRa2xFbERsbWRCY2o1SmNMQi1BRFhRalZtWVJwY3A0ampCRkVfODBlSEhuOUVVb3k5YVZVcndoTVBuSXdfc2M0STBxUENWcjIwMTV0anBKMmVaTktGRzkxSFNIRmk3S2RJRjN2XzFFTjA5OHVwY2RDSzY0ZnczdjZrV1pCd2FVc3BqSDRENktseE5STGhZaHdLdll2ZHo5YjBMSU1TdXpSbG5lN2JsTERjaV9aa3N0OVQ?oc=5",
@@ -3016,7 +3025,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "368 days old · background",
+      "freshness_label": "370 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3051,7 +3060,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "494 days old · background",
+      "freshness_label": "496 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3086,7 +3095,7 @@
       ],
       "score": 92,
       "freshness_status": "fresh",
-      "freshness_label": "20 days old",
+      "freshness_label": "22 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3106,36 +3115,6 @@
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
-    },
-    {
-      "id": "7f27418dbea72053",
-      "title": "Ripple Effect Issue 4 is now available to read The latest issue of the River Basin Management Service’s newsletter has been published. Read it now to stay up to date with our work to protect and restore water quality across Ireland.",
-      "url": "https://riverbasin.ie/ripple-effect-issue-4-winter-2026/",
-      "summary": "Ripple Effect Issue 4 is now available to read The latest issue of the River Basin Management Service’s newsletter has been published. Read it now to stay up to date with our work to protect and restore water quality across Ireland.",
-      "published": null,
-      "source_id": "lawpro",
-      "source_name": "LAWPRO",
-      "publisher": "LAWPRO",
-      "section": "ireland-catchment-practice",
-      "theme": "catchment",
-      "tags": [
-        "catchment",
-        "water-quality"
-      ],
-      "score": 92,
-      "freshness_status": "reference",
-      "freshness_label": "Date unknown",
-      "pressure_categories": [
-        "policy / governance"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track policy / governance, policy, funding, monitoring, or community action."
     },
     {
       "id": "21ff63a6bc12bb25",
@@ -3190,7 +3169,7 @@
       ],
       "score": 90,
       "freshness_status": "fresh",
-      "freshness_label": "77 days old",
+      "freshness_label": "79 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -3228,7 +3207,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "72 days old",
+      "freshness_label": "74 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3243,6 +3222,42 @@
         ]
       },
       "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
+    },
+    {
+      "id": "532cf8685669d419",
+      "title": "€9m Balbriggan road scheme gets green light with up to 1,200 jobs promised - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU0xWSVNaMDdyV0ZWRFB3NEgzQS1IQUptZXg4YzBZYllsRjBOUEpQdmRybmtUZ2piMHVGR29GYWMtQWZINTFZY014ZzhjSHJqV1ZrRFlpMTg5UnVWVkZuYTNId08waDZWZTJwbVlQQnFyODByN1FLLXdCeXNhMkh3amMzQXIxMjIxbDFVY2xabnRmRnUzSFU1SnRLR1dDQzlUcmNaQXNMN1ZFbWdCS0RSUnpyTmU4ZENScjM3ZnhDbXlELTVSYUUzbGFB?oc=5",
+      "summary": "€9m Balbriggan road scheme gets green light with up to 1,200 jobs promised Irish Independent",
+      "published": "2026-09-16",
+      "source_id": "google-news-east-meath-planning-infrastructure",
+      "source_name": "Google News: East Meath planning and infrastructure",
+      "publisher": "Google News: East Meath planning and infrastructure",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 89,
+      "freshness_status": "reference",
+      "freshness_label": "91 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "balbriggan",
+          "delvin",
+          "east meath",
+          "meath",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
     },
     {
       "id": "22fb4e4e3c35145b",
@@ -3295,7 +3310,7 @@
       ],
       "score": 88,
       "freshness_status": "fresh",
-      "freshness_label": "7 days old",
+      "freshness_label": "9 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -3329,7 +3344,7 @@
       ],
       "score": 88,
       "freshness_status": "fresh",
-      "freshness_label": "52 days old",
+      "freshness_label": "54 days old",
       "pressure_categories": [
         "river ecology",
         "agricultural runoff",
@@ -3361,7 +3376,7 @@
       ],
       "score": 88,
       "freshness_status": "reference",
-      "freshness_label": "137 days old · background",
+      "freshness_label": "139 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3401,7 +3416,7 @@
       ],
       "score": 88,
       "freshness_status": "reference",
-      "freshness_label": "215 days old · background",
+      "freshness_label": "217 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3475,7 +3490,7 @@
       ],
       "score": 87,
       "freshness_status": "fresh",
-      "freshness_label": "31 days old",
+      "freshness_label": "33 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3512,7 +3527,7 @@
       ],
       "score": 87,
       "freshness_status": "reference",
-      "freshness_label": "145 days old · background",
+      "freshness_label": "147 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3531,32 +3546,68 @@
       "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
     },
     {
-      "id": "2da42ff56f039b7a",
-      "title": "Louth river incident is one of Ireland’s worst fish kills on record - The Irish Times",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGlLRkpOd2ptNXRMRjMzWDJldWFCdlJoWHZWQXNkcTFFNTk0OEpEN25laENDZ0FUTVE3QXhTQV80cHQwanJVY3NZU3JGeFdxOU5IMEJRcERIYVdYbWJfNDRIVGM4OHhYY3pDR1dIdlFXcmtxdXczeDRpWWtCRjd4cXFkZkdkRnVlRUZ5d18xbmcyNkxtQ0hNQ2hBVkVFN0gwem9tcXhUbHVXSDB0XzUxdE5HTHNraU9PMDE3WWw4S0liN2s?oc=5",
-      "summary": "Louth river incident is one of Ireland’s worst fish kills on record The Irish Times",
-      "published": "2026-06-04",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
+      "id": "09e109d73c5e2985",
+      "title": "Naul man angry over Delvin River pollution incidents - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWRRRmtVMWJkQTJNNHRSdUpFcExILVVYeUtENWdhbDRSVU9VRnotZFBEektIVWN2TnJDbW9JYUg3WUV3S1FFLTkzbDZfNUJxQmZJX25zN2MwZzVhMGZ3dUhyRERMZVVjcjdMTDJLampSQ3BYWFlzeEFoV3U0MUpROWEzQ0V6ZmkxSkFnb1IxZ3ZKWXc1TmptZjdFX3ZHNWFGNHBqSzc1dS1lYTcyS1Fj?oc=5",
+      "summary": "Naul man angry over Delvin River pollution incidents Irish Independent",
+      "published": "2020-06-13",
+      "source_id": "google-news-nanny-delvin-local",
+      "source_name": "Google News: Nanny-Delvin local catchment",
+      "publisher": "Google News: Nanny-Delvin local catchment",
       "section": "ireland-catchment-practice",
-      "theme": "incident-alert",
+      "theme": "nanny-delvin-local",
       "tags": [
+        "nanny-delvin-local",
+        "water-quality",
         "incident-alert"
       ],
       "score": 87,
       "freshness_status": "reference",
-      "freshness_label": "193 days old · background",
+      "freshness_label": "2377 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
       "local_relevance": {
-        "score": 32,
-        "label": "Moderate local relevance",
+        "score": 100,
+        "label": "High local relevance",
         "matched_terms": [
           "Ireland",
-          "louth"
+          "delvin",
+          "delvin river",
+          "nanny",
+          "nanny-delvin",
+          "naul"
         ]
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+    },
+    {
+      "id": "e0a31e081af39abb",
+      "title": "Your local river",
+      "url": "https://theriverstrust.org/discover-rivers/your-local-river",
+      "summary": "Your local river Report a pollution incident Bathing waters Sewage Map Ecology Map Find your local member organisation",
+      "published": null,
+      "source_id": "rivers-trust-news",
+      "source_name": "The Rivers Trust News",
+      "publisher": "The Rivers Trust News",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "incident-alert",
+        "planning-infrastructure"
+      ],
+      "score": 86,
+      "freshness_status": "reference",
+      "freshness_label": "Date unknown",
+      "pressure_categories": [
+        "incident / alert",
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 0,
+        "label": "Transferable relevance",
+        "matched_terms": []
       },
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
@@ -3576,7 +3627,7 @@
       ],
       "score": 85,
       "freshness_status": "fresh",
-      "freshness_label": "83 days old",
+      "freshness_label": "85 days old",
       "pressure_categories": [
         "agricultural runoff",
         "policy / governance"
@@ -3608,7 +3659,7 @@
       ],
       "score": 85,
       "freshness_status": "reference",
-      "freshness_label": "206 days old · background",
+      "freshness_label": "208 days old · background",
       "pressure_categories": [
         "funding / grant",
         "planning / infrastructure"
@@ -3804,7 +3855,7 @@
       ],
       "score": 84,
       "freshness_status": "fresh",
-      "freshness_label": "26 days old",
+      "freshness_label": "28 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3824,36 +3875,6 @@
       }
     },
     {
-      "id": "c09da5c3c4db3a18",
-      "title": "Pollution monitoring first for River Test chalk stream - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DdkZsUzg2alBHZjlyVjF1clFmNUZHSXFjck11dDlSZEJwYnZQdXhOVlRNWGpaVVM0SWcwY1pvUXlvUFdGNVdEUjh5T1ZMSElNUEtxQWlucDVJQQ?oc=5",
-      "summary": "Pollution monitoring first for River Test chalk stream BBC",
-      "published": "2026-06-18",
-      "source_id": "google-news-fish-kill-pollution",
-      "source_name": "Google News: fish kills and pollution",
-      "publisher": "Google News: fish kills and pollution",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "citizen-science"
-      ],
-      "score": 84,
-      "freshness_status": "reference",
-      "freshness_label": "179 days old · background",
-      "pressure_categories": [
-        "incident / alert",
-        "citizen science / monitoring"
-      ],
-      "local_relevance": {
-        "score": 0,
-        "label": "Transferable relevance",
-        "matched_terms": []
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity.",
-      "research_use_type": "Monitoring method"
-    },
-    {
       "id": "01007cc0fd14cb7f",
       "title": "Minister Muir announces £380,000 in funding to improve water quality - Department of Agriculture, Environment and Rural Affairs",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1I2allLUjA0SVJ3M1pGYkhHVmdDYTRMR2RVY243QzNVbGtYY3Z5Nk9QVGxZeDdNdnRjNGY0cHBoRGdJNmpHM1hKdldEc2t5ZzBfRGlXZTVsUWRPM2YxNjNOWW1EMFNueHNMNGt5RUtkU1Q1TER5bm0xQTFGbVIxbmNUQkUxaUpDMlpydWdpUTBCSHFjYjVvTXl5OA?oc=5",
@@ -3871,7 +3892,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "207 days old · background",
+      "freshness_label": "209 days old · background",
       "pressure_categories": [
         "agricultural runoff",
         "funding / grant",
@@ -3911,7 +3932,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "384 days old · background",
+      "freshness_label": "386 days old · background",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant"
@@ -3930,37 +3951,6 @@
         "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       }
-    },
-    {
-      "id": "e9879e5eeba80cfc",
-      "title": "Minister visits Laois to launch community biodiversity guide - Ireland Live News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUGdmdEx6UER1bWFlQm55d1l5MFM1QTZSb2tuUjNBVTZqdUlGQWs0WXQtdHlfNUFWbFJ3R0MzQUVSNmp5OU9hTVdROTFjYlJMVWZxTEZLZE9ZVVFkLWR6cE9wNEtRSC1pZVlSR1I2dHRrVTVqMEFRSkZQdE81VTZYSTlyd3JLdHpFRGpyNU82dThsd0NqOW9PUVVyYkxsXzdSNUxJcTVFb183Q1VTczUwQjNpUVNWU1k?oc=5",
-      "summary": "Minister visits Laois to launch community biodiversity guide Ireland Live News",
-      "published": "2026-11-12",
-      "source_id": "google-news-nbs-water-ireland",
-      "source_name": "Google News: Ireland water NbS",
-      "publisher": "Google News: Ireland water NbS",
-      "section": "ireland-catchment-practice",
-      "theme": "biodiversity",
-      "tags": [
-        "biodiversity",
-        "planning-infrastructure"
-      ],
-      "score": 82,
-      "freshness_status": "fresh",
-      "freshness_label": "32 days old",
-      "pressure_categories": [
-        "habitat / biodiversity",
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "General practical signal: may help the Trust track habitat / biodiversity, planning / infrastructure, policy, funding, monitoring, or community action."
     },
     {
       "id": "21e9077cd2ec1012",
@@ -4039,7 +4029,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "130 days old · background",
+      "freshness_label": "132 days old · background",
       "pressure_categories": [
         "invasive species",
         "habitat / biodiversity",
@@ -4061,6 +4051,36 @@
       }
     },
     {
+      "id": "c09da5c3c4db3a18",
+      "title": "Pollution monitoring first for River Test chalk stream - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DdkZsUzg2alBHZjlyVjF1clFmNUZHSXFjck11dDlSZEJwYnZQdXhOVlRNWGpaVVM0SWcwY1pvUXlvUFdGNVdEUjh5T1ZMSElNUEtxQWlucDVJQQ?oc=5",
+      "summary": "Pollution monitoring first for River Test chalk stream BBC",
+      "published": "2026-06-18",
+      "source_id": "google-news-fish-kill-pollution",
+      "source_name": "Google News: fish kills and pollution",
+      "publisher": "Google News: fish kills and pollution",
+      "section": "waterbody-evidence-alerts",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "citizen-science"
+      ],
+      "score": 80,
+      "freshness_status": "reference",
+      "freshness_label": "181 days old · background",
+      "pressure_categories": [
+        "incident / alert",
+        "citizen science / monitoring"
+      ],
+      "local_relevance": {
+        "score": 0,
+        "label": "Transferable relevance",
+        "matched_terms": []
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity.",
+      "research_use_type": "Monitoring method"
+    },
+    {
       "id": "54ce0e64714ac964",
       "title": "Ireland’s ‘best rivers’ continue to deteriorate in water quality - The Irish Times",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWVZSDRWUUlFcTBzTlJwX2dwa3htV0l4RHFkYVlNeU1BcFB2U3ZzakFaeDVNZW9KVVBBbjlvVmlFTGcxSmd1Q3ZWS1B0ZzdsVjVsdEt0MVpoQm1sVWdtZXFuU3hBaERkVmsxUjJJbm1YekkxcE1leUMwWnkydjNncFhoRkZ1ODVrY1pKWmpMZ3RDS3ZEZmJ6THJOeGNvSWJQY0p5cFozRlBuNjNQVjEtdVNPeU9RRk1sZjNVXzFJX3ZFSHBGV0R3ZW5HTQ?oc=5",
@@ -4076,7 +4096,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "180 days old · background",
+      "freshness_label": "182 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -4125,43 +4145,6 @@
       }
     },
     {
-      "id": "0f201908378b2d37",
-      "title": "Frustration growing over lack of access to septic tank grants - Tuam Herald",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS3hSOU5pdnZ5RnBHNlA3alhNLWdHWEdFSVpoQXdZcFNBRlZHcGprM25HTHZhalp6OV9MQmxXV2pNcF9LYXpKSXUyMGVtMVRqV0NFY2hNcVg5bTh0U0JPLVYzWG5XSm04NmlGbEdaUUYwLWFiMTVQZnhCNnRIaERiZWdGVjZBLUhpQk9GWGJPMlVsa2VvYjE3ZEtxa09QWi1i?oc=5",
-      "summary": "Frustration growing over lack of access to septic tank grants Tuam Herald",
-      "published": "2026-10-13",
-      "source_id": "google-news-septic-tank-grants-ireland",
-      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
-      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
-      "section": "grants-opportunities",
-      "theme": "grant",
-      "tags": [
-        "septic-wastewater",
-        "grant"
-      ],
-      "score": 79,
-      "freshness_status": "fresh",
-      "freshness_label": "62 days old",
-      "pressure_categories": [
-        "septic / domestic wastewater",
-        "funding / grant"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Medium",
-        "score": 63,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      }
-    },
-    {
       "id": "1810c13938f69abc",
       "title": "River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland’s Waterways - Irish Wildlife Trust",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LN1VWaW1FNVhEbnRqaUdSMDBhMGZQT0pWMXl0YWZOQ3hCMjNEclFadjF5eHctSG1aeHV1M05IV3o5eE9rUWVXUW1hMnIxQQ?oc=5",
@@ -4177,7 +4160,36 @@
       ],
       "score": 79,
       "freshness_status": "reference",
-      "freshness_label": "192 days old · background",
+      "freshness_label": "194 days old · background",
+      "pressure_categories": [
+        "incident / alert"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+    },
+    {
+      "id": "2513eeeb2ba21aee",
+      "title": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways - Irish Wildlife Trust",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbDRuZFVCakxtc2s3X2N2R0ZleTF0R1draV91QXROY3ZjWUhtZUY1bjRDYmVJRzdhdi1qOEtHU1JndlNqd2FmZzRsQjh5QWFoWmEyZmo5TTFndkVnNU9lNw?oc=5",
+      "summary": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways Irish Wildlife Trust",
+      "published": "2026-06-05",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
+      "section": "ireland-catchment-practice",
+      "theme": "incident-alert",
+      "tags": [
+        "incident-alert"
+      ],
+      "score": 79,
+      "freshness_status": "reference",
+      "freshness_label": "194 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
