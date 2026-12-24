@@ -1,0 +1,173 @@
+{
+  "reviewed": "2026-12-24",
+  "issue": {
+    "id": "julianstown",
+    "title": "Julianstown Traffic Relief Scheme",
+    "status": "Four western bypass corridors contested",
+    "summary": "Published accounts show a demand for traffic relief and differing views on how it should be delivered. A campaign seeks a wider assessment of alternatives; the Julianstown Village Association supports progressing a bypass. No representative poll or consultation outcome has been identified in this review.",
+    "latest": "Meath County Council reports that the options consultation closed on 31 August 2026. Submissions and technical assessments are being reviewed; an emerging preferred option is expected in Q1 2027, not confirmed.",
+    "latest_source": "council-dec26"
+  },
+  "records": [
+    {
+      "id": "council-dec26",
+      "issue": "julianstown",
+      "title": "Council December update: submissions under review",
+      "source": "Meath County Council",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2026-12/Item%206.1%20Management%20Report%20%28December%202026%29.pdf#page=25",
+      "sort_date": "2026-12-01",
+      "date_label": "December 2026 (month only)",
+      "kind": "official",
+      "position": "Process update",
+      "summary": "The December management report says assessment is ongoing after the options consultation closed on 31 August. It expects an emerging preferred option in Q1 2027. This is a forecast, not an announced route.",
+      "relevance": "Follow the route-selection process and environmental assessment of potential effects on the Nanny catchment."
+    },
+    {
+      "id": "rte-nov20",
+      "issue": "julianstown",
+      "title": "Divided opinion on bypass options for Meath 'bottleneck'",
+      "source": "RTÉ News",
+      "url": "https://www.rte.ie/news/leinster/2026/1120/1599874-julianstown-meath-traffic/",
+      "sort_date": "2026-11-20",
+      "date_label": "20 November 2026",
+      "kind": "reporting",
+      "position": "Different perspectives",
+      "summary": "RTÉ's indexed report describes the village association's support for progressing one of the four routes, and the opposition campaign's statement that hundreds of concerned residents attended four meetings. It also reports questions about how the original list of options was narrowed.",
+      "relevance": "Shows both sides of the route-selection debate; the campaign's claim is attributed, not an independently measured majority.",
+      "note": "Search-indexed report reviewed; the full RTÉ page could not be opened during this review."
+    },
+    {
+      "id": "lmfm-oct01",
+      "issue": "julianstown",
+      "title": "Julianstown Residents Seek Relief from Heavy Traffic",
+      "source": "LMFM · The Agenda",
+      "url": "https://shows.acast.com/lmfm-the-agenda/episodes/julianstown-residents-seek-relief-from-heavy-traffic-0110202",
+      "sort_date": "2026-10-01",
+      "date_label": "1 October 2026",
+      "kind": "reporting",
+      "position": "Supports progressing scheme",
+      "summary": "The interview with the Julianstown Village Association chair sets out the group's demand for action on traffic and its concerns about safety, noise and the village streetscape.",
+      "relevance": "Record the case for traffic relief alongside environmental and route-selection concerns."
+    },
+    {
+      "id": "mc-sep15",
+      "issue": "julianstown",
+      "title": "Fresh public engagement urged over Julianstown traffic-relief plans",
+      "source": "Meath Chronicle",
+      "url": "https://www.meathchronicle.ie/2026/09/15/fresh-public-engagement-urged-over-julianstown-traffic-relief-plans/",
+      "sort_date": "2026-09-15",
+      "date_label": "15 September 2026",
+      "kind": "reporting",
+      "position": "Calls for broader assessment",
+      "summary": "The newspaper reports majority support among Laytown/Bettystown municipal district councillors for a fresh public-engagement process. The motion sought a wider appraisal rather than endorsement of a specific alternative; one councillor explicitly distinguished this from opposition to traffic relief or a bypass.",
+      "relevance": "Material evidence of political scrutiny of the four-route process, not proof of a community-wide majority against a bypass."
+    },
+    {
+      "id": "dl-aug27",
+      "issue": "julianstown",
+      "title": "Julianstown meeting calls for wider review before traffic relief route is chosen",
+      "source": "Drogheda Life",
+      "url": "https://droghedalife.com/julianstown-traffic-relief-scheme-wider-review/",
+      "sort_date": "2026-08-27",
+      "date_label": "Meeting: 27 August 2026",
+      "kind": "reporting",
+      "position": "Calls for broader assessment",
+      "summary": "The report describes a public information meeting examining the four western corridors, with calls for a broader review and examination of unresolved questions before the next selection step.",
+      "relevance": "The assessment of alternatives is relevant to protecting river corridors, habitats and floodplain functions.",
+      "note": "Meeting date used; exact article publication date not established.",
+      "matching_titles": [
+        "Julianstown Traffic Relief Scheme: Wider review urged"
+      ]
+    },
+    {
+      "id": "lmfm-aug18",
+      "issue": "julianstown",
+      "title": "Julianstown Locals Demand Answers Over Traffic Bypass Plans",
+      "source": "LMFM · The Agenda",
+      "url": "https://shows.acast.com/lmfm-the-agenda/episodes/julianstown-locals-demand-answers-over-traffic-bypass-plans",
+      "sort_date": "2026-08-18",
+      "date_label": "18 August 2026",
+      "kind": "reporting",
+      "position": "Calls for broader assessment",
+      "summary": "This programme describes the campaign's questions about the narrowing of a broader range of traffic-relief solutions to four western bypass routes and whether other options were fully examined.",
+      "relevance": "Provides a direct local-radio source on the alternatives debate."
+    },
+    {
+      "id": "mc-aug06",
+      "issue": "julianstown",
+      "title": "Julianstown traffic consultation extended following strong public response",
+      "source": "Meath Chronicle",
+      "url": "https://www.meathchronicle.ie/2026/08/06/julianstown-traffic-consultation-extended-following-strong-public-response/",
+      "sort_date": "2026-08-06",
+      "date_label": "6 August 2026",
+      "kind": "reporting",
+      "position": "Calls for broader assessment",
+      "summary": "The newspaper reported that about 250 people attended a second public information meeting organised by the campaign seeking a broader assessment. The consultation was extended to 31 August.",
+      "relevance": "Documented public participation. Attendance is not a representative survey; attendees may overlap with other meetings."
+    },
+    {
+      "id": "dl-jul20",
+      "issue": "julianstown",
+      "title": "Packed Julianstown meeting calls for fair and transparent traffic relief process",
+      "source": "Drogheda Life",
+      "url": "https://droghedalife.com/packed-julianstown-meeting-calls-for-fair-and-transparent-traffic-relief-process/",
+      "sort_date": "2026-07-20",
+      "date_label": "Meeting: 20 July 2026",
+      "kind": "reporting",
+      "position": "Calls for broader assessment",
+      "summary": "The report describes approximately 150 people attending a meeting organised by the campaign questioning the bypass-only consultation options and seeking evidence for alternatives.",
+      "relevance": "Documented community engagement on route-selection transparency. Do not add attendance figures across events.",
+      "note": "Meeting date used; exact article publication date not established."
+    },
+    {
+      "id": "petition-community",
+      "issue": "julianstown",
+      "title": "Protect Julianstown From the Proposed Bypass Route",
+      "source": "PetitionOnline.ie · campaign petition",
+      "url": "https://www.petitiononline.ie/protect_julianstown_from_the_proposed_bypass_route?a=616084",
+      "sort_date": null,
+      "date_label": "Undated public petition · reviewed 24 Dec 2026",
+      "kind": "community",
+      "position": "Opposes current bypass proposal",
+      "summary": "The public petition requests a pause to the current four-route selection process and raises concerns about biodiversity, heritage, homes and farmland. These are the petition organisers' stated concerns, not a verified environmental assessment.",
+      "relevance": "Direct community source, independent of Google News coverage. No signature count or representativeness claim is made."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Meath County Council",
+      "kind": "Official process",
+      "status": "Direct December report checked",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2026-12/Item%206.1%20Management%20Report%20%28December%202026%29.pdf#page=25"
+    },
+    {
+      "name": "Julianstown Traffic Relief project",
+      "kind": "Official project website",
+      "status": "Listed by Meath PPN; no separate automated monitor configured",
+      "url": "https://www.julianstowntrafficrelief.ie/"
+    },
+    {
+      "name": "Yes to Julianstown Traffic Relief, No to Another Bypass",
+      "kind": "Public community petition",
+      "status": "Direct petition checked; Facebook page URL and post access not confirmed",
+      "url": "https://www.petitiononline.ie/protect_julianstown_from_the_proposed_bypass_route?a=616084"
+    },
+    {
+      "name": "Julianstown Village Association",
+      "kind": "Community viewpoint",
+      "status": "Direct radio interview checked; public social page not verified",
+      "url": "https://shows.acast.com/lmfm-the-agenda/episodes/julianstown-residents-seek-relief-from-heavy-traffic-0110202"
+    },
+    {
+      "name": "Facebook / Instagram",
+      "kind": "Social platforms",
+      "status": "Not monitored automatically. Public Facebook content blocked from search access; direct public post links and verification needed."
+    },
+    {
+      "name": "LinkedIn / Bluesky / X",
+      "kind": "Social platforms",
+      "status": "No verified issue-specific direct accounts or automated feed configured. Add public posts if relevant and independently reviewed."
+    }
+  ],
+  "limitations": "Editorial source watch, not a live social-media scraper. No private posts, personal messages, comments or names of petition signatories are collected. Direct published sources and attributed viewpoints are not an NDRT endorsement, and social activity is not a representative measure of public opinion."
+}

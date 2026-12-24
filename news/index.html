@@ -1,18 +1,8 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="canonical" href="https://nannydelvin.ie/news/" />
-  <meta name="theme-color" content="#0b3d4a" />
-  <title>Nanny-Delvin Water Radar | Nanny-Delvin Rivers Trust</title>
-  <meta name="description" content="A daily source-led radar for Nanny-Delvin catchment practice, planning and infrastructure affecting waters, rivers, estuaries, water quality, citizen science, incidents, evidence, and suitable grants." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="css/news.css?v=3" />
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News & evidence | Nanny-Delvin Rivers Trust</title><meta name="description" content="Irish environmental news and practical evidence relevant to the Nanny and Delvin catchments">
+<link rel="canonical" href="https://nannydelvin.ie/news/">
+<link rel="stylesheet" href="../assets/css/ndrt-radars.css?v=40">
 <!-- NDRT FEATURES START -->
   <meta name="theme-color" content="#0F5E46" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -38,131 +28,19 @@
     src="../assets/js/site-tools.js"
   ></script>
 <!-- NDRT FEATURES END -->
-</head>
-
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="shell nav-wrap">
-      <div class="brand-block">
-        <a class="site-brand" href="../">Nanny-Delvin Rivers Trust</a>
-      </div>
-      <nav class="page-nav" aria-label="Water radar navigation">
-        <a href="../">Trust Home</a>
-        <a href="../citizen-science.html">Citizen Science</a>
-        <a href="#latest">Latest</a>
-        <a href="#archive">Archive</a>
-        <a href="how-it-works/">How it works</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero shell">
-      <div>
-        <p class="eyebrow">Daily water radar</p>
-        <h1>Nanny-Delvin Water Radar</h1>
-        <p class="hero-lead">
-          A source-led watchlist for the Nanny-Delvin catchment: rivers, lakes, estuaries, lagoons,
-          water quality, restoration, citizen science, incidents, evidence, and suitable grants.
-        </p>
-      </div>
-
-      <aside class="hero-card" aria-label="Radar summary">
-        <p class="mini-label">Last refresh</p>
-        <strong id="lastRefresh">Loading...</strong>
-        <p id="refreshNote">The radar updates from curated sources, official pages, and search feeds.</p>
-      </aside>
-    </section>
-
-    <section class="controls shell" aria-label="Radar controls">
-      <input id="searchInput" type="search" placeholder="Search rivers, lakes, estuaries, lagoons, grants, sources..." />
-      <select id="themeFilter">
-        <option value="all">All lanes and themes</option>
-        <option value="nanny-delvin-local">Nanny-Delvin local</option>
-
-        <option value="ireland-catchment-practice">Ireland catchment practice</option>
-        <option value="waterbody-evidence-alerts">Waterbody evidence and alerts</option>
-        <option value="planning-infrastructure">Planning / infrastructure affecting waters</option>
-        <option value="grants-opportunities">Grants and opportunities</option>
-        <option value="research-papers">Practical research papers and reviews</option>
-
-        <option value="septic-wastewater">Septic tanks / domestic wastewater</option>
-        <option value="slurry-manure-timing">Slurry / manure timing</option>
-        <option value="invasive-species">Invasive species</option>
-        <option value="birds-wetlands">Birds / wetland ecology</option>
-        <option value="river-ecology">River ecology</option>
-        <option value="citizen-science">Citizen science</option>
-        <option value="water-quality">Water quality</option>
-        <option value="estuary-lagoon">Estuary / lagoon</option>
-        <option value="wetland-nbs">Wetland / NbS</option>
-        <option value="incident-alert">Incidents / alerts</option>
-      </select>
-      <select id="freshnessFilter">
-        <option value="all">All freshness</option>
-        <option value="fresh">Fresh/current</option>
-        <option value="reference">Reference/background</option>
-      </select>
-      <select id="dateFilter" aria-label="Filter by publication date">
-        <option value="recentPlusResearch" selected>Last 6 months + all research</option>
-        <option value="6m">Last 6 months only</option>
-        <option value="12m">Last 12 months</option>
-        <option value="all">All dates</option>
-      </select>
-    </section>
-
-    <section class="watch-panel shell" aria-label="Radar watch terms">
-      <p class="eyebrow">Watch logic</p>
-      <h2>What this radar is watching for</h2>
-      <p>
-        Nanny-Delvin, River Nanny, River Delvin, East Meath, North Fingal, Balbriggan, Gormanston, Julianstown, Laytown, Bettystown, Naul, Sonairte, septic tanks, domestic wastewater, slurry/manure spreading timing, rainfall-runoff risk, agricultural runoff, nutrients, sediment, fish kills, invasive species, Spartina, wetland birds, river ecology,
-        algal blooms, wetlands, riparian buffers, citizen science, estuaries, lagoons, grants,
-        local road and planning schemes, route options, bridges, crossings, drainage, EIAR/EIA,
-        Appropriate Assessment, LAWPRO, EPA, IFI, NPWS, and practical research that helps the Trust act.
-      </p>
-    </section>
-
-    <section id="opsStatus" class="ops-panel shell" aria-label="Radar operations">
-      <div id="weeklyDigest" class="ops-card" aria-live="polite">
-        <p class="eyebrow">Weekly digest</p>
-        <h2>Loading practical digest...</h2>
-      </div>
-      <div id="sourceHealthMini" class="ops-card" aria-live="polite">
-        <p class="eyebrow">Source health</p>
-        <h2>Loading source health...</h2>
-      </div>
-    </section>
-
-    <section id="latest" class="section shell">
-      <div class="section-heading">
-        <p class="eyebrow">Useful signals</p>
-        <h2>Five lanes for action</h2>
-        <p>
-          The radar is deliberately practical: it watches catchment practice, waterbody evidence and alerts,
-          planning and infrastructure affecting waters, funding routes, and research that can support action.
-        </p>
-      </div>
-
-      <div id="practicalShortlist" class="practical-shortlist" aria-live="polite"></div>
-      <div id="summary" class="summary-row" aria-live="polite"></div>
-      <div id="newsList" class="news-list" aria-live="polite"></div>
-    </section>
-
-    <section id="archive" class="section shell archive-section">
-      <div class="section-heading">
-        <p class="eyebrow">Indexed archive</p>
-        <h2>Daily snapshots</h2>
-        <p>
-          Each refresh stores a dated JSON snapshot so the radar remains auditable over time.
-        </p>
-      </div>
-
-      <div id="archiveList" class="archive-list" aria-live="polite"></div>
-    </section>
-  </main>
-
-  <footer id="contact" class="site-footer">
+</head><body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell nav-wrap"><a class="site-brand" href="../">Nanny-Delvin Rivers Trust</a><nav class="page-nav" aria-label="Main navigation"><a href="../">Trust Home</a> <a href="../citizen-science.html">Nanny Watch</a> <a href="../news/" aria-current="page">News</a> <a href="../funding/">Funding</a> <a href="../board/">BoD</a></nav></div></header>
+<main id="main" class="shell"><section class="intro"><h1>News &amp; evidence</h1><p class="lead">Environmental news and evidence relevant to the Nanny and Delvin catchments. Open a story for its source and context.</p><div class="meta-line"><span id="lastRefresh">Loading latest feed…</span><a href="how-it-works/#editorial-policy">Editorial policy</a></div></section>
+<div class="issue-spotlight"><div><span class="chip neutral">Ongoing issue · not necessarily new</span><h2>Julianstown traffic relief</h2><p id="issueSummary">See official updates, community concerns and alternative viewpoints outside the daily news window.</p><p class="issue-why">Why it matters: river habitats, water quality and floodplain function. <a href="julianstown/#environment">Environmental context</a>.</p></div><div class="issue-spotlight-actions"><a class="button secondary" href="julianstown/">Follow the issue →</a><small id="issueCoverage">Community and direct-source records</small></div></div>
+<section class="filter-panel" aria-label="Filter news">
+<label>Search<input id="searchInput" type="search" placeholder="Search headlines, sources and topics"></label>
+<label>Topic<select id="themeFilter"><option value="all">All topics</option><option value="local">Nanny &amp; Delvin</option><option value="julianstown">Julianstown traffic relief</option><option value="restoration">Restoration &amp; NbS</option><option value="quality">Water quality &amp; pressures</option><option value="biodiversity">Biodiversity &amp; habitats</option><option value="policy">Planning &amp; policy</option><option value="community">Community &amp; citizen science</option><option value="research">Research &amp; evidence</option></select></label>
+</section><details class="advanced-filters news-advanced"><summary>More filters</summary><section class="filter-panel" aria-label="Advanced news filters"><label>Period<select id="dateFilter"><option value="90">Last 90 days</option><option value="30">Last 30 days</option><option value="183">Last 6 months</option><option value="all">All available evidence</option></select></label>
+<label>Source<select id="newsOrigin"><option value="all">All source types</option><option value="direct">Direct sources</option><option value="community">Direct community / social</option><option value="google">Via Google News</option><option value="research">Research sources</option></select></label>
+<label>Sort<select id="sortFilter"><option value="relevance">Relevance</option><option value="recent">Newest first</option></select></label>
+</section></details>
+<section aria-label="News results"><div class="result-head"><h2>Relevant updates</h2><p id="summary" role="status">Loading…</p></div><div id="newsList" class="feed" aria-live="polite"></div><button id="loadMore" class="button secondary" type="button" hidden>Show more</button></section>
+<details class="disclosure"><summary>About the feed, editorial approach and archive</summary><p>The daily source feed is supplemented by reviewed direct sources. The issue watch retains relevant older evidence. Social platforms are not monitored automatically; <a href="julianstown/#sources">see the source coverage and gaps</a>. Items are screened for Irish relevance, water-related themes and possible use by NDRT. The ranking is automated and does not establish ecological impact or regulatory findings. Funding calls are handled separately.</p><p><a href="data/source-health.json">Source health JSON</a></p><div id="archiveList"></div></details></main><footer id="contact" class="site-footer">
   <!-- NDRT STANDARD FOOTER START -->
   <div class="shell footer-grid">
     <div>
@@ -188,7 +66,8 @@
       <p><strong>Quick Links</strong></p>
       <p><a href="../index.html">Trust homepage</a></p>
       <p><a href="../citizen-science.html">Nanny Watch</a></p>
-      <p><a href="../news/">Water Radar</a></p>
+      <p><a href="../news/">News</a></p>
+      <p><a href="../funding/">Funding</a> <a href="../board/">BoD</a></p>
     </div>
 
     <div>
@@ -216,8 +95,5 @@
     </div>
   </div>
   <!-- NDRT STANDARD FOOTER END -->
-</footer>
-
-  <script src="js/news.js?v=3"></script>
-</body>
-</html>
+<p style="font-size:.77rem;text-align:center;padding:8px;color:#425b50">Website release v4.1 · 24 Dec 2026</p></footer>
+<script src="js/news.js?v=40" defer></script></body></html>

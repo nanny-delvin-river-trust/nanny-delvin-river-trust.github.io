@@ -39,7 +39,8 @@ It is intended to evolve alongside the Trust's work and future projects.
 |---|---|
 | [Home](index.html) | Trust overview and main public landing page |
 | [Citizen Science](citizen-science.html) | Nanny Watch and community-supported catchment intelligence prototype |
-| [News](news/) | Project news and updates |
+| [News](news/) | Ireland-first environmental news and evidence |
+| [Funding](funding/) | Verified funding register and separately labelled discovered leads |
 
 ## Community-supported catchment intelligence
 
@@ -211,3 +212,7 @@ The permanent domain email address info@nannydelvin.ie has been approved and wil
 Registered entity: The Nanny And Delvin Rivers Trust Company Limited By Guarantee, CRO 789559.
 
 Registered office: National Ecology Centre Sonairte, Ninch, Laytown, Co. Meath, A92 D9XH, Ireland.
+
+## NDRT funding radar
+
+See `funding/data/programmes.json` for curated programme facts and `funding/data/sources.json` for monitored official sources. The daily workflow refreshes candidate leads, not verified permissions or deadlines. Review candidates manually before updating the register.

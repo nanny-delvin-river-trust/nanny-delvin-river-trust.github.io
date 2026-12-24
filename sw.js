@@ -1,4 +1,4 @@
-const CACHE_NAME = "ndrt-site-v3";
+const CACHE_NAME = "ndrt-site-v18-board-link-discovery";
 const BASE = self.registration.scope;
 
 const CORE_PATHS = [
@@ -8,6 +8,18 @@ const CORE_PATHS = [
   "privacy.html",
   "accessibility.html",
   "news/",
+  "news/julianstown/",
+  "news/how-it-works/",
+  "news/data/community-watch.json",
+  "news/js/issue-watch.js",
+  "funding/",
+  "board/",
+  "funding/peers/",
+  "funding/js/peers.js",
+  "funding/data/peer-awards.json",
+  "assets/css/ndrt-radars.css",
+  "funding/js/funding.js",
+  "funding/data/programmes.json",
   "manifest.webmanifest",
   "assets/css/ndrt.css",
   "assets/css/site-tools.css",
@@ -27,7 +39,7 @@ self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(async (cache) => {
       await Promise.allSettled(
-        CORE_URLS.map((url) =>
+        CORE_URLS.filter(url=>!["localhost","127.0.0.1","[::1]"].includes(new URL(BASE).hostname)||!/\/$|\.html$/.test(new URL(url).pathname)).map((url) =>
           cache.add(new Request(url, { cache: "reload" }))
         )
       );
@@ -59,13 +71,18 @@ self.addEventListener("fetch", (event) => {
 
   if (requestUrl.origin !== scopeUrl.origin) return;
 
+  // Private localhost preview assets must never enter service-worker storage.
+  if (requestUrl.pathname.startsWith("/__ndrt_private__/")) return;
+  // Preview-only HTML includes local board controls; do not cache it.
+  if (["localhost", "127.0.0.1", "[::1]"].includes(scopeUrl.hostname) && request.mode === "navigate") return;
+
   const isCodeAsset =
     request.destination === "style" ||
     request.destination === "script" ||
     requestUrl.pathname.endsWith(".css") ||
     requestUrl.pathname.endsWith(".js");
 
-  if (request.mode === "navigate" || isCodeAsset) {
+  if (request.mode === "navigate" || isCodeAsset || requestUrl.pathname.endsWith(".json")) {
     event.respondWith(
       fetch(request)
         .then((response) => {

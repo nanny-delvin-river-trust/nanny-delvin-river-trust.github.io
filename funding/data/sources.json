@@ -1,0 +1,264 @@
+{
+  "sources": [
+    {
+      "id": "rbms",
+      "name": "RBMS funding",
+      "url": "https://riverbasin.ie/funding/"
+    },
+    {
+      "id": "rbms-news",
+      "name": "RBMS latest funding news",
+      "url": "https://riverbasin.ie/latest-funding-news/"
+    },
+    {
+      "id": "meath",
+      "name": "Meath community grants",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives"
+    },
+    {
+      "id": "fingal",
+      "name": "Fingal community grants",
+      "url": "https://www.fingal.ie/council/service/community-grants-and-funding"
+    },
+    {
+      "id": "npws",
+      "name": "National Parks and Wildlife Service news",
+      "url": "https://www.npws.ie/news"
+    },
+    {
+      "id": "ifi",
+      "name": "Inland Fisheries Ireland restoration announcement",
+      "url": "https://www.fisheriesireland.ie/news/media-releases/ifi-to-provide-over-eur1m-for-transformative-river-restoration-projects-in-2027"
+    },
+    {
+      "id": "heritage",
+      "name": "Heritage Council community heritage grants",
+      "url": "https://www.heritagecouncil.ie/funding/community-heritage-grant-scheme-2"
+    },
+    {
+      "id": "cfi",
+      "name": "Community Foundation Ireland funding",
+      "url": "https://www.communityfoundation.ie/apply-for-funding/"
+    },
+    {
+      "id": "leader",
+      "name": "Meath LEADER",
+      "url": "https://www.meath.ie/council/council-services/community/local-community-development/leader"
+    },
+    {
+      "id": "ireland-funds",
+      "name": "The Ireland Funds",
+      "url": "https://irelandfunds.org/impact/heart-of-the-community/"
+    },
+    {
+      "id": "patagonia",
+      "name": "Patagonia Ireland environmental grants",
+      "url": "https://eu.patagonia.com/ie/en/how-we-fund/international-grant/"
+    },
+    {
+      "id": "meath-leaf",
+      "name": "Meath LEAF",
+      "url": "https://www.meath.ie/council/council-services/climate-action/climate-action-programmes-and-initiatives/local-environmental-action-fund-leaf"
+    },
+    {
+      "id": "fingal-leaf",
+      "name": "Fingal LEAF",
+      "url": "https://www.fingal.ie/local-environment-action-fund-leaf"
+    },
+    {
+      "id": "meath-climate",
+      "name": "Meath Community Climate Action",
+      "url": "https://www.meath.ie/council/council-services/climate-action/climate-action-programmes-and-initiatives/community-climate-action-programme-funding-streams"
+    },
+    {
+      "id": "fingal-climate",
+      "name": "Fingal Community Climate Action",
+      "url": "https://www.fingal.ie/ClimateAction/community-climate-action-fingal"
+    },
+    {
+      "id": "cfi-biodiversity",
+      "name": "Community Foundation biodiversity programme",
+      "url": "https://www.communityfoundation.ie/grants/biodiversity-fund-2026/"
+    },
+    {
+      "id": "heritage-core",
+      "name": "Heritage Council operational funding",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities"
+    },
+    {
+      "id": "rivers-trust",
+      "name": "The Rivers Trust news",
+      "url": "https://theriverstrust.org/about-us/news"
+    },
+    {
+      "id": "life",
+      "name": "EU LIFE calls",
+      "url": "https://cinea.ec.europa.eu/programmes/life/life-calls-proposals_en"
+    },
+    {
+      "id": "bim-flag-ne-2027",
+      "name": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
+      "url": "https://bim.ie/flag-north-east/"
+    },
+    {
+      "id": "npws-natura-2026",
+      "name": "NPWS · Peatlands and Natura Community Engagement Scheme 2026",
+      "url": "https://www.npws.ie/peatlands-and-turf-cutting/peatlands-and-natura-community-engagement-scheme-2026"
+    },
+    {
+      "id": "changex-servicenow-2026",
+      "name": "ChangeX / ServiceNow · ServiceNow Community Improvement Fund Ireland 2026",
+      "url": "https://www.changex.org/ie/funds/servicenow-ireland"
+    },
+    {
+      "id": "leader-dublin",
+      "name": "Fingal LEADER Partnership / Fingal County Council · LEADER · Dublin Rural",
+      "url": "https://www.fingal.ie/index.php/council/service/rural-development-leader-programme"
+    },
+    {
+      "id": "ri-discover-2026",
+      "name": "Research Ireland · Discover Programme · Project Funding 2026",
+      "url": "https://www.researchireland.ie/funding/discover/"
+    },
+    {
+      "id": "ri-science-week-2026",
+      "name": "Research Ireland · Science Week · Events 2026",
+      "url": "https://www.researchireland.ie/funding/science-week"
+    },
+    {
+      "id": "epa-sponsorship-2027",
+      "name": "Environmental Protection Agency · EPA Corporate Sponsorship 2027",
+      "url": "https://www.epa.ie/who-we-are/corporate-sponsorship/"
+    },
+    {
+      "id": "clean-coasts-2026",
+      "name": "An Taisce / Clean Coasts · Clean Coasts Grants 2026",
+      "url": "https://cleancoasts.org/our-initiatives/clean-coasts-volunteering/clean-coasts-grants/"
+    },
+    {
+      "id": "rbms-water-heritage-2026",
+      "name": "River Basin Management Service / LAWPRO · Water Heritage Day Grants 2026",
+      "url": "https://consult.riverbasin.ie/en/content/lawpro-water-heritage-day-grants-scheme-2026"
+    },
+    {
+      "id": "meath-community-2026",
+      "name": "Meath County Council · Meath Community Grant Scheme 2026",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-grant-scheme"
+    },
+    {
+      "id": "life-nature-2026",
+      "name": "European Commission / CINEA · EU LIFE Nature & Biodiversity · SAP 2026",
+      "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/standard-action-projects-saps-nature-and-biodiversity-nature-1_en"
+    },
+    {
+      "id": "npws-lbaf",
+      "name": "NPWS / Local Authorities · Local Biodiversity Action Fund",
+      "url": "https://www.npws.ie/legislation/national-biodiversity-action-plan/local-biodiversity-action-fund"
+    },
+    {
+      "id": "erasmus-ka210-2027",
+      "name": "Léargas / European Commission · Erasmus+ Small-scale Partnerships · Adult Education 2027",
+      "url": "https://www.leargas.ie/application-process/deadlines/"
+    },
+    {
+      "id": "ien-core",
+      "name": "Irish Environmental Network · Irish Environmental Network · Member Core Funding",
+      "url": "https://ien.ie/"
+    },
+    {
+      "id": "epa-research-2026",
+      "name": "Environmental Protection Agency · EPA Research Call 2026",
+      "url": "https://www.epa.ie/our-services/research/epa--research-funding/epa-research-call/"
+    },
+    {
+      "id": "meath-ppn",
+      "name": "Meath PPN funding calendar",
+      "url": "https://www.meathppn.ie/grants/"
+    },
+    {
+      "id": "fingal-ppn",
+      "name": "Fingal PPN grants",
+      "url": "https://fingalppn.ie/resources/community-grants-and-funding/"
+    },
+    {
+      "id": "wheel-funding",
+      "name": "The Wheel Fundingpoint",
+      "url": "https://www.wheel.ie/get-support/funding-overview/"
+    },
+    {
+      "id": "wheel-access-europe",
+      "name": "The Wheel Access Europe",
+      "url": "https://www.wheel.ie/our-work/our-projects/european-projects/access-europe/"
+    },
+    {
+      "id": "seai-cbf",
+      "name": "SEAI Community Benefit Funds",
+      "url": "https://www.seai.ie/grants/community-grants/community-benefit-funds"
+    },
+    {
+      "id": "seai-register",
+      "name": "SEAI CBF register",
+      "url": "https://cbfnationalregister.seai.ie/home"
+    },
+    {
+      "id": "eirgrid-emnd",
+      "name": "EirGrid East Meath–North Dublin",
+      "url": "https://www.eirgrid.ie/eastmeathnorthdublin"
+    },
+    {
+      "id": "esb-cbf",
+      "name": "ESB wind/solar community fund administrator",
+      "url": "https://windfarmcommunityfunds.ie/"
+    },
+    {
+      "id": "gsi",
+      "name": "Geological Survey Ireland geoheritage grants",
+      "url": "https://gsi.ie/programmes-projects/geoheritage/geoheritage-projects/annual-geoheritage-grant-funding/"
+    },
+    {
+      "id": "heritage-steward",
+      "name": "Heritage Stewardship Fund",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/heritage-stewardship-fund"
+    },
+    {
+      "id": "boyne-trust",
+      "name": "Boyne Rivers Trust project and funding evidence",
+      "url": "https://www.boyneriverstrust.ie/support-us"
+    },
+    {
+      "id": "uk-accounts",
+      "name": "The Rivers Trust company filings",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/05136671/filing-history"
+    },
+    {
+      "id": "uk-all-ireland",
+      "name": "The Rivers Trust Ireland annual update",
+      "url": "https://theriverstrust.org/about-us/news/2025-what-a-year-a-message-from-the-rivers-trust-all-ireland-director-mark-horton"
+    },
+    {
+      "id": "rbms-awards-26",
+      "name": "RBMS 2026 awards (peer evidence)",
+      "url": "https://riverbasin.ie/ministers-browne-and-osullivan-announce-over-e2-4-million-for-community-water-quality-improvement-projects-nationwide/"
+    },
+    {
+      "id": "rbms-awards-25",
+      "name": "RBMS 2025 Catchment Support awards",
+      "url": "https://riverbasin.ie/press-release-lawpro-awards-over-e800000-to-support-community-groups-involved-in-water-quality-management/"
+    },
+    {
+      "id": "boyne-water-stewardship",
+      "name": "Boyne water-friendly farming partnership",
+      "url": "https://grape-lynx-t89a.squarespace.com/water-friendly-farming-project"
+    },
+    {
+      "id": "ifi-news",
+      "name": "Inland Fisheries Ireland media releases (ongoing)",
+      "url": "https://www.fisheriesireland.ie/news/media-releases"
+    },
+    {
+      "id": "npws-peatlands",
+      "name": "NPWS peatlands and Natura programme index (ongoing)",
+      "url": "https://www.npws.ie/peatlands"
+    }
+  ]
+}

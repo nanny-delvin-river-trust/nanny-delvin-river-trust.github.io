@@ -1,5 +1,4 @@
-name: Refresh NDRT water radar
-
+name: Refresh NDRT water and funding radar
 on:
   workflow_dispatch:
   schedule:
@@ -10,61 +9,72 @@ on:
       - "news/ops/**"
       - "news/data/source-registry.json"
       - "news/data/curated-items.json"
-
+      - "scripts/refresh_ndrt_funding.py"
+      - "funding/data/sources.json"
+      - "funding/data/programmes.json"
 permissions:
   contents: write
-
 concurrency:
   group: refresh-ndrt-water-radar
-  cancel-in-progress: true
-
+  cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           ref: main
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-
-      - name: Install dependencies
+      - name: Install existing news dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r news/ops/requirements.txt
-
-      - name: Refresh NDRT water radar
+      - name: Refresh NDRT news and research radar
+        id: news
+        continue-on-error: true
         run: |
           python news/ops/discover_ndrt_news.py
           python news/ops/enrich_ndrt_research.py
           python news/ops/audit_ndrt_radar.py
-
-      - name: Validate generated data
-        run: |
           python -m json.tool news/data/news.json >/dev/null
           python -m json.tool news/data/source-health.json >/dev/null
           python -m json.tool news/data/weekly-digest.json >/dev/null
           python -m json.tool news/data/archive/index.json >/dev/null
-
-      - name: Commit generated data
+      - name: Refresh funding candidate leads (not confirmed grants)
+        id: funding
+        continue-on-error: true
+        run: |
+          python scripts/refresh_ndrt_funding.py
+          python -m json.tool funding/data/discovery.json >/dev/null
+      - name: Commit only successfully generated public data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add news/data/news.json news/data/archive news/data/source-health.json news/data/weekly-digest.json
-          if git diff --cached --quiet; then
-            echo "No NDRT water radar data changes."
+          if [ "${{ steps.news.outcome }}" = "success" ]; then
+            git add news/data/news.json news/data/archive news/data/source-health.json news/data/weekly-digest.json
           else
-            git commit -m "Refresh NDRT water radar"
-            for attempt in 1 2 3; do
-              git pull --rebase origin main && git push origin HEAD:main && exit 0
-              echo "Push failed on attempt $attempt. Retrying..."
-              sleep 5
-            done
-            echo "Failed to push NDRT water radar refresh after 3 attempts."
-            exit 1
+            git restore --worktree -- news/data && git clean -fd -- news/data/archive
           fi
+          if [ "${{ steps.funding.outcome }}" = "success" ]; then
+            git add funding/data/discovery.json
+          else
+            git restore --worktree -- funding/data/discovery.json
+          fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh NDRT news and funding leads"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
+      - name: Report failed refresh independently
+        if: steps.news.outcome != 'success' || steps.funding.outcome != 'success'
+        run: |
+          echo "News: ${{ steps.news.outcome }}; funding: ${{ steps.funding.outcome }}"
+          exit 1
