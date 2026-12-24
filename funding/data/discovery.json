@@ -1,5 +1,1135 @@
 {
-  "generated_at": null,
-  "leads": [],
-  "sources": []
+  "generated_at": "2026-12-24T16:28:33.319496+00:00",
+  "sources": [
+    {
+      "id": "rbms",
+      "status": "Scanned: 2 candidate links"
+    },
+    {
+      "id": "rbms-news",
+      "status": "Scanned: 7 candidate links"
+    },
+    {
+      "id": "meath",
+      "status": "Scanned: 13 candidate links"
+    },
+    {
+      "id": "fingal",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "npws",
+      "status": "Scanned: 21 candidate links"
+    },
+    {
+      "id": "ifi",
+      "status": "Scanned: 4 candidate links"
+    },
+    {
+      "id": "heritage",
+      "status": "Scanned: 3 candidate links"
+    },
+    {
+      "id": "cfi",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "leader",
+      "status": "Scanned: 6 candidate links"
+    },
+    {
+      "id": "ireland-funds",
+      "status": "Scanned: 9 candidate links"
+    },
+    {
+      "id": "patagonia",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "meath-leaf",
+      "status": "Scanned: 6 candidate links"
+    },
+    {
+      "id": "fingal-leaf",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "meath-climate",
+      "status": "Scanned: 8 candidate links"
+    },
+    {
+      "id": "fingal-climate",
+      "status": "Scanned: 3 candidate links"
+    },
+    {
+      "id": "cfi-biodiversity",
+      "status": "Source unavailable: HTTPError"
+    },
+    {
+      "id": "heritage-core",
+      "status": "Scanned: 3 candidate links"
+    },
+    {
+      "id": "rivers-trust",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "life",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "bim-flag-ne-2027",
+      "status": "Scanned: 3 candidate links"
+    },
+    {
+      "id": "npws-natura-2026",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "changex-servicenow-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "leader-dublin",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "ri-discover-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "ri-science-week-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "epa-sponsorship-2027",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "clean-coasts-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "rbms-water-heritage-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "meath-community-2026",
+      "status": "Scanned: 22 candidate links"
+    },
+    {
+      "id": "life-nature-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "npws-lbaf",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "erasmus-ka210-2027",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "ien-core",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "epa-research-2026",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "meath-ppn",
+      "status": "Source unavailable: URLError"
+    },
+    {
+      "id": "fingal-ppn",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "wheel-funding",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "wheel-access-europe",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "seai-cbf",
+      "status": "Source unavailable: HTTPError"
+    },
+    {
+      "id": "seai-register",
+      "status": "Source unavailable: HTTPError"
+    },
+    {
+      "id": "eirgrid-emnd",
+      "status": "Scanned: 1 candidate links"
+    },
+    {
+      "id": "esb-cbf",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "gsi",
+      "status": "Source unavailable: URLError"
+    },
+    {
+      "id": "heritage-steward",
+      "status": "Scanned: 2 candidate links"
+    },
+    {
+      "id": "boyne-trust",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "uk-accounts",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "uk-all-ireland",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "rbms-awards-26",
+      "status": "Scanned: 4 candidate links"
+    },
+    {
+      "id": "rbms-awards-25",
+      "status": "Scanned: 3 candidate links"
+    },
+    {
+      "id": "boyne-water-stewardship",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "ifi-news",
+      "status": "Scanned: 7 candidate links"
+    },
+    {
+      "id": "npws-peatlands",
+      "status": "Scanned: 2 candidate links"
+    }
+  ],
+  "page_checks": {
+    "rbms": "64218b186ce9c60181744389652ee763e83ad8f4f433a0481a87d7a66cdd003f",
+    "rbms-news": "1ab8998bb4fe5e23e9b3427c003bfdd130e738d3c1ae59f5c024a0efd00f67e5",
+    "meath": "0001f1a6fe9070115bcb70a57bf59fb43febf8341ce5d7dbb5c964cac691f08f",
+    "fingal": "35296563a34d7e80d248fd21d1008b92f248911a3d4678357be971ce6e707bd8",
+    "npws": "b77ed3435fd6f1231d9698131c2986508f0269911e9f206802cc1358b83162a3",
+    "ifi": "187bf271651d2039d0019645d9946064b5d9c6c6dd24ddc97f9f8edd66a415a2",
+    "heritage": "6a056d6c2583561160bd2b4f0a81f9dd9ff76b418b7c6f4552978ab895c6f6d6",
+    "cfi": "49e86294db5dbf90afb49f342427fbf517cd04ece50d6b44cefed2d9308602d0",
+    "leader": "5d47c116172d14f79ca1f3d86ebfe1e17ee479997e129e8c1028fbda7ba714fa",
+    "ireland-funds": "af4562a70b1eccf19cee17deab625ff0d8bdb557cf6f14b72066e002ef556781",
+    "meath-leaf": "7ceb1ce7d4328e8ee981b3fed894376b265bf5a44de754fc619c334af84db18e",
+    "fingal-leaf": "e5ec52a0289c23f19eb8bffacf2c4441603b95e5911d6d2b17cacb0b756d8f5a",
+    "meath-climate": "8793f16755830f4f13d45753b48d0538c6698d4da981596509d33b13450c29a2",
+    "fingal-climate": "4acb534c8db753f795d92f8e5727137f5b5055b912900bfd5ea21f4197c6bccc",
+    "heritage-core": "726209bdea6600cefa675ca29aabdaf239c676c389ba845506491a8b1e4c712e",
+    "rivers-trust": "af0a426f0fddad1a37be06c24c12f43bb1234fab958ba5318f0ea67dc96a93a8",
+    "life": "43813815d941ade9f87af663841b27912b40750b194017eeacdb319250fba156",
+    "bim-flag-ne-2027": "72ef89d5e14f386d67b7015b48b9ded889daa359e5ed94812d97b9ffc04ed490",
+    "npws-natura-2026": "01a03609c649f478ff8e2150f868ec75d64932f5554fbfdc0e582d5dcd3bc953",
+    "changex-servicenow-2026": "a68109b27264e86a54072eda44e93d683f292be58e8fbcc21e3f422eafe6e73b",
+    "leader-dublin": "dbd390306f5ec92cdf2bade54e623d6690e389dfb49a076e2b4b374ab926025a",
+    "ri-discover-2026": "c51023313d33c1b6e166c0c390829380fab5c47eafca23b41506f0a8b8013052",
+    "ri-science-week-2026": "a3c84ada1564a9a739ac50ca9ab4860ae660698748d62740db17d44f8e23ddfd",
+    "epa-sponsorship-2027": "f976aadc058706127be4163c89bc966b4e638bcf6c2a846b00503a43dfb3f0a1",
+    "clean-coasts-2026": "64ea0d809d72bf53777d42c8bc3de39a44d1946fbe8a7b7f624c3bc8da63247c",
+    "rbms-water-heritage-2026": "7acc497533df0a8e3c8b3db4f435f0cf1c70ceb671b8343f2ddd263c23dd9528",
+    "meath-community-2026": "8a0e057414c4175f79b49e77e26770a9105978ea5b9792b681761d80f38da714",
+    "life-nature-2026": "e7e52dd5ca33b1428092751660fa7894fb2a6daf0d1057f036b7ad393c1a4860",
+    "npws-lbaf": "0eeb228333c70c0354046341f0c6a6833c901a5cc8b6937b97c363ae29b1d859",
+    "erasmus-ka210-2027": "756b574af35ea151f9ee1bf21d6e8233e489bdc744b0b5191256d09d1241bb7e",
+    "ien-core": "ba0db63308ada1ccf302d0511f861dd598a830669a2752d8756df7ddeaa4a922",
+    "epa-research-2026": "97be46498146c70002b496a1b7a9fca64045a93fe7dfbbfd5ad441a85de5e4d1",
+    "fingal-ppn": "653d07f4804c42a264ceb66058698cd482d45002f0f420249c607f413621d570",
+    "wheel-funding": "07031f397ad2116e261863f9340bb36eaf954f31b476db032ae85b4cabff4b1b",
+    "wheel-access-europe": "d833f82387038ada8824d997fad27d338145d9852b2e45f628d1a38a7f43e033",
+    "eirgrid-emnd": "163d0529672c5d82f2f0f71da3623dcb18876744f424115ac29d0cef15a9b6ee",
+    "esb-cbf": "3b0ec18a6946ab473fb9dc08b1ebfca4c9c6717925053e88e840b508732b17b6",
+    "heritage-steward": "7d5a2d8558abe6295666c123d988f784c65380fd1aae039cbfcd3c603df8624b",
+    "uk-accounts": "8e84bd019cc7084b84f294d503da3740578b237233ad134644efe2e1c37c7727",
+    "uk-all-ireland": "9518003fbfda5bded183d733e03dd3d4e62a67567d16a2597ef4e35fbe12c56d",
+    "rbms-awards-26": "74f4fcf45484ce5d1a07d1c7e5d87295a6baf8c11c109e83e371b80939318b28",
+    "rbms-awards-25": "1c8be5ff5832d7e38d9ce1a4583cc8f21fda05b62f9994221473b936002a5d81",
+    "boyne-water-stewardship": "0a6fd4d7f7420ed13017abb6d0f341dd47112d451ddda71fb7bc8b6d8bf9a08c",
+    "ifi-news": "bd0149553ef1670e3e26b7c43ac660df7c7183e214ac3155c1a715886a9ed995",
+    "npws-peatlands": "814355fba4b331626357d113323e28a591ae2cdc559c3e79c4a6b7e6b1d5a8d6"
+  },
+  "leads": [
+    {
+      "title": "Catchment Support Fund",
+      "url": "https://riverbasin.ie/catchment-support-fund/",
+      "source": "RBMS 2025 Catchment Support awards",
+      "source_id": "rbms-awards-25",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "url": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Water Development Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Community-Water-Development-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Catchment Support Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Catchment-Support-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Slides from the presentation used in the Community Water Development Fund webinar",
+      "url": "https://riverbasin.ie/app/uploads/2025/12/2025-12-5_Open-Call_Funding-Clinic-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Water Development Fund 2026 Guidelines",
+      "url": "https://riverbasin.ie/app/uploads/2025/11/CWDF-2026-Guidelines-Final.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Rural Development Grants",
+      "url": "https://www.meath.ie/council/council-services/rural-regeneration/rural-development-grants",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Water Grants and Subsidies",
+      "url": "https://www.meath.ie/council/council-services/drinking-water-and-waste-water/drinking-water/water-grants-and-subsidies",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Biodiversity Plans and Funding",
+      "url": "https://www.meath.ie/council/council-services/heritage-biodiversity-and-architectural-conservation/biodiversity/biodiversity-plans-and-funding",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Heritage Projects & Grants",
+      "url": "https://www.meath.ie/council/council-services/heritage-biodiversity-and-architectural-conservation/heritage/heritage-projects-and-grants",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Funding for Architectural Heritage Conservation",
+      "url": "https://www.meath.ie/council/council-services/heritage-biodiversity-and-architectural-conservation/architectural-conservation/funding-for-architectural-heritage-conservation",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Activities Fund - Under the Community Enhancement Programme",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-activities-fund-under-the-community-enhancement-programme",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Amenity Project Scheme",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-amenity-project-scheme",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Environment Action Fund (previously Local Agenda 21)",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-environment-action-fund-previously-local-agenda-21",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Involvement Scheme for Public Road Improvements",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-involvement-scheme-for-road-improvements",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Involvement Scheme for Public Road Improvements",
+      "url": "https://www.meath.ie/council/council-services/roads-and-travel/road-network-management/community-involvement-scheme-for-public-road-improvements",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Recognition Fund",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-recognition-fund",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Dormant Accounts Fund 2024 to support LGBTI+ Community Organisations",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/dormant-accounts-fund-2024-to-support-lgbti-community-organisations",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "General Criteria for Groups Applying for the Community Funding Scheme",
+      "url": "https://www.fingal.ie/sites/default/files/2026-05/funding-criteria-2026-final.pdf",
+      "source": "Fingal community grants",
+      "source_id": "fingal",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister O’Sullivan publishes Ireland’s draft Nature Restoration Plan and announces €20m pathfinder fund",
+      "url": "https://www.npws.ie/news/minister-o’sullivan-publishes-ireland’s-draft-nature-restoration-plan-and-announces-€20m",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister O’Sullivan announces funding to support conservation efforts at Fota Wildlife Park",
+      "url": "https://www.npws.ie/news/minister-o’sullivan-announces-funding-support-conservation-efforts-fota-wildlife-park",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister of State O’Sullivan announces €3 million funding for local biodiversity projects",
+      "url": "https://www.npws.ie/news/minister-state-o’sullivan-announces-€3-million-funding-local-biodiversity-projects",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister O’Sullivan launches expanded Peatlands and Natura Community Engagement Scheme 2026",
+      "url": "https://www.npws.ie/news/minister-o’sullivan-launches-expanded-peatlands-and-natura-community-engagement-scheme-2026",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Ministers announce €2.9 million funding for local biodiversity projects",
+      "url": "https://www.npws.ie/news/ministers-announce-€29-million-funding-local-biodiversity-projects",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Ministers announce €800,000 in funding for community projects under the Peatlands and Natura Community Engagement Scheme",
+      "url": "https://www.npws.ie/news/ministers-announce-€800000-funding-community-projects-under-peatlands-and-natura-community",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Expressions of interest sought for participation in a Leaders’ Forum on the development of the national Nature Restoration Plan",
+      "url": "https://www.npws.ie/news/expressions-interest-sought-participation-leaders’-forum-development-national-nature",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister Noonan launches Peatlands and Natura Community Engagement Scheme 2025",
+      "url": "https://www.npws.ie/news/minister-noonan-launches-peatlands-and-natura-community-engagement-scheme-2025",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister Noonan opens 2025 Farm Plan Scheme to support nature restoration at farm level",
+      "url": "https://www.npws.ie/news/minister-noonan-opens-2025-farm-plan-scheme-support-nature-restoration-farm-level",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister Noonan announces €458,000 in funding for 36 local community projects under the Peatlands and Natura Community Engagement Scheme",
+      "url": "https://www.npws.ie/news/minister-noonan-announces-€458000-funding-36-local-community-projects-under-peatlands-and",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "€600,000 in funding for New Community-Led Peatlands and Natura Community Engagement Scheme",
+      "url": "https://www.npws.ie/news/€600000-funding-new-community-led-peatlands-and-natura-community-engagement-scheme",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister Noonan announces € 2.8 million funding awarded for local biodiversity projects",
+      "url": "https://www.npws.ie/news/minister-noonan-announces-€-28-million-funding-awarded-local-biodiversity-projects",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Minister Noonan announces 78 Community Biodiversity Grants",
+      "url": "https://www.npws.ie/news/minister-noonan-announces-78-community-biodiversity-grants",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "NPWS announces call for new Farm Plan Scheme participants to benefit nature",
+      "url": "https://www.npws.ie/news/npws-announces-call-new-farm-plan-scheme-participants-benefit-nature",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "€500,000 in funding for Community-Led Peatland Projects",
+      "url": "https://www.npws.ie/news/€500000-funding-community-led-peatland-projects",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "NPWS to take in new Farm Plan Scheme participants to benefit nature",
+      "url": "https://www.npws.ie/news/npws-take-new-farm-plan-scheme-participants-benefit-nature",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Peatlands Community Engagement Scheme, is now open for applications for 2022.",
+      "url": "https://www.npws.ie/news/peatlands-community-engagement-scheme-now-open-applications-2022",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Biodiversity Recorders Grant Scheme for 2020",
+      "url": "https://www.npws.ie/news/biodiversity-recorders-grant-scheme-2020",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme open",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-open",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Irish Rural Link are hosting information evenings about the deep retrofit pilot scheme",
+      "url": "https://www.npws.ie/news/irish-rural-link-are-hosting-information-evenings-about-deep-retrofit-pilot-scheme",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme announced",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-announced",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Habitats & Conservation Funding Call 2025",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2026",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Habitats & Conservation Funding Call 2027",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2027",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Habitats and conservation funding call 2024",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2024",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Inland Fisheries Ireland sponsorship programme",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Heritage Funding Opportunities",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities",
+      "source": "Heritage Stewardship Fund",
+      "source_id": "heritage-steward",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Heritage Grant Scheme 2027 – General Guidance",
+      "url": "https://www.heritagecouncil.ie/content/files/CHG27-General-Guidance.pdf",
+      "source": "Heritage Council community heritage grants",
+      "source_id": "heritage",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Online Grants System | The Heritage Council",
+      "url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.heritagecouncil.ie%2Ffunding%2Fon-line-grants-system&data=05%7C02%7Cecarmody%40heritagecouncil.ie%7Cd1162eac20b3471f8a8208df2b5f70f5%7C80128122d17449dbba33f54308a86369%7C0%7C0%7C639277361055151822%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=mu7Lgim52brjOfEBuY%2BMlrYgETCtZ5frPX5sK6ntTbo%3D&reserved=0",
+      "source": "Heritage Council community heritage grants",
+      "source_id": "heritage",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grants and Initiatives",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Education & Innovation Heart of the Community Fund SistersIN Empowering the next generation of female leaders. Learn More",
+      "url": "https://irelandfunds.org/stories/sistersin/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund Rural Support Creating connection and community for older farmers at risk of isolation. Learn More",
+      "url": "https://irelandfunds.org/stories/rural-support/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund Youth Action NI Helping young people find their voice and realize their potential. Learn More",
+      "url": "https://irelandfunds.org/stories/youth-action-ni/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund Mind Your Mate and Yourself (MYMY) Providing vital mental health support when it is needed most. Learn More",
+      "url": "https://irelandfunds.org/stories/mind-your-mate-and-yourself/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Education & Innovation Heart of the Community Fund WOMEN’STEC Opening pathways to employment and economic opportunity for women and girls Learn More",
+      "url": "https://irelandfunds.org/stories/womenstec/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund BCT NI Supporting young people to overcome barriers and build brighter futures. Learn More",
+      "url": "https://irelandfunds.org/stories/bct-ni/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Heart of the Community Fund Peace & Reconciliation Corrymeela Community Building understanding, healing and hope across divided communities. Learn More",
+      "url": "https://irelandfunds.org/stories/corrymeela-community/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund O4O Cookstown Creating connection and wellbeing for older people in rural communities. Learn More",
+      "url": "https://irelandfunds.org/stories/040-cookstown/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Impact Story Community Development Heart of the Community Fund COPE Galway COPE Galway provides essential services combatting homelessness, domestic abuse, and isolation. Learn More",
+      "url": "https://irelandfunds.org/stories/cope-galway/",
+      "source": "The Ireland Funds",
+      "source_id": "ireland-funds",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "LEAF Funding Boost for 30 Fingal Community Projects",
+      "url": "https://www.fingal.ie/news/leaf-funding-boost-30-fingal-community-projects",
+      "source": "Fingal LEAF",
+      "source_id": "fingal-leaf",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Climate Action Programme Fund Phase 2 .pdf",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2025-10/Community%20Climate%20Action%20Programme%20Fund%20Phase%202%20.pdf",
+      "source": "Meath Community Climate Action",
+      "source_id": "meath-climate",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Climate Action Grant Info PowerPoint",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2025-08/Community_Climate_Action_Grant_InfoSession_Final.pptx",
+      "source": "Meath Community Climate Action",
+      "source_id": "meath-climate",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Fingal County Council launches €1.3m fund for Community Climate Action Programme",
+      "url": "https://www.fingal.ie/news/fingal-county-council-launches-eur13m-fund-community-climate-action-programme",
+      "source": "Fingal Community Climate Action",
+      "source_id": "fingal-climate",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Over €1.1 million in Community Climate Action funding available to help cut emissions",
+      "url": "https://www.fingal.ie/news/over-eu11-million-community-climate-action-funding-available-help-cut-emissions",
+      "source": "Fingal Community Climate Action",
+      "source_id": "fingal-climate",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Historic Towns Initiative Heritage Council Scheme The Historic Towns Initiative aims to provide support to historic towns engaged in a programme of heritage-led regeneration. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/historic-towns-initiative",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Tóchar Wetland Restoration Project Tóchar is a three-year wetlands restoration project, co-funded by the Government of Ireland and the European Union through the EU Just Transition Fund Programme. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/tochar-wetland-restoration-project",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Funding - Fisheries",
+      "url": "https://bim.ie/fisheries/funding/",
+      "source": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
+      "source_id": "bim-flag-ne-2027",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "European Maritime, Fisheries & Aquaculture Fund",
+      "url": "https://bim.ie/about/european-maritime-fisheries-and-aquaculture-fund/",
+      "source": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
+      "source_id": "bim-flag-ne-2027",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "European Maritime & Fisheries Fund",
+      "url": "https://bim.ie/about/european-maritime-and-fisheries-fund/",
+      "source": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
+      "source_id": "bim-flag-ne-2027",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Protected Raised Bog Restoration Incentive Scheme",
+      "url": "https://www.npws.ie/peatlands/protected-raised-bog-restoration-incentive-scheme-prbris",
+      "source": "NPWS peatlands and Natura programme index (ongoing)",
+      "source_id": "npws-peatlands",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Dublin Rural LEADER Funding Areas - Dublin Rural Leader",
+      "url": "https://dublinruralleader.ie/dublin-rural-leader-funding-areas/",
+      "source": "Fingal LEADER Partnership / Fingal County Council · LEADER · Dublin Rural",
+      "source_id": "leader-dublin",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Apply Online for Residents Association Community Grant",
+      "url": "https://submit.link/1tn",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Apply Online for Tidy Towns Community Grant",
+      "url": "https://submit.link/1to",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Apply Online for Equality and Social Inclusion Community Grant",
+      "url": "https://submit.link/1tp",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Apply Online for Recreation and Sport Community Grant",
+      "url": "https://submit.link/1tq",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Apply Online for Festivals & Events Community Grant.",
+      "url": "https://submit.link/1tr",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients 2026",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2026-05/Community%20Grant%20Recipients%202026.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2025",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2026-03/2025%20Community%20Grants.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2024",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2025-01/Community%20Grant%20Scheme%20Recipients%202024%20.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2023",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2023-09/Community%20Grant%20Scheme%20Recipients%20for%202023_0.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2022",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2023-05/Community%20Grant%20Scheme%20Recipients%20for%202022.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2021",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2022-08/Community%20Grant%20Scheme%20Recipients%202021%20.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2020",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2021-01/2020%20Community%20Grants%20Paid.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2019",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2020-01/Community%20Grant%20Scheme%20Recipients%20for%202019_0.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2018",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2019-02/Community%20Grant%20Scheme%20Recipients%20for%202018_0.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Community Grant Scheme Recipients for 2017",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2018-10/Community%20Grant%20Scheme%20Recipients%202017.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "COMM013 - Community Grant Scheme",
+      "url": "https://www.meath.ie/system/files/media/file-uploads/2023-02/COMM013-%20Community%20grant%20scheme.pdf",
+      "source": "Meath County Council · Meath Community Grant Scheme 2026",
+      "source_id": "meath-community-2026",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Funding Nature Restoration in Ireland Report",
+      "url": "https://www.ien.ie/our-work/funding-nature-restoration-in-ireland-report/",
+      "source": "Irish Environmental Network · Irish Environmental Network · Member Core Funding",
+      "source_id": "ien-core",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "27.11.26 Paul Meade Collaborating for Impact Fund Opens for Applications Community Foundation Ireland is inviting applications for the Collaborating for… read more",
+      "url": "https://www.wheel.ie/news-and-updates/collaborating-for-impact-fund-opens-for-applications/",
+      "source": "The Wheel Fundingpoint",
+      "source_id": "wheel-funding",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Building the Capacity to Access EU Funds – 2014 and Beyond",
+      "url": "https://www.wheel.ie/wp-content/uploads/2026/03/Accessing-EU-Funds-2015-2020-Prof.-H.-Quigley-3.pdf",
+      "source": "The Wheel Access Europe",
+      "source_id": "wheel-access-europe",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Learn more about the Community Benefit Fund",
+      "url": "https://www.eirgrid.ie/news/eirgrid-establish-eu34m-community-fund-east-meath-and-north-dublin-part-new-strategic",
+      "source": "EirGrid East Meath–North Dublin",
+      "source_id": "eirgrid-emnd",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Heritage Council's online grants system.",
+      "url": "https://www.heritagecouncil.ie/funding/on-line-grants-system",
+      "source": "Heritage Stewardship Fund",
+      "source_id": "heritage-steward",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "#Catchment Support Fund,",
+      "url": "https://riverbasin.ie/tag/catchment-support-fund/",
+      "source": "RBMS 2025 Catchment Support awards",
+      "source_id": "rbms-awards-25",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "#Community Water Development Fund,",
+      "url": "https://riverbasin.ie/tag/community-water-development-fund/",
+      "source": "RBMS 2026 awards (peer evidence)",
+      "source_id": "rbms-awards-26",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "IFI launches its €60,000 Sponsorship Programme for 2027",
+      "url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Inland Fisheries Ireland opens new funding scheme to support river connectivity",
+      "url": "https://www.fisheriesireland.ie/news/media-releases/inland-fisheries-ireland-opens-new-funding-scheme-to-support-river-connectivity",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "IFI announces €729k in grants for 16 new salmon and sea trout projects",
+      "url": "https://www.fisheriesireland.ie/news/media-releases/ifi-announces-eur729k-in-grants-for-16-new-salmon-and-sea-trout-projects",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    },
+    {
+      "title": "Peatlands and Natura Community Engagement Scheme 2026",
+      "url": "https://www.npws.ie/peatlands/peatlands-and-natura-community-engagement-scheme-2026",
+      "source": "NPWS peatlands and Natura programme index (ongoing)",
+      "source_id": "npws-peatlands",
+      "kind": "link",
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-24T16:28:33.319496+00:00"
+    }
+  ]
 }

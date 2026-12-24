@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:37:38.894179+00:00",
-  "latest_generated_at": "2026-12-24T12:37:26.755001+00:00",
+  "generated_at": "2026-12-24T16:28:33.144758+00:00",
+  "latest_generated_at": "2026-12-24T16:28:20.084347+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
@@ -33,7 +33,7 @@
     },
     {
       "pressure": "agricultural runoff",
-      "count": 21
+      "count": 22
     },
     {
       "pressure": "NbS / restoration",
@@ -56,8 +56,8 @@
       "count": 10
     },
     {
-      "pressure": "general catchment signal",
-      "count": 4
+      "pressure": "sediment / hydromorphology",
+      "count": 3
     }
   ],
   "items": [
