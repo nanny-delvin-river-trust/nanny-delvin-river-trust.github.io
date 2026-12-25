@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-24T16:28:33.144758+00:00",
-  "latest_generated_at": "2026-12-24T16:28:20.084347+00:00",
+  "generated_at": "2026-12-25T12:23:29.906342+00:00",
+  "latest_generated_at": "2026-12-25T12:23:17.222124+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
     "research-papers": 36,
     "grants-opportunities": 16,
-    "planning-infrastructure": 23,
-    "ireland-catchment-practice": 13,
-    "waterbody-evidence-alerts": 27
+    "planning-infrastructure": 22,
+    "ireland-catchment-practice": 12,
+    "waterbody-evidence-alerts": 29
   },
   "top_pressure_categories": [
     {
-      "pressure": "habitat / biodiversity",
+      "pressure": "water quality",
       "count": 35
+    },
+    {
+      "pressure": "agricultural runoff",
+      "count": 34
     },
     {
       "pressure": "planning / infrastructure",
       "count": 34
     },
     {
-      "pressure": "citizen science / monitoring",
-      "count": 29
-    },
-    {
-      "pressure": "policy / governance",
-      "count": 28
-    },
-    {
-      "pressure": "water quality",
-      "count": 26
-    },
-    {
-      "pressure": "agricultural runoff",
-      "count": 22
+      "pressure": "habitat / biodiversity",
+      "count": 33
     },
     {
       "pressure": "NbS / restoration",
-      "count": 21
+      "count": 32
+    },
+    {
+      "pressure": "policy / governance",
+      "count": 29
+    },
+    {
+      "pressure": "citizen science / monitoring",
+      "count": 24
     },
     {
       "pressure": "funding / grant",
-      "count": 20
+      "count": 18
     },
     {
       "pressure": "nutrients",
@@ -52,12 +52,12 @@
       "count": 12
     },
     {
-      "pressure": "incident / alert",
-      "count": 10
+      "pressure": "sediment / hydromorphology",
+      "count": 9
     },
     {
-      "pressure": "sediment / hydromorphology",
-      "count": 3
+      "pressure": "incident / alert",
+      "count": 9
     }
   ],
   "items": [
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "17 days old",
+      "freshness_label": "18 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -98,7 +98,7 @@
       "published": "2026-09-28",
       "score": 90,
       "practical_score": 140.0,
-      "freshness_label": "87 days old",
+      "freshness_label": "88 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "citizen science / monitoring",
@@ -129,7 +129,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "71 days old",
+      "freshness_label": "72 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -158,7 +158,7 @@
       "published": "2026-11-24",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "30 days old",
+      "freshness_label": "31 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
