@@ -80,8 +80,8 @@
     started = true;
     try {
       setupStorage();
-      await loadScript("funding-register.js?v=753");
-      await loadScript("funding-plan.js?v=753");
+      await loadScript("funding-register.js?v=754");
+      await loadScript("funding-plan.js?v=754");
     } catch (e) {
       error.textContent = "The workspace could not load fully. Reload the page to retry.";
       message("Unable to load planner", true);
