@@ -279,8 +279,8 @@
         "dates": [
           "2027-01-29"
         ],
-        "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
-        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027"
+        "scope_note": "Fisheries conservation, education and awareness may qualify (up to €1,000/event). Groups and other appropriate bodies can be considered; NDRT direct application and event eligibility require IFI confirmation. No general administrator salary entitlement established.",
+        "evidence_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme"
       },
       "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
       "detail": {
@@ -308,8 +308,8 @@
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
         "evidence": "Official source checked 2026-12-26; automatic detail also screened",
-        "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
-        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
+        "scope_note": "Fisheries conservation, education and awareness may qualify (up to €1,000/event). Groups and other appropriate bodies can be considered; NDRT direct application and event eligibility require IFI confirmation. No general administrator salary entitlement established.",
+        "evidence_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
         "related_links": [
           {
             "title": "Inland Fisheries Ireland sponsorship programme",
@@ -317,7 +317,15 @@
           }
         ],
         "alert_key": "1fb941eee18e64a819c844d1",
-        "alert_at": "2026-12-26T12:24:43.471718+00:00"
+        "alert_at": "2026-12-26T12:24:43.471718+00:00",
+        "provisional": {
+          "objective": "community",
+          "cap_signals": [],
+          "charity_requirement_signal": false,
+          "cost_exclusion_signal": false,
+          "ireland_mention": false,
+          "detail_checked": "2026-12-26"
+        }
       }
     },
     {
@@ -3345,7 +3353,7 @@
     }
   ],
   "screening": {
-    "version": 1,
+    "version": 2,
     "counts": {
       "shortlist": 1,
       "watch": 15,

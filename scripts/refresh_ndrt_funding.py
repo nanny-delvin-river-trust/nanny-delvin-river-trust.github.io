@@ -174,10 +174,36 @@ class DetailText(HTMLParser):
   if not self.skip:
    self.body.append(data)
    if self.region:self.main.append(data)
+def preliminary_signals(txt):
+ # Limited, local rules. These are source signals, not eligibility or payment decisions.
+ # Keep monetary values only where the surrounding wording indicates an applicant/event cap.
+ caps=set()
+ money=r"(?:€|EUR\s*)\s*\d[\d,.]*(?:\s*(?:k|million|m))?"
+ for m in re.finditer(money,txt,re.I):
+  before=txt[max(0,m.start()-36):m.start()]
+  after=txt[m.end():m.end()+45]
+  if re.search(r"\b(?:maximum|up to|capped at|grant cap|maximum grant)\s*(?:of|is|:)?\s*$",before,re.I) or re.match(r"\s*per (?:event|project|application|organisation|applicant|award)\b",after,re.I):
+   caps.add(" ".join(m.group().split()))
+ normalized=norm(txt)
+ charity=bool(re.search(r"\b(?:applicants?|organisations|organizations) (?:must|are required to) be (?:a )?registered charit",normalized))
+ nonpay=bool(re.search(r"\b(?:staff (?:salaries|costs)|salary costs|core costs|running costs) (?:are|is) (?:not eligible|excluded|not covered)\b",normalized))
+ local=bool(re.search(r"\b(?:county meath|meath|fingal|county dublin|republic of ireland|nationwide|ireland)\b",normalized))
+ return {"caps":sorted(caps)[:6],"registered_charity_requirement":charity,"salary_or_core_exclusion":nonpay,"ireland_mention":local}
+def provisional_summary(l):
+ screen=l["screen"];detail=l.get("detail",{});signals=detail.get("preliminary",{})
+ txt=label_text(l)
+ objective=("monitoring" if re.search(r"\b(?:research|monitoring|science|citizen science)\b",txt) else
+            "community" if re.search(r"\b(?:event|education|awareness|sponsorship|volunteer|community)\b",txt) else
+            "sustainable" if screen.get("staff_signal") else "restoration")
+ return {"objective":objective,"cap_signals":signals.get("caps",[]),
+         "charity_requirement_signal":bool(signals.get("registered_charity_requirement")),
+         "cost_exclusion_signal":bool(signals.get("salary_or_core_exclusion")),
+         "ireland_mention":bool(signals.get("ireland_mention")),
+         "detail_checked":str(detail.get("checked_at",""))[:10]}
 def detail_signals(doc,stamp):
  parser=DetailText();parser.feed(doc);txt=" ".join(" ".join(parser.main or parser.body).split())
  # Preserve only factual signals, not the scraped page.
- return {"checked_at":stamp,"dates":dates_from(txt),"call":bool(CALL.search(norm(txt))),"rolling":bool(ROLLING.search(norm(txt))),"closed":bool(CLOSED.search(norm(txt))),"fit":bool(STRONG_FIT.search(norm(txt))),"community":bool(COMMUNITY.search(norm(txt))),"staff":bool(STAFF.search(norm(txt))),"restricted":bool(re.search(r"\b(?:only (?:local authorities|individual farmers|commercial businesses) (?:are )?eligible|(?:applications|funding) (?:are |is )?restricted to (?:local authorities|individual farmers|commercial businesses))\b",norm(txt)))}
+ return {"checked_at":stamp,"dates":dates_from(txt),"call":bool(CALL.search(norm(txt))),"rolling":bool(ROLLING.search(norm(txt))),"closed":bool(CLOSED.search(norm(txt))),"fit":bool(STRONG_FIT.search(norm(txt))),"community":bool(COMMUNITY.search(norm(txt))),"staff":bool(STAFF.search(norm(txt))),"preliminary":preliminary_signals(txt),"restricted":bool(re.search(r"\b(?:only (?:local authorities|individual farmers|commercial businesses) (?:are )?eligible|(?:applications|funding) (?:are |is )?restricted to (?:local authorities|individual farmers|commercial businesses))\b",norm(txt)))}
 def allowed_detail(url,hosts):
  try:
   p=urlsplit(url)
@@ -274,11 +300,11 @@ def screen_feed(payload,programmes,now=None,previous=None):
   # A repeat of the same signal should not create a new alert.
   signal=hashlib.sha256((group+"|"+revision).encode()).hexdigest()[:24]
   first=history.setdefault(signal,stamp)
-  rep["screen"].update(alert_key=signal,alert_at=first)
+  rep["screen"].update(alert_key=signal,alert_at=first,provisional=provisional_summary(rep))
  history={k:v for k,v in history.items() if valid_age(v,now)<=730}
  counts=Counter(l["screen"]["bucket"] for l in payload["leads"])
  payload["schema"]=3
- payload["screening"]={"version":1,"counts":{k:counts[k] for k in ("shortlist","watch","known","filtered","duplicate")},"alert_history":history,"detail_limit":DETAIL_LIMIT}
+ payload["screening"]={"version":2,"counts":{k:counts[k] for k in ("shortlist","watch","known","filtered","duplicate")},"alert_history":history,"detail_limit":DETAIL_LIMIT}
  payload["leads"].sort(key=lambda l:(l["screen"]["bucket"]=="shortlist",l["screen"]["score"],not l.get("stale"),l.get("first_seen","")),reverse=True)
  return payload
 def enrich_screening(payload,programmes,sources,old,now):
@@ -330,4 +356,5 @@ def main():
  tmp=DATA/"discovery.tmp";tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n");tmp.replace(DATA/"discovery.json")
  print(f"Scanned {len(sources)} sources; {len(payload['leads'])} raw leads; screening: {payload['screening']['counts']}; {payload['omitted_count']} omitted by cap.")
 if __name__=="__main__":main()
+
 

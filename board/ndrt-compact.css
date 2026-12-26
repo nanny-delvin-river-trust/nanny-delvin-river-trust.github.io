@@ -194,3 +194,35 @@
 .discovery-banner .discovery-new-badge[hidden],.discovery-banner-actions [hidden]{display:none!important}
 .v75-lead .discovery-new-badge{margin-left:7px}
 @media(max-width:650px){.discovery-banner-copy{flex-basis:100%}.discovery-banner-actions{width:100%}.fund-status{white-space:normal}}
+
+
+/* The auto-added, provisional register is visible without opening the audit inbox. */
+.newfund-register{background:#f3f8fc;border:1px solid #c9dce8;border-radius:9px;padding:12px;margin:10px 0 16px;scroll-margin-top:12px}
+.newfund-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.newfund-heading h2{color:#214b64;font-size:1.04rem;margin:0}
+.newfund-heading .button,.newfund-card .button{font-size:.8rem;margin:0;min-height:32px;padding:5px 10px}
+.newfund-note,.newfund-empty,.newfund-meta{font-size:.82rem;line-height:1.4;color:#425b60;margin:6px 0}
+.newfund-group{margin:12px 0 0}.newfund-group h3{font-size:.86rem;color:#31566b;margin:0 0 5px}
+.newfund-group h3 span{color:#47677a;font-size:.78rem}
+.newfund-card{background:white;border:1px solid #d5e0e8;border-radius:7px;padding:11px 12px;margin:7px 0;overflow-wrap:anywhere}
+.newfund-title{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.newfund-title a{font-size:1rem}
+.newfund-card p{font-size:.87rem;line-height:1.45;margin:7px 0}
+.newfund-card .newfund-meta{font-size:.78rem;margin:3px 0 8px}
+.newfund-brief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px;border-radius:6px;background:#f5f8fa}
+.newfund-brief div{display:flex;flex-direction:column;gap:3px}
+.newfund-brief span{font-size:.75rem;color:#52666e}
+.newfund-brief strong{font-size:.84rem;line-height:1.35}
+.newfund-fit{font-size:.78rem;font-weight:650;display:inline;color:#344b55}
+.newfund-fit.likely,.newfund-fit.yes{color:#12613a}
+.newfund-fit.conditional{color:#8a5900}
+.newfund-fit.unlikely,.newfund-fit.no{color:#a1272b}
+.newfund-fit.unknown{color:#52666e}
+.newfund-details{margin:8px 0;border-top:1px solid #e3ebf0;padding-top:7px}
+.newfund-details summary,.newfund-approved summary{cursor:pointer;font-size:.85rem;font-weight:650;color:#234c65}
+.newfund-assessment{margin:8px 0}.newfund-assessment h4{font-size:.85rem;margin:10px 0 4px;color:#234c65}
+.newfund-assessment dl{margin:0}.newfund-criterion{display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,3fr);gap:8px;padding:6px 0;border-bottom:1px solid #e8eef2;font-size:.82rem}
+.newfund-criterion dt{font-weight:600}.newfund-criterion dd{margin:0;line-height:1.4}
+.newfund-approved{margin-top:8px;font-size:.83rem}
+@media(max-width:650px){.newfund-brief{grid-template-columns:1fr;gap:7px}.newfund-criterion{grid-template-columns:1fr;gap:3px}.newfund-register{padding:9px}.newfund-card{padding:9px}}
+@media print{.newfund-register,.discovery-banner{display:none!important}}

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "records": {
+    "1fb941eee18e64a819c844d1": {
+      "title": "IFI Sponsorship Programme 2027",
+      "lead_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
+      "source_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "checked": "2026-12-26",
+      "funder": "Inland Fisheries Ireland",
+      "decision": "conditional",
+      "eligibility": "A constituted river trust could be considered for a fisheries awareness or conservation event; direct applicant and event eligibility must be confirmed by IFI.",
+      "criteria": [
+        {"label":"Organisation","status":"conditional","finding":"Groups, clubs, associations and other suitable bodies may receive support; ask whether NDRT as a CLG can apply directly."},
+        {"label":"Registered charity","status":"unknown","finding":"Registered charity status is not specified in the published criteria; do not assume exemption."},
+        {"label":"Activity","status":"yes","finding":"Fisheries conservation, awareness and education events are explicitly within scope."},
+        {"label":"Geography","status":"conditional","finding":"A Nanny–Delvin event in Ireland is plausibly within the programme; confirm location and activity with IFI."},
+        {"label":"Operational conditions","status":"conditional","finding":"Confirm public liability cover, biosecurity and child safeguarding if relevant; submit event reporting and claim documentation."},
+        {"label":"Angling partner","status":"unknown","finding":"No universal requirement for an angling-club partner is stated; ask IFI about direct river-trust applications and, if useful, a local partner."}
+      ],
+      "amount": "Up to €1,000 per fisheries awareness/conservation event (not the full €60,000 programme budget).",
+      "deadline": "2027-01-29",
+      "deadline_time": "",
+      "scope": "Event sponsorship for fisheries awareness, conservation, education and relevant angling initiatives; optional IFI assistance, subject to availability.",
+      "coverage": {
+        "admin": {"status":"unknown","finding":"No evidence that general Trust administration or salary is covered."},
+        "project_staff": {"status":"unknown","finding":"IFI can provide its own personnel; this is not funding for an NDRT employee. Ask about paid delivery costs."},
+        "project_admin": {"status":"unknown","finding":"Event-specific administrative costs are not expressly established."},
+        "running": {"status":"unknown","finding":"Not a general core-running-cost grant."}
+      },
+      "objective": "community",
+      "priority": "Medium",
+      "effort": "Low–moderate",
+      "project_idea": "Nanny–Delvin River Ecology and Fisheries Awareness Day: habitat education, water-quality demonstrations, biosecurity and river stewardship, potentially at Sonairte if agreed.",
+      "action": "Ask IFI whether a constituted river trust can apply directly for a conservation/awareness event; confirm eligible event costs and insurance before preparing a bid.",
+      "contact": "sponsorship@fisheriesireland.ie",
+      "evidence_note": "Official 2027 scheme criteria checked 26 Dec 2026. Individual eligibility and award remain unconfirmed; the €1,000 cap is specific to awareness/conservation activities."
+    }
+  }
+}
