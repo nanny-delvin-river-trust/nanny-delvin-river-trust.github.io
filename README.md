@@ -233,3 +233,16 @@ after a successful refresh. Approved additions in the Board workspace are local,
 not automatically published as verified facts. Only a human-reviewed update of
 the curated public reference JSON can make a new official programme visible
 to all visitors. Never upload Board plan exports or opinions to this repository.
+
+
+### Board discovery indicators (v7.5.4 Web)
+The summary separates fixed-deadline open calls, rolling calls and the subset of
+open/rolling programmes where general administrator funding is allowed or
+conditional. The discovery banner loads the current scan with the Board
+workspace, highlights unreviewed non-stale leads first seen since the last
+acknowledged scan, and provides a New-only inbox filter. The first visit shows
+new entries from the latest scan rather than treating the entire backlog as
+new. Marking leads seen clears their new indicator without changing their
+review state; this preference is stored in the user's browser. Candidate links
+and changed programme pages are not verified grants. Scan timestamps and
+review counts remain visible.
