@@ -1,14 +1,14 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-26T12:08:38.666636+00:00",
+  "generated_at": "2026-12-26T12:24:43.471718+00:00",
   "sources": [
     {
       "id": "rbms",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 2 candidate links"
     },
     {
       "id": "rbms-news",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 7 candidate links"
     },
     {
       "id": "meath",
@@ -28,7 +28,7 @@
     },
     {
       "id": "heritage",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 3 candidate links"
     },
     {
       "id": "cfi",
@@ -68,7 +68,7 @@
     },
     {
       "id": "heritage-core",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 3 candidate links"
     },
     {
       "id": "rivers-trust",
@@ -144,7 +144,7 @@
     },
     {
       "id": "fingal-ppn",
-      "status": "Source unavailable: URLError"
+      "status": "Scanned: 0 candidate links"
     },
     {
       "id": "wheel-funding",
@@ -176,7 +176,7 @@
     },
     {
       "id": "heritage-steward",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 2 candidate links"
     },
     {
       "id": "boyne-trust",
@@ -192,11 +192,11 @@
     },
     {
       "id": "rbms-awards-26",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 4 candidate links"
     },
     {
       "id": "rbms-awards-25",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 3 candidate links"
     },
     {
       "id": "boyne-water-stewardship",
@@ -262,6 +262,93 @@
   "omitted_count": 0,
   "leads": [
     {
+      "title": "Catchment Support Fund",
+      "url": "https://riverbasin.ie/catchment-support-fund/",
+      "source": "RBMS funding",
+      "source_id": "rbms",
+      "kind": "link",
+      "source_ids": [
+        "rbms",
+        "rbms-awards-25",
+        "rbms-awards-26",
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "9f2dfaab9de732e2b0d5e14e",
+      "stale": false
+    },
+    {
+      "title": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "url": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "a5962b511c979c522ce1bcba",
+      "stale": false
+    },
+    {
+      "title": "Community Water Development Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Community-Water-Development-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "a4522fc7d152074f1255fc1d",
+      "stale": false
+    },
+    {
+      "title": "Catchment Support Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Catchment-Support-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "b9d1e946210f5bf1efadd28a",
+      "stale": false
+    },
+    {
+      "title": "Slides from the presentation used in the Community Water Development Fund webinar",
+      "url": "https://riverbasin.ie/app/uploads/2025/12/2025-12-5_Open-Call_Funding-Clinic-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "f7b5b9b5890eeed094d1fad6",
+      "stale": false
+    },
+    {
+      "title": "Community Water Development Fund 2026 Guidelines",
+      "url": "https://riverbasin.ie/app/uploads/2025/11/CWDF-2026-Guidelines-Final.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "50faa299a0dc2e993df3cae1",
+      "stale": false
+    },
+    {
       "title": "Rural Development Grants",
       "url": "https://www.meath.ie/council/council-services/rural-regeneration/rural-development-grants",
       "source": "Meath community grants",
@@ -275,7 +362,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "7436e1ce433c715583fe99ee",
       "stale": false
     },
@@ -293,7 +380,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "41ceabd0ede0c655aa608602",
       "stale": false
     },
@@ -311,7 +398,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "2d5f0f21ceb95ab8bdcce598",
       "stale": false
     },
@@ -329,7 +416,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9c3cd3e0a994e3cec1d658b7",
       "stale": false
     },
@@ -347,7 +434,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "7d6404809e40ce2eb329e23d",
       "stale": false
     },
@@ -361,7 +448,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "63f6a10a4b2d3d6a13ee6e01",
       "stale": false
     },
@@ -375,7 +462,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "78a67d518d6b51696123881c",
       "stale": false
     },
@@ -389,7 +476,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "783c581d19c4eeff51bad5f9",
       "stale": false
     },
@@ -403,7 +490,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "8e861d028fd830c4ab24ceb5",
       "stale": false
     },
@@ -417,7 +504,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3e53312a3ba3c289d71b617f",
       "stale": false
     },
@@ -431,7 +518,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e1bd5a2fa4be3574f38af52e",
       "stale": false
     },
@@ -445,7 +532,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c4d1e14d3e86525f6e65138e",
       "stale": false
     },
@@ -459,7 +546,7 @@
         "fingal"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5c6b740b67ec604e48f0a01d",
       "stale": false
     },
@@ -473,7 +560,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5a6477be77bf27f6f03daae1",
       "stale": false
     },
@@ -487,7 +574,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d80240cf36590b79772dab1a",
       "stale": false
     },
@@ -501,7 +588,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "821585bcb07f70d0cc040253",
       "stale": false
     },
@@ -515,7 +602,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "780090c56cb1abb209805093",
       "stale": false
     },
@@ -529,7 +616,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "014151b445cedd59668728fa",
       "stale": false
     },
@@ -543,7 +630,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "8b74aeace6c619c7916855c0",
       "stale": false
     },
@@ -557,7 +644,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "35493e389ae83d402a3438f5",
       "stale": false
     },
@@ -571,7 +658,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ae5ade8daa5b9eb00247907c",
       "stale": false
     },
@@ -585,7 +672,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "61602e089c1a736af77534ff",
       "stale": false
     },
@@ -599,7 +686,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "4d8aa0208f0178da8eead5cf",
       "stale": false
     },
@@ -613,7 +700,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d94f51375b3ce2687e18030d",
       "stale": false
     },
@@ -627,7 +714,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "1dfb764dcbb5f560b85d627a",
       "stale": false
     },
@@ -641,7 +728,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e7b388b690d5e9ce8d41c930",
       "stale": false
     },
@@ -655,7 +742,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "346b237a2f88104ac61add6b",
       "stale": false
     },
@@ -669,7 +756,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ee05ecfe30c37246f4661e10",
       "stale": false
     },
@@ -683,7 +770,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "65e227c147a2f9e3da520def",
       "stale": false
     },
@@ -697,7 +784,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "370beb2315ee5939baa139fd",
       "stale": false
     },
@@ -711,7 +798,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b078e3f6baf1242bc4035fde",
       "stale": false
     },
@@ -725,7 +812,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b38944a11c6a11f1cc604715",
       "stale": false
     },
@@ -739,7 +826,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "f41ce6a36f068db17584783a",
       "stale": false
     },
@@ -753,7 +840,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "8afe7797032e744f5bba8860",
       "stale": false
     },
@@ -768,7 +855,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "96b55bbae4a3fc8c255b3b05",
       "stale": false
     },
@@ -783,7 +870,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3211ae0c8cac2c91a59e52c9",
       "stale": false
     },
@@ -798,7 +885,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d5770151ef9915801574130b",
       "stale": false
     },
@@ -813,8 +900,51 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fe74c284c001761afb3c0186",
+      "stale": false
+    },
+    {
+      "title": "Heritage Funding Opportunities",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities",
+      "source": "Heritage Council community heritage grants",
+      "source_id": "heritage",
+      "kind": "link",
+      "source_ids": [
+        "heritage",
+        "heritage-steward"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "48a4324e7aeca7e2526b5ef2",
+      "stale": false
+    },
+    {
+      "title": "Community Heritage Grant Scheme 2027 – General Guidance",
+      "url": "https://www.heritagecouncil.ie/content/files/CHG27-General-Guidance.pdf",
+      "source": "Heritage Council community heritage grants",
+      "source_id": "heritage",
+      "kind": "link",
+      "source_ids": [
+        "heritage"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "c016cd8b4d9a3ea7285f015c",
+      "stale": false
+    },
+    {
+      "title": "Online Grants System | The Heritage Council",
+      "url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.heritagecouncil.ie%2Ffunding%2Fon-line-grants-system&data=05%7C02%7Cecarmody%40heritagecouncil.ie%7Cd1162eac20b3471f8a8208df2b5f70f5%7C80128122d17449dbba33f54308a86369%7C0%7C0%7C639277361055151822%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=mu7Lgim52brjOfEBuY%2BMlrYgETCtZ5frPX5sK6ntTbo%3D&reserved=0",
+      "source": "Heritage Council community heritage grants",
+      "source_id": "heritage",
+      "kind": "link",
+      "source_ids": [
+        "heritage"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "fe801814aa7e0dff6929b838",
       "stale": false
     },
     {
@@ -830,7 +960,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5be7127d85a988048afe8413",
       "stale": false
     },
@@ -844,7 +974,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "32d517256576d085de03482d",
       "stale": false
     },
@@ -858,7 +988,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "bc8fa2cd94f44c9ab51ed9af",
       "stale": false
     },
@@ -872,7 +1002,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c2c86990b630eb03795df084",
       "stale": false
     },
@@ -886,7 +1016,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ef189a98d29dce902e1634a7",
       "stale": false
     },
@@ -900,7 +1030,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "93befc401b155f7fd5e58869",
       "stale": false
     },
@@ -914,7 +1044,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "1c2bc6a5699fb2f7fb4c55c2",
       "stale": false
     },
@@ -928,7 +1058,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "11479fd4a8a45c127c04dd83",
       "stale": false
     },
@@ -942,7 +1072,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5cd5c7ff3f21e3e13712f861",
       "stale": false
     },
@@ -956,7 +1086,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "6eb600f3acfabeb164cd337e",
       "stale": false
     },
@@ -970,7 +1100,7 @@
         "fingal-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "62b5f0ae64a49c6243736725",
       "stale": false
     },
@@ -984,7 +1114,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "af2650ad4a5d2b839570562c",
       "stale": false
     },
@@ -998,7 +1128,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fedbf199468f64f4488e8742",
       "stale": false
     },
@@ -1012,7 +1142,7 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "804892a11f0670672a0152aa",
       "stale": false
     },
@@ -1026,8 +1156,50 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ee853a0bb06373d7846c420d",
+      "stale": false
+    },
+    {
+      "title": "Historic Towns Initiative Heritage Council Scheme The Historic Towns Initiative aims to provide support to historic towns engaged in a programme of heritage-led regeneration. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/historic-towns-initiative",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "source_ids": [
+        "heritage-core"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "512150b4ccb0041bfc2d0830",
+      "stale": false
+    },
+    {
+      "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "source_ids": [
+        "heritage-core"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "f7bd17217034f4eaac79ee3d",
+      "stale": false
+    },
+    {
+      "title": "Tóchar Wetland Restoration Project Tóchar is a three-year wetlands restoration project, co-funded by the Government of Ireland and the European Union through the EU Just Transition Fund Programme. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/tochar-wetland-restoration-project",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "source_ids": [
+        "heritage-core"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "beda9661b3b9bb64c00a6917",
       "stale": false
     },
     {
@@ -1040,7 +1212,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "41d4bd96dec690cc82df2d79",
       "stale": false
     },
@@ -1054,7 +1226,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "66c4d7c49e2f1dc4c6f107a9",
       "stale": false
     },
@@ -1068,7 +1240,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3c3e8c2ae17268906600e319",
       "stale": false
     },
@@ -1083,7 +1255,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "899f5030b5001e9bea043976",
       "stale": false
     },
@@ -1097,7 +1269,7 @@
         "leader-dublin"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e936fb7a98c05a8a0897f0c4",
       "stale": false
     },
@@ -1111,7 +1283,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5a47aceda6bb669a8b98787c",
       "stale": false
     },
@@ -1125,7 +1297,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "f0b27d6c52e2be924a0796a6",
       "stale": false
     },
@@ -1139,7 +1311,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9dc6eb9ca4b386fabd7b7a8b",
       "stale": false
     },
@@ -1153,7 +1325,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "49bfa9f0d4ee2236d37eb953",
       "stale": false
     },
@@ -1167,7 +1339,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9f6e1c2b9476a32137f51fe7",
       "stale": false
     },
@@ -1181,7 +1353,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ce0d2dbeef82c1904533662e",
       "stale": false
     },
@@ -1195,7 +1367,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "4557174c239a78f1ad9c1d28",
       "stale": false
     },
@@ -1209,7 +1381,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fcfe93001d1321b9b0e48a1e",
       "stale": false
     },
@@ -1223,7 +1395,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ed0c042db69cfda4b1ff07c0",
       "stale": false
     },
@@ -1237,7 +1409,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "433b84ddac27e5a4a23bb492",
       "stale": false
     },
@@ -1251,7 +1423,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "aa79f124cb519d732da2a109",
       "stale": false
     },
@@ -1265,7 +1437,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e8668b018d89ed15a012f496",
       "stale": false
     },
@@ -1279,7 +1451,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "2791423b4bb2039e3860838e",
       "stale": false
     },
@@ -1293,7 +1465,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "0774dbfbf1f68eb28fd8f726",
       "stale": false
     },
@@ -1307,7 +1479,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "91e394501c67018ee1eb4374",
       "stale": false
     },
@@ -1321,7 +1493,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e76d1e5c9ab1dc815909f538",
       "stale": false
     },
@@ -1335,7 +1507,7 @@
         "ien-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "efcd17aa707d33ce14e2f531",
       "stale": false
     },
@@ -1349,7 +1521,7 @@
         "wheel-funding"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "adb07efc58ddfb641405fc50",
       "stale": false
     },
@@ -1363,8 +1535,51 @@
         "wheel-access-europe"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b71c6d94ae9d04d2c3906466",
+      "stale": false
+    },
+    {
+      "title": "Heritage Council's online grants system.",
+      "url": "https://www.heritagecouncil.ie/funding/on-line-grants-system",
+      "source": "Heritage Stewardship Fund",
+      "source_id": "heritage-steward",
+      "kind": "link",
+      "source_ids": [
+        "heritage-steward"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "539e1b1aa758bb597f64e3a8",
+      "stale": false
+    },
+    {
+      "title": "#Catchment Support Fund,",
+      "url": "https://riverbasin.ie/tag/catchment-support-fund/",
+      "source": "RBMS 2026 awards (peer evidence)",
+      "source_id": "rbms-awards-26",
+      "kind": "link",
+      "source_ids": [
+        "rbms-awards-25",
+        "rbms-awards-26"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "c56dd083b6d4c67dff9ed6a0",
+      "stale": false
+    },
+    {
+      "title": "#Community Water Development Fund,",
+      "url": "https://riverbasin.ie/tag/community-water-development-fund/",
+      "source": "RBMS 2026 awards (peer evidence)",
+      "source_id": "rbms-awards-26",
+      "kind": "link",
+      "source_ids": [
+        "rbms-awards-26"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "b3ed5d482c04b2d0879e0e6f",
       "stale": false
     },
     {
@@ -1377,7 +1592,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "a980c3d64432c5a20d73fb4d",
       "stale": false
     },
@@ -1391,7 +1606,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "94092b509f63c6e30c488665",
       "stale": false
     },
@@ -1405,7 +1620,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "04cfd72b811c17fdd58d23ce",
       "stale": false
     },
@@ -1419,7 +1634,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:08:38.666636+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "da298862f811bedf75983548",
       "stale": false
     },
@@ -1435,216 +1650,6 @@
       "stale": true,
       "source_ids": [
         "fingal-leaf"
-      ]
-    },
-    {
-      "title": "Catchment Support Fund",
-      "url": "https://riverbasin.ie/catchment-support-fund/",
-      "source": "RBMS 2025 Catchment Support awards",
-      "source_id": "rbms-awards-25",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "9f2dfaab9de732e2b0d5e14e",
-      "stale": true,
-      "source_ids": [
-        "rbms-awards-25"
-      ]
-    },
-    {
-      "title": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
-      "url": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "a5962b511c979c522ce1bcba",
-      "stale": true,
-      "source_ids": [
-        "rbms-news"
-      ]
-    },
-    {
-      "title": "Community Water Development Fund 2026 – List of awards",
-      "url": "https://riverbasin.ie/app/uploads/2026/04/Community-Water-Development-Fund-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "a4522fc7d152074f1255fc1d",
-      "stale": true,
-      "source_ids": [
-        "rbms-news"
-      ]
-    },
-    {
-      "title": "Catchment Support Fund 2026 – List of awards",
-      "url": "https://riverbasin.ie/app/uploads/2026/04/Catchment-Support-Fund-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "b9d1e946210f5bf1efadd28a",
-      "stale": true,
-      "source_ids": [
-        "rbms-news"
-      ]
-    },
-    {
-      "title": "Slides from the presentation used in the Community Water Development Fund webinar",
-      "url": "https://riverbasin.ie/app/uploads/2025/12/2025-12-5_Open-Call_Funding-Clinic-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "f7b5b9b5890eeed094d1fad6",
-      "stale": true,
-      "source_ids": [
-        "rbms-news"
-      ]
-    },
-    {
-      "title": "Community Water Development Fund 2026 Guidelines",
-      "url": "https://riverbasin.ie/app/uploads/2025/11/CWDF-2026-Guidelines-Final.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "50faa299a0dc2e993df3cae1",
-      "stale": true,
-      "source_ids": [
-        "rbms-news"
-      ]
-    },
-    {
-      "title": "Heritage Funding Opportunities",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities",
-      "source": "Heritage Stewardship Fund",
-      "source_id": "heritage-steward",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "48a4324e7aeca7e2526b5ef2",
-      "stale": true,
-      "source_ids": [
-        "heritage-steward"
-      ]
-    },
-    {
-      "title": "Community Heritage Grant Scheme 2027 – General Guidance",
-      "url": "https://www.heritagecouncil.ie/content/files/CHG27-General-Guidance.pdf",
-      "source": "Heritage Council community heritage grants",
-      "source_id": "heritage",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "c016cd8b4d9a3ea7285f015c",
-      "stale": true,
-      "source_ids": [
-        "heritage"
-      ]
-    },
-    {
-      "title": "Online Grants System | The Heritage Council",
-      "url": "https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.heritagecouncil.ie%2Ffunding%2Fon-line-grants-system&data=05%7C02%7Cecarmody%40heritagecouncil.ie%7Cd1162eac20b3471f8a8208df2b5f70f5%7C80128122d17449dbba33f54308a86369%7C0%7C0%7C639277361055151822%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=mu7Lgim52brjOfEBuY%2BMlrYgETCtZ5frPX5sK6ntTbo%3D&reserved=0",
-      "source": "Heritage Council community heritage grants",
-      "source_id": "heritage",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "fe801814aa7e0dff6929b838",
-      "stale": true,
-      "source_ids": [
-        "heritage"
-      ]
-    },
-    {
-      "title": "Historic Towns Initiative Heritage Council Scheme The Historic Towns Initiative aims to provide support to historic towns engaged in a programme of heritage-led regeneration. Arrow",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/historic-towns-initiative",
-      "source": "Heritage Council operational funding",
-      "source_id": "heritage-core",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "512150b4ccb0041bfc2d0830",
-      "stale": true,
-      "source_ids": [
-        "heritage-core"
-      ]
-    },
-    {
-      "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
-      "source": "Heritage Council operational funding",
-      "source_id": "heritage-core",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "f7bd17217034f4eaac79ee3d",
-      "stale": true,
-      "source_ids": [
-        "heritage-core"
-      ]
-    },
-    {
-      "title": "Tóchar Wetland Restoration Project Tóchar is a three-year wetlands restoration project, co-funded by the Government of Ireland and the European Union through the EU Just Transition Fund Programme. Arrow",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/tochar-wetland-restoration-project",
-      "source": "Heritage Council operational funding",
-      "source_id": "heritage-core",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "beda9661b3b9bb64c00a6917",
-      "stale": true,
-      "source_ids": [
-        "heritage-core"
-      ]
-    },
-    {
-      "title": "Heritage Council's online grants system.",
-      "url": "https://www.heritagecouncil.ie/funding/on-line-grants-system",
-      "source": "Heritage Stewardship Fund",
-      "source_id": "heritage-steward",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "539e1b1aa758bb597f64e3a8",
-      "stale": true,
-      "source_ids": [
-        "heritage-steward"
-      ]
-    },
-    {
-      "title": "#Catchment Support Fund,",
-      "url": "https://riverbasin.ie/tag/catchment-support-fund/",
-      "source": "RBMS 2025 Catchment Support awards",
-      "source_id": "rbms-awards-25",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "c56dd083b6d4c67dff9ed6a0",
-      "stale": true,
-      "source_ids": [
-        "rbms-awards-25"
-      ]
-    },
-    {
-      "title": "#Community Water Development Fund,",
-      "url": "https://riverbasin.ie/tag/community-water-development-fund/",
-      "source": "RBMS 2026 awards (peer evidence)",
-      "source_id": "rbms-awards-26",
-      "kind": "link",
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T11:47:35.586100+00:00",
-      "lead_id": "b3ed5d482c04b2d0879e0e6f",
-      "stale": true,
-      "source_ids": [
-        "rbms-awards-26"
       ]
     }
   ]
