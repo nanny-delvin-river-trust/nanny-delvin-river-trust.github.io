@@ -73,7 +73,8 @@ window.NDRTProgrammes=fetch("../funding/data/programmes.json",{cache:"no-store"}
 function updateSummary(data,checked){
 
   const upcoming=data.filter(p=>status(p)==="open").map(nextDeadline).filter(Boolean).sort((a,b)=>deadlineTime(a)-deadlineTime(b));
-  $("openCount").textContent=data.filter(active).length;
+  $("openCount").textContent=data.filter(p=>status(p)==="open").length;
+  const rollingCount=$("rollingCount");if(rollingCount)rollingCount.textContent=data.filter(p=>status(p)==="rolling").length;
   $("coreCount").textContent=data.filter(p=>active(p)&&["yes","conditional"].includes(p.coverage?.admin)).length;
   $("nextDate").textContent=upcoming.length?fmt(upcoming[0].deadline):"None verified";
   $("fundingUpdated").textContent="Curated register checked "+fmt(checked)+" · Board-reviewed additions included where available";
