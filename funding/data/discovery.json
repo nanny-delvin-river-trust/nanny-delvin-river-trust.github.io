@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-26T17:05:03.068122+00:00",
+  "generated_at": "2026-12-26T17:23:51.861947+00:00",
   "sources": [
     {
       "id": "rbms",
@@ -271,11 +271,11 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "a980c3d64432c5a20d73fb4d",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [
           "2027-01-29"
         ],
@@ -301,7 +301,7 @@
         "scope_note": "Fisheries conservation, education and awareness may qualify (up to €1,000/event). Groups and other appropriate bodies can be considered; NDRT direct application and event eligibility require IFI confirmation. No general administrator salary entitlement established.",
         "evidence_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme"
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "shortlist",
         "score": 85,
@@ -345,11 +345,11 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "fe74c284c001761afb3c0186",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [
           "2027-01-29"
         ],
@@ -372,7 +372,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "duplicate",
         "score": 85,
@@ -404,11 +404,11 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "9c3cd3e0a994e3cec1d658b7",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -424,7 +424,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -449,11 +449,11 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "b38944a11c6a11f1cc604715",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -469,7 +469,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -494,11 +494,11 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "8afe7797032e744f5bba8860",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -514,7 +514,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -539,11 +539,11 @@
         "wheel-funding"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "adb07efc58ddfb641405fc50",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [
           "2027-01-22"
         ],
@@ -572,7 +572,7 @@
         "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
         "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 25,
@@ -603,11 +603,11 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "2d5f0f21ceb95ab8bdcce598",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -623,7 +623,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -648,11 +648,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "78a67d518d6b51696123881c",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -668,7 +668,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -693,11 +693,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "783c581d19c4eeff51bad5f9",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -713,7 +713,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -738,11 +738,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "e1bd5a2fa4be3574f38af52e",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -758,7 +758,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -783,10 +783,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ee05ecfe30c37246f4661e10",
       "stale": false,
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -811,11 +811,11 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "f7bd17217034f4eaac79ee3d",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -833,7 +833,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -858,11 +858,11 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "beda9661b3b9bb64c00a6917",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -878,7 +878,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -903,11 +903,11 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "66c4d7c49e2f1dc4c6f107a9",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -923,7 +923,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -948,11 +948,11 @@
         "fingal-ppn"
       ],
       "first_seen": "2026-12-26T16:35:18.384889+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "8cefae187402b1aeee076aba",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -970,7 +970,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "watch",
         "score": 0,
@@ -998,7 +998,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "9f2dfaab9de732e2b0d5e14e",
       "stale": false,
       "detail_attempted_at": null,
@@ -1030,7 +1030,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "a5962b511c979c522ce1bcba",
       "stale": false,
       "detail_attempted_at": null,
@@ -1062,7 +1062,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "a4522fc7d152074f1255fc1d",
       "stale": false,
       "detail_attempted_at": null,
@@ -1092,7 +1092,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "b9d1e946210f5bf1efadd28a",
       "stale": false,
       "detail_attempted_at": null,
@@ -1124,7 +1124,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "f7b5b9b5890eeed094d1fad6",
       "stale": false,
       "detail_attempted_at": null,
@@ -1154,7 +1154,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "50faa299a0dc2e993df3cae1",
       "stale": false,
       "detail_attempted_at": null,
@@ -1188,7 +1188,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "7436e1ce433c715583fe99ee",
       "stale": false,
       "detail_attempted_at": null,
@@ -1220,7 +1220,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "41ceabd0ede0c655aa608602",
       "stale": false,
       "detail_attempted_at": null,
@@ -1252,7 +1252,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "7d6404809e40ce2eb329e23d",
       "stale": false,
       "detail_attempted_at": null,
@@ -1280,11 +1280,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "63f6a10a4b2d3d6a13ee6e01",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-26T17:05:03.068122+00:00",
+        "checked_at": "2026-12-26T17:23:51.861947+00:00",
         "dates": [
           "2022-03-14"
         ],
@@ -1302,7 +1302,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-26T17:05:03.068122+00:00",
+      "detail_attempted_at": "2026-12-26T17:23:51.861947+00:00",
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1329,7 +1329,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "8e861d028fd830c4ab24ceb5",
       "stale": false,
       "detail_attempted_at": null,
@@ -1357,7 +1357,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "3e53312a3ba3c289d71b617f",
       "stale": false,
       "detail_attempted_at": null,
@@ -1385,7 +1385,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "c4d1e14d3e86525f6e65138e",
       "stale": false,
       "detail_attempted_at": null,
@@ -1413,7 +1413,7 @@
         "fingal"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "5c6b740b67ec604e48f0a01d",
       "stale": false,
       "detail_attempted_at": null,
@@ -1441,7 +1441,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "5a6477be77bf27f6f03daae1",
       "stale": false,
       "detail_attempted_at": null,
@@ -1471,7 +1471,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "d80240cf36590b79772dab1a",
       "stale": false,
       "detail_attempted_at": null,
@@ -1499,7 +1499,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "821585bcb07f70d0cc040253",
       "stale": false,
       "detail_attempted_at": null,
@@ -1529,7 +1529,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "780090c56cb1abb209805093",
       "stale": false,
       "detail_attempted_at": null,
@@ -1559,7 +1559,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "014151b445cedd59668728fa",
       "stale": false,
       "detail_attempted_at": null,
@@ -1589,7 +1589,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "8b74aeace6c619c7916855c0",
       "stale": false,
       "detail_attempted_at": null,
@@ -1619,7 +1619,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "35493e389ae83d402a3438f5",
       "stale": false,
       "detail_attempted_at": null,
@@ -1647,7 +1647,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ae5ade8daa5b9eb00247907c",
       "stale": false,
       "detail_attempted_at": null,
@@ -1677,7 +1677,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "61602e089c1a736af77534ff",
       "stale": false,
       "detail_attempted_at": null,
@@ -1705,7 +1705,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "4d8aa0208f0178da8eead5cf",
       "stale": false,
       "detail_attempted_at": null,
@@ -1735,7 +1735,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "d94f51375b3ce2687e18030d",
       "stale": false,
       "detail_attempted_at": null,
@@ -1765,7 +1765,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "1dfb764dcbb5f560b85d627a",
       "stale": false,
       "detail_attempted_at": null,
@@ -1793,7 +1793,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "e7b388b690d5e9ce8d41c930",
       "stale": false,
       "detail_attempted_at": null,
@@ -1821,7 +1821,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "346b237a2f88104ac61add6b",
       "stale": false,
       "detail_attempted_at": null,
@@ -1849,7 +1849,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "65e227c147a2f9e3da520def",
       "stale": false,
       "detail_attempted_at": null,
@@ -1877,7 +1877,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "370beb2315ee5939baa139fd",
       "stale": false,
       "detail_attempted_at": null,
@@ -1907,7 +1907,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "b078e3f6baf1242bc4035fde",
       "stale": false,
       "detail_attempted_at": null,
@@ -1935,7 +1935,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "f41ce6a36f068db17584783a",
       "stale": false,
       "detail_attempted_at": null,
@@ -1964,7 +1964,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "96b55bbae4a3fc8c255b3b05",
       "stale": false,
       "detail_attempted_at": null,
@@ -1995,7 +1995,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "3211ae0c8cac2c91a59e52c9",
       "stale": false,
       "detail_attempted_at": null,
@@ -2026,7 +2026,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "d5770151ef9915801574130b",
       "stale": false,
       "detail_attempted_at": null,
@@ -2057,7 +2057,7 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "48a4324e7aeca7e2526b5ef2",
       "stale": false,
       "detail_attempted_at": null,
@@ -2085,7 +2085,7 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "c016cd8b4d9a3ea7285f015c",
       "stale": false,
       "detail_attempted_at": null,
@@ -2115,7 +2115,7 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "fe801814aa7e0dff6929b838",
       "stale": false,
       "detail_attempted_at": null,
@@ -2146,7 +2146,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "5be7127d85a988048afe8413",
       "stale": false,
       "detail_attempted_at": null,
@@ -2174,7 +2174,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "32d517256576d085de03482d",
       "stale": false,
       "detail_attempted_at": null,
@@ -2202,7 +2202,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "bc8fa2cd94f44c9ab51ed9af",
       "stale": false,
       "detail_attempted_at": null,
@@ -2230,7 +2230,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "c2c86990b630eb03795df084",
       "stale": false,
       "detail_attempted_at": null,
@@ -2258,7 +2258,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ef189a98d29dce902e1634a7",
       "stale": false,
       "detail_attempted_at": null,
@@ -2286,7 +2286,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "93befc401b155f7fd5e58869",
       "stale": false,
       "detail_attempted_at": null,
@@ -2314,7 +2314,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "1c2bc6a5699fb2f7fb4c55c2",
       "stale": false,
       "detail_attempted_at": null,
@@ -2342,7 +2342,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "11479fd4a8a45c127c04dd83",
       "stale": false,
       "detail_attempted_at": null,
@@ -2370,7 +2370,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "5cd5c7ff3f21e3e13712f861",
       "stale": false,
       "detail_attempted_at": null,
@@ -2398,7 +2398,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "6eb600f3acfabeb164cd337e",
       "stale": false,
       "detail_attempted_at": null,
@@ -2426,7 +2426,7 @@
         "fingal-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "62b5f0ae64a49c6243736725",
       "stale": false,
       "detail_attempted_at": null,
@@ -2456,7 +2456,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "af2650ad4a5d2b839570562c",
       "stale": false,
       "detail_attempted_at": null,
@@ -2486,7 +2486,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "fedbf199468f64f4488e8742",
       "stale": false,
       "detail_attempted_at": null,
@@ -2516,7 +2516,7 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "804892a11f0670672a0152aa",
       "stale": false,
       "detail_attempted_at": null,
@@ -2546,7 +2546,7 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ee853a0bb06373d7846c420d",
       "stale": false,
       "detail_attempted_at": null,
@@ -2576,7 +2576,7 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "512150b4ccb0041bfc2d0830",
       "stale": false,
       "detail_attempted_at": null,
@@ -2604,7 +2604,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "41d4bd96dec690cc82df2d79",
       "stale": false,
       "detail_attempted_at": null,
@@ -2632,7 +2632,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "3c3e8c2ae17268906600e319",
       "stale": false,
       "detail_attempted_at": null,
@@ -2661,7 +2661,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "899f5030b5001e9bea043976",
       "stale": false,
       "detail_attempted_at": null,
@@ -2689,7 +2689,7 @@
         "leader-dublin"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "e936fb7a98c05a8a0897f0c4",
       "stale": false,
       "detail_attempted_at": null,
@@ -2717,7 +2717,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "5a47aceda6bb669a8b98787c",
       "stale": false,
       "detail_attempted_at": null,
@@ -2745,7 +2745,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "f0b27d6c52e2be924a0796a6",
       "stale": false,
       "detail_attempted_at": null,
@@ -2773,7 +2773,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "9dc6eb9ca4b386fabd7b7a8b",
       "stale": false,
       "detail_attempted_at": null,
@@ -2801,7 +2801,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "49bfa9f0d4ee2236d37eb953",
       "stale": false,
       "detail_attempted_at": null,
@@ -2829,7 +2829,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "9f6e1c2b9476a32137f51fe7",
       "stale": false,
       "detail_attempted_at": null,
@@ -2857,7 +2857,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ce0d2dbeef82c1904533662e",
       "stale": false,
       "detail_attempted_at": null,
@@ -2887,7 +2887,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "4557174c239a78f1ad9c1d28",
       "stale": false,
       "detail_attempted_at": null,
@@ -2917,7 +2917,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "fcfe93001d1321b9b0e48a1e",
       "stale": false,
       "detail_attempted_at": null,
@@ -2947,7 +2947,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "ed0c042db69cfda4b1ff07c0",
       "stale": false,
       "detail_attempted_at": null,
@@ -2977,7 +2977,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "433b84ddac27e5a4a23bb492",
       "stale": false,
       "detail_attempted_at": null,
@@ -3007,7 +3007,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "aa79f124cb519d732da2a109",
       "stale": false,
       "detail_attempted_at": null,
@@ -3037,7 +3037,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "e8668b018d89ed15a012f496",
       "stale": false,
       "detail_attempted_at": null,
@@ -3067,7 +3067,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "2791423b4bb2039e3860838e",
       "stale": false,
       "detail_attempted_at": null,
@@ -3097,7 +3097,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "0774dbfbf1f68eb28fd8f726",
       "stale": false,
       "detail_attempted_at": null,
@@ -3127,7 +3127,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "91e394501c67018ee1eb4374",
       "stale": false,
       "detail_attempted_at": null,
@@ -3157,7 +3157,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "e76d1e5c9ab1dc815909f538",
       "stale": false,
       "detail_attempted_at": null,
@@ -3187,7 +3187,7 @@
         "ien-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "efcd17aa707d33ce14e2f531",
       "stale": false,
       "detail_attempted_at": null,
@@ -3215,7 +3215,7 @@
         "wheel-access-europe"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "b71c6d94ae9d04d2c3906466",
       "stale": false,
       "detail_attempted_at": null,
@@ -3243,7 +3243,7 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "539e1b1aa758bb597f64e3a8",
       "stale": false,
       "detail_attempted_at": null,
@@ -3272,7 +3272,7 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "c56dd083b6d4c67dff9ed6a0",
       "stale": false,
       "detail_attempted_at": null,
@@ -3304,7 +3304,7 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "b3ed5d482c04b2d0879e0e6f",
       "stale": false,
       "detail_attempted_at": null,
@@ -3334,7 +3334,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "94092b509f63c6e30c488665",
       "stale": false,
       "screening_note": {
@@ -3372,7 +3372,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "04cfd72b811c17fdd58d23ce",
       "stale": false,
       "detail_attempted_at": null,
@@ -3400,7 +3400,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T17:05:03.068122+00:00",
+      "last_seen": "2026-12-26T17:23:51.861947+00:00",
       "lead_id": "da298862f811bedf75983548",
       "stale": false,
       "detail_attempted_at": null,
