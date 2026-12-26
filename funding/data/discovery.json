@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generated_at": "2026-12-26T12:24:43.471718+00:00",
+  "generated_at": "2026-12-26T16:35:18.384889+00:00",
   "sources": [
     {
       "id": "rbms",
@@ -76,7 +76,7 @@
     },
     {
       "id": "life",
-      "status": "Scanned: 0 candidate links"
+      "status": "Source unavailable: HTTPError"
     },
     {
       "id": "bim-flag-ne-2027",
@@ -144,7 +144,7 @@
     },
     {
       "id": "fingal-ppn",
-      "status": "Scanned: 0 candidate links"
+      "status": "Scanned: 1 candidate links"
     },
     {
       "id": "wheel-funding",
@@ -184,7 +184,7 @@
     },
     {
       "id": "uk-accounts",
-      "status": "Scanned: 0 candidate links"
+      "status": "Source unavailable: TimeoutError"
     },
     {
       "id": "uk-all-ireland",
@@ -258,7 +258,7 @@
     "ifi-news": "bd0149553ef1670e3e26b7c43ac660df7c7183e214ac3155c1a715886a9ed995",
     "npws-peatlands": "814355fba4b331626357d113323e28a591ae2cdc559c3e79c4a6b7e6b1d5a8d6"
   },
-  "lead_count": 97,
+  "lead_count": 98,
   "omitted_count": 0,
   "leads": [
     {
@@ -271,7 +271,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "a980c3d64432c5a20d73fb4d",
       "stale": false,
       "screening_note": {
@@ -282,9 +282,23 @@
         "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
         "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027"
       },
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [
+          "2027-01-29"
+        ],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "shortlist",
-        "score": 75,
+        "score": 85,
         "reason": "Relevant funding signal; new future deadline signal. Verify eligibility, dates and cost rules.",
         "group": "ifi-sponsorship",
         "matched_programmes": [],
@@ -292,8 +306,8 @@
           "2027-01-29"
         ],
         "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Official source checked 2026-12-26",
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official source checked 2026-12-26; automatic detail also screened",
         "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
         "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
         "related_links": [
@@ -307,6 +321,172 @@
       }
     },
     {
+      "title": "Inland Fisheries Ireland sponsorship programme",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "source": "Inland Fisheries Ireland restoration announcement",
+      "source_id": "ifi",
+      "kind": "link",
+      "source_ids": [
+        "ifi",
+        "ifi-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "fe74c284c001761afb3c0186",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [
+          "2027-01-29"
+        ],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "duplicate",
+        "score": 85,
+        "reason": "Alternate link to shortlisted opportunity.",
+        "group": "ifi-sponsorship",
+        "matched_programmes": [],
+        "deadline_signals": [
+          "2027-01-29"
+        ],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": "",
+        "duplicate_of": "a980c3d64432c5a20d73fb4d"
+      }
+    },
+    {
+      "title": "Heritage Projects & Grants",
+      "url": "https://www.meath.ie/council/council-services/heritage-biodiversity-and-architectural-conservation/heritage/heritage-projects-and-grants",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "source_ids": [
+        "leader",
+        "meath",
+        "meath-climate",
+        "meath-community-2026",
+        "meath-leaf"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "9c3cd3e0a994e3cec1d658b7",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 30,
+        "reason": "Relevant announcement, but a current deadline or rolling call is not established.",
+        "group": "meath.ie:heritage projects grants",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme open",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-open",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "source_ids": [
+        "npws"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "b38944a11c6a11f1cc604715",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 30,
+        "reason": "Relevant announcement, but a current deadline or rolling call is not established.",
+        "group": "npws.ie:curlew conservation partnership grant scheme open",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme announced",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-announced",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "source_ids": [
+        "npws"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "8afe7797032e744f5bba8860",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 30,
+        "reason": "Relevant announcement, but a current deadline or rolling call is not established.",
+        "group": "npws.ie:curlew conservation partnership grant scheme announced",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
       "title": "27.11.26 Paul Meade Collaborating for Impact Fund Opens for Applications Community Foundation Ireland is inviting applications for the Collaborating for… read more",
       "url": "https://www.wheel.ie/news-and-updates/collaborating-for-impact-fund-opens-for-applications/",
       "source": "The Wheel Fundingpoint",
@@ -316,7 +496,7 @@
         "wheel-funding"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "adb07efc58ddfb641405fc50",
       "stale": false,
       "screening_note": {
@@ -330,6 +510,20 @@
         "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
         "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
       },
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [
+          "2027-01-22"
+        ],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 25,
@@ -341,7 +535,7 @@
         ],
         "staff_signal": true,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official source checked 2026-12-26",
+        "evidence": "Official source checked 2026-12-26; automatic detail also screened",
         "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
         "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
       }
@@ -360,9 +554,21 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "2d5f0f21ceb95ab8bdcce598",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -371,39 +577,47 @@
         "matched_programmes": [],
         "deadline_signals": [],
         "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
     },
     {
-      "title": "Heritage Projects & Grants",
-      "url": "https://www.meath.ie/council/council-services/heritage-biodiversity-and-architectural-conservation/heritage/heritage-projects-and-grants",
+      "title": "Community Amenity Project Scheme",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-amenity-project-scheme",
       "source": "Meath community grants",
       "source_id": "meath",
       "kind": "link",
       "source_ids": [
-        "leader",
-        "meath",
-        "meath-climate",
-        "meath-community-2026",
-        "meath-leaf"
+        "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "9c3cd3e0a994e3cec1d658b7",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "78a67d518d6b51696123881c",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
         "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "meath.ie:heritage projects grants",
+        "group": "meath.ie:community amenity project scheme",
         "matched_programmes": [],
         "deadline_signals": [],
         "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -418,9 +632,21 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "783c581d19c4eeff51bad5f9",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -430,7 +656,46 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Community Recognition Fund",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-recognition-fund",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "source_ids": [
+        "meath"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "e1bd5a2fa4be3574f38af52e",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "meath.ie:community recognition fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -445,9 +710,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ee05ecfe30c37246f4661e10",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -463,89 +729,6 @@
       }
     },
     {
-      "title": "Curlew Conservation Partnership grant scheme open",
-      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-open",
-      "source": "National Parks and Wildlife Service news",
-      "source_id": "npws",
-      "kind": "link",
-      "source_ids": [
-        "npws"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "b38944a11c6a11f1cc604715",
-      "stale": false,
-      "screen": {
-        "bucket": "watch",
-        "score": 15,
-        "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "npws.ie:curlew conservation partnership grant scheme open",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Curlew Conservation Partnership grant scheme announced",
-      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-announced",
-      "source": "National Parks and Wildlife Service news",
-      "source_id": "npws",
-      "kind": "link",
-      "source_ids": [
-        "npws"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "8afe7797032e744f5bba8860",
-      "stale": false,
-      "screen": {
-        "bucket": "watch",
-        "score": 15,
-        "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "npws.ie:curlew conservation partnership grant scheme announced",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Inland Fisheries Ireland sponsorship programme",
-      "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
-      "source": "Inland Fisheries Ireland restoration announcement",
-      "source_id": "ifi",
-      "kind": "link",
-      "source_ids": [
-        "ifi",
-        "ifi-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "fe74c284c001761afb3c0186",
-      "stale": false,
-      "screen": {
-        "bucket": "duplicate",
-        "score": 15,
-        "reason": "Alternate link to shortlisted opportunity.",
-        "group": "ifi-sponsorship",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": "",
-        "duplicate_of": "a980c3d64432c5a20d73fb4d"
-      }
-    },
-    {
       "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
       "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
       "source": "Heritage Council operational funding",
@@ -555,9 +738,21 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "f7bd17217034f4eaac79ee3d",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -567,7 +762,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -582,9 +777,21 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "beda9661b3b9bb64c00a6917",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -593,8 +800,8 @@
         "matched_programmes": [],
         "deadline_signals": [],
         "staff_signal": false,
-        "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -609,9 +816,21 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "66c4d7c49e2f1dc4c6f107a9",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": false,
+        "staff": true,
+        "restricted": false
+      },
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -619,9 +838,48 @@
         "group": "bim.ie:european maritime fisheries aquaculture fund",
         "matched_programmes": [],
         "deadline_signals": [],
-        "staff_signal": false,
+        "staff_signal": true,
         "eligibility": "Applicant eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "evidence": "Official detail screened 2026-12-26",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Calling charities that work with young people aged 8–24! Apply for a @meetandcode grant of up to €500 to hold a virtual coding or digital skills event this autumn.",
+      "url": "https://fingalppn.ie/resources/calling-charities-that-work-with-young-people-aged-8-24-apply-for-a-meetandcode-grant-of-up-to-e500-to-hold-a-virtual-coding-or-digital-skills-event-this-autumn/",
+      "source": "Fingal PPN grants",
+      "source_id": "fingal-ppn",
+      "kind": "link",
+      "source_ids": [
+        "fingal-ppn"
+      ],
+      "first_seen": "2026-12-26T16:35:18.384889+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
+      "lead_id": "8cefae187402b1aeee076aba",
+      "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "Environmental fit or organisational-cost support not established.",
+        "group": "fingalppn.ie:calling charities that work with young people aged 824 apply for a meetandcode grant of up to 500 to hold a virtual coding or digital skills event this autumn",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -639,9 +897,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "9f2dfaab9de732e2b0d5e14e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -670,9 +929,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "a5962b511c979c522ce1bcba",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -701,9 +961,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "a4522fc7d152074f1255fc1d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -730,9 +991,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "b9d1e946210f5bf1efadd28a",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -761,9 +1023,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "f7b5b9b5890eeed094d1fad6",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -790,9 +1053,10 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "50faa299a0dc2e993df3cae1",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -823,9 +1087,10 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "7436e1ce433c715583fe99ee",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -854,9 +1119,10 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "41ceabd0ede0c655aa608602",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -885,9 +1151,10 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "7d6404809e40ce2eb329e23d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -912,46 +1179,35 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "63f6a10a4b2d3d6a13ee6e01",
       "stale": false,
+      "detail_attempted_at": "2026-12-26T16:35:18.384889+00:00",
+      "detail": {
+        "checked_at": "2026-12-26T16:35:18.384889+00:00",
+        "dates": [
+          "2022-03-14"
+        ],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": true,
+        "restricted": false
+      },
       "screen": {
-        "bucket": "watch",
+        "bucket": "filtered",
         "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
+        "reason": "Published deadline signal has passed or page says applications closed.",
         "group": "meath.ie:community activities fund under the community enhancement programme",
         "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
+        "deadline_signals": [
+          "2022-03-14"
+        ],
+        "staff_signal": true,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Community Amenity Project Scheme",
-      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-amenity-project-scheme",
-      "source": "Meath community grants",
-      "source_id": "meath",
-      "kind": "link",
-      "source_ids": [
-        "meath"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "78a67d518d6b51696123881c",
-      "stale": false,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "meath.ie:community amenity project scheme",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
+        "evidence": "Official detail screened 2026-12-26",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -966,9 +1222,10 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "8e861d028fd830c4ab24ceb5",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -993,41 +1250,15 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "3e53312a3ba3c289d71b617f",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
         "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
         "group": "meath.ie:community involvement scheme for public road improvements",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Community Recognition Fund",
-      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-recognition-fund",
-      "source": "Meath community grants",
-      "source_id": "meath",
-      "kind": "link",
-      "source_ids": [
-        "meath"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "e1bd5a2fa4be3574f38af52e",
-      "stale": false,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "meath.ie:community recognition fund",
         "matched_programmes": [],
         "deadline_signals": [],
         "staff_signal": false,
@@ -1047,9 +1278,10 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "c4d1e14d3e86525f6e65138e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1074,9 +1306,10 @@
         "fingal"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "5c6b740b67ec604e48f0a01d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1101,9 +1334,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "5a6477be77bf27f6f03daae1",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1130,9 +1364,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "d80240cf36590b79772dab1a",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1157,9 +1392,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "821585bcb07f70d0cc040253",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1186,9 +1422,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "780090c56cb1abb209805093",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1215,9 +1452,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "014151b445cedd59668728fa",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1244,9 +1482,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "8b74aeace6c619c7916855c0",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1273,9 +1512,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "35493e389ae83d402a3438f5",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1300,9 +1540,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ae5ade8daa5b9eb00247907c",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1329,9 +1570,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "61602e089c1a736af77534ff",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1356,9 +1598,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "4d8aa0208f0178da8eead5cf",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1385,9 +1628,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "d94f51375b3ce2687e18030d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1414,9 +1658,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "1dfb764dcbb5f560b85d627a",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1441,9 +1686,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "e7b388b690d5e9ce8d41c930",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1468,9 +1714,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "346b237a2f88104ac61add6b",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1495,9 +1742,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "65e227c147a2f9e3da520def",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1522,9 +1770,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "370beb2315ee5939baa139fd",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1551,9 +1800,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "b078e3f6baf1242bc4035fde",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1578,9 +1828,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "f41ce6a36f068db17584783a",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1606,9 +1857,10 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "96b55bbae4a3fc8c255b3b05",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1636,9 +1888,10 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "3211ae0c8cac2c91a59e52c9",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -1666,9 +1919,10 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "d5770151ef9915801574130b",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1696,9 +1950,10 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "48a4324e7aeca7e2526b5ef2",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1723,9 +1978,10 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "c016cd8b4d9a3ea7285f015c",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1752,9 +2008,10 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "fe801814aa7e0dff6929b838",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1782,9 +2039,10 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "5be7127d85a988048afe8413",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1809,9 +2067,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "32d517256576d085de03482d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1836,9 +2095,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "bc8fa2cd94f44c9ab51ed9af",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1863,9 +2123,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "c2c86990b630eb03795df084",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1890,9 +2151,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ef189a98d29dce902e1634a7",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1917,9 +2179,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "93befc401b155f7fd5e58869",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1944,9 +2207,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "1c2bc6a5699fb2f7fb4c55c2",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1971,9 +2235,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "11479fd4a8a45c127c04dd83",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -1998,9 +2263,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "5cd5c7ff3f21e3e13712f861",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2025,9 +2291,10 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "6eb600f3acfabeb164cd337e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2052,9 +2319,10 @@
         "fingal-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "62b5f0ae64a49c6243736725",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2081,9 +2349,10 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "af2650ad4a5d2b839570562c",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2110,9 +2379,10 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "fedbf199468f64f4488e8742",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2139,9 +2409,10 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "804892a11f0670672a0152aa",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -2168,9 +2439,10 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ee853a0bb06373d7846c420d",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -2197,9 +2469,10 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "512150b4ccb0041bfc2d0830",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2224,9 +2497,10 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "41d4bd96dec690cc82df2d79",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2251,9 +2525,10 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "3c3e8c2ae17268906600e319",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2279,9 +2554,10 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "899f5030b5001e9bea043976",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2306,9 +2582,10 @@
         "leader-dublin"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "e936fb7a98c05a8a0897f0c4",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2333,9 +2610,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "5a47aceda6bb669a8b98787c",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2360,9 +2638,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "f0b27d6c52e2be924a0796a6",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2387,9 +2666,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "9dc6eb9ca4b386fabd7b7a8b",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2414,9 +2694,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "49bfa9f0d4ee2236d37eb953",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2441,9 +2722,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "9f6e1c2b9476a32137f51fe7",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "watch",
         "score": 0,
@@ -2468,9 +2750,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ce0d2dbeef82c1904533662e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2497,9 +2780,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "4557174c239a78f1ad9c1d28",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2526,9 +2810,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "fcfe93001d1321b9b0e48a1e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2555,9 +2840,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "ed0c042db69cfda4b1ff07c0",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2584,9 +2870,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "433b84ddac27e5a4a23bb492",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2613,9 +2900,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "aa79f124cb519d732da2a109",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2642,9 +2930,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "e8668b018d89ed15a012f496",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2671,9 +2960,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "2791423b4bb2039e3860838e",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2700,9 +2990,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "0774dbfbf1f68eb28fd8f726",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2729,9 +3020,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "91e394501c67018ee1eb4374",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2758,9 +3050,10 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "e76d1e5c9ab1dc815909f538",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2787,9 +3080,10 @@
         "ien-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "efcd17aa707d33ce14e2f531",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2814,9 +3108,10 @@
         "wheel-access-europe"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "b71c6d94ae9d04d2c3906466",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2841,9 +3136,10 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "539e1b1aa758bb597f64e3a8",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2869,9 +3165,10 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "c56dd083b6d4c67dff9ed6a0",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2900,9 +3197,10 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "b3ed5d482c04b2d0879e0e6f",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2929,7 +3227,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "94092b509f63c6e30c488665",
       "stale": false,
       "screening_note": {
@@ -2940,6 +3238,7 @@
         "scope_note": "The third Barrier Mitigation Fund round accepted submissions until 22 September 2026. Local angling groups or barrier owners could nominate projects; state agencies/local authorities were the intended applicants.",
         "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/inland-fisheries-ireland-opens-new-funding-scheme-to-support-river-connectivity"
       },
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2966,9 +3265,10 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "04cfd72b811c17fdd58d23ce",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2993,9 +3293,10 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "last_seen": "2026-12-26T16:35:18.384889+00:00",
       "lead_id": "da298862f811bedf75983548",
       "stale": false,
+      "detail_attempted_at": null,
       "screen": {
         "bucket": "known",
         "score": 0,
@@ -3039,7 +3340,8 @@
         "evidence": "Listing title only; details unverified",
         "scope_note": "",
         "evidence_url": ""
-      }
+      },
+      "detail_attempted_at": null
     }
   ],
   "screening": {
@@ -3048,7 +3350,7 @@
       "shortlist": 1,
       "watch": 15,
       "known": 13,
-      "filtered": 67,
+      "filtered": 68,
       "duplicate": 1
     },
     "alert_history": {
