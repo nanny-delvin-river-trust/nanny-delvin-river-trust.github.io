@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T17:44:06.283059+00:00",
-  "latest_generated_at": "2026-12-26T17:43:56.111367+00:00",
+  "generated_at": "2026-12-26T19:14:51.195252+00:00",
+  "latest_generated_at": "2026-12-26T19:14:15.322228+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
     "research-papers": 36,
-    "grants-opportunities": 17,
-    "planning-infrastructure": 21,
-    "ireland-catchment-practice": 12,
+    "grants-opportunities": 14,
+    "planning-infrastructure": 22,
+    "ireland-catchment-practice": 14,
     "waterbody-evidence-alerts": 29
   },
   "top_pressure_categories": [
@@ -17,31 +17,31 @@
     },
     {
       "pressure": "planning / infrastructure",
-      "count": 33
+      "count": 32
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 29
-    },
-    {
-      "pressure": "policy / governance",
-      "count": 29
+      "count": 30
     },
     {
       "pressure": "water quality",
       "count": 26
     },
     {
+      "pressure": "policy / governance",
+      "count": 26
+    },
+    {
       "pressure": "agricultural runoff",
-      "count": 21
+      "count": 22
     },
     {
       "pressure": "NbS / restoration",
-      "count": 21
+      "count": 20
     },
     {
       "pressure": "funding / grant",
-      "count": 19
+      "count": 16
     },
     {
       "pressure": "nutrients",
@@ -53,7 +53,7 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 9
+      "count": 11
     },
     {
       "pressure": "septic / domestic wastewater",
