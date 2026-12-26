@@ -40,7 +40,7 @@ It is intended to evolve alongside the Trust's work and future projects.
 | [Home](index.html) | Trust overview and main public landing page |
 | [Citizen Science](citizen-science.html) | Nanny Watch and community-supported catchment intelligence prototype |
 | [News](news/) | Ireland-first environmental news and evidence |
-| [Funding](funding/) | Verified funding register and separately labelled discovered leads |
+| [BoD](board/) | Board audience access, curated funding register, planning and verified discovery review |
 
 ## Community-supported catchment intelligence
 
@@ -216,3 +216,20 @@ Registered office: National Ecology Centre Sonairte, Ninch, Laytown, Co. Meath, 
 ## NDRT funding radar
 
 See `funding/data/programmes.json` for curated programme facts and `funding/data/sources.json` for monitored official sources. The daily workflow refreshes candidate leads, not verified permissions or deadlines. Review candidates manually before updating the register.
+
+### Board web workspace (v7.5.3 Web)
+The Board route is a static audience screen, not an authentication boundary. All
+code and funding reference data are public. The interactive planner works
+entirely in the browser: selection, strategy, dates, ownership, reviews and
+approved additions are stored in browser-local storage, never uploaded by the
+app. Back up the JSON and transfer it privately when directors agree a common
+plan. Import replaces the receiving browser’s plan. Do not enter sensitive
+personal, application or financial records. There is no central Board database,
+no cross-device synchronisation, and no server-side password protection.
+
+The existing single daily GitHub Actions refresh scans the public source list,
+keeps dated evidence and deduplicated leads, and requests a fresh Pages build
+after a successful refresh. Approved additions in the Board workspace are local,
+not automatically published as verified facts. Only a human-reviewed update of
+the curated public reference JSON can make a new official programme visible
+to all visitors. Never upload Board plan exports or opinions to this repository.
