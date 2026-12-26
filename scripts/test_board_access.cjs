@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=755','funding-plan.js?v=755']);
+ assert.deepEqual(loaded, ['funding-register.js?v=756','funding-plan.js?v=756']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -55,4 +55,25 @@ const tick=()=>new Promise(r=>setImmediate(r));
  raw[0].screen.alert_key='a2';assert.equal(context.test.discoveryCounts().pending,1);
  local.lead_reviews.other={signal:'a2',date:'2026-12-26'};assert.equal(context.test.discoveryCounts().pending,0);
  console.log('PASS shortlist counts, hidden raw noise, cross-link review dedup and material revision re-review.');
+}
+
+
+// Deep assessment records are bound to a specific discovery revision and HTTPS
+// source. Evidence is rendered as provisional; no write to Board plan occurs.
+{
+ const source=fs.readFileSync(require('node:path').join(__dirname,'../board/funding-plan.js'),'utf8');
+ const lines=source.slice(source.indexOf('let fundingAssessments='),source.indexOf('function renderNewFunding('));
+ const id='1fb941eee18e64a819c844d1',record={title:'Synthetic awareness grant',funder:'Example funder',lead_url:'https://example.org/news/call',source_url:'https://example.org/criteria',checked:'2026-12-26',eligibility:'Direct application conditional.',decision:'conditional',amount:'€1,000 per event',deadline:'2027-01-29',objective:'community',action:'Confirm eligibility.',project_idea:'River awareness event.',evidence_note:'Test fixture.',criteria:[{label:'Applicant',status:'conditional',finding:'Check applicant rules.'}],coverage:{admin:{status:'unknown',finding:'Not established.'}}};const file={schema:1,records:{[id]:record}};
+ const raw={title:record.title,url:record.lead_url,screen:{alert_key:id,alert_at:'2026-12-26T12:24:43Z',bucket:'shortlist',deadline_signals:['2027-01-29'],provisional:{objective:'community'}}};
+ const context={today:'2026-12-26',objectiveIds:['admin','sustainable','restoration','monitoring','community'],objectives:[{id:'community',name:'Community participation'}],safeURL:v=>{try{const u=new URL(String(v));return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}},normalURL:v=>String(v),validDate:v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:'',cleanText:(v,n)=>typeof v==='string'?v.slice(0,n):'',suggestedObjective:()=> 'restoration',esc:v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),fmt:v=>v,reviewList:()=>[raw],manualLead:null,shortlisted:l=>l.screen?.bucket==='shortlist',activeReview:()=>false,newDiscovery:()=>true,leadKey:l=>l.url,discoveryState:{status:'available'},state:{lead_reviews:{},reviewed_programmes:{}},file};
+ vm.runInNewContext(lines+'; fundingAssessments=loadAssessments(file);globalThis.test={sourcedAssessment,candidateAssessment,newFundingHTML,loadAssessments};',context);
+ assert.equal(context.test.candidateAssessment(raw).researched,true);
+ assert.equal(context.test.candidateAssessment(raw).coverage.admin.status,'unknown');
+ assert.equal(context.test.sourcedAssessment({...raw,url:'https://example.com/unrelated'}),null);
+ assert.equal(context.test.candidateAssessment({...raw,screen:{...raw.screen,alert_key:'a'.repeat(24)}}).researched,false);
+ const html=context.test.newFundingHTML();assert.match(html,/Community participation/);assert.match(html,/€1,000/);assert.match(html,/Conditional fit/);assert.match(html,/Full assessment/);assert.match(html,/Review \/ add to verified register/);assert.match(html,/provisional opportunities/);
+ assert.equal(Object.keys(context.state.reviewed_programmes).length,0);
+ assert.equal(Object.keys(context.state.lead_reviews).length,0);
+ assert.equal(context.test.loadAssessments({schema:1,records:{[id]:{...record,source_url:'javascript:alert(1)'}}})[id],undefined);
+ console.log('PASS v7.5.6: evidence bound to revision, no plan change, criteria and hierarchy displayed, unsafe source rejected.');
 }
