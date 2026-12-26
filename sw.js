@@ -1,4 +1,4 @@
-const CACHE_NAME = "ndrt-site-v18-board-link-discovery";
+const CACHE_NAME = "ndrt-site-v20-board-web-753";
 const BASE = self.registration.scope;
 
 const CORE_PATHS = [
@@ -12,14 +12,7 @@ const CORE_PATHS = [
   "news/how-it-works/",
   "news/data/community-watch.json",
   "news/js/issue-watch.js",
-  "funding/",
-  "board/",
-  "funding/peers/",
-  "funding/js/peers.js",
-  "funding/data/peer-awards.json",
   "assets/css/ndrt-radars.css",
-  "funding/js/funding.js",
-  "funding/data/programmes.json",
   "manifest.webmanifest",
   "assets/css/ndrt.css",
   "assets/css/site-tools.css",
@@ -70,6 +63,10 @@ self.addEventListener("fetch", (event) => {
   const scopeUrl = new URL(BASE);
 
   if (requestUrl.origin !== scopeUrl.origin) return;
+
+  // Board audience pages and funding assets are network-only.
+  const relativePath = requestUrl.pathname.slice(scopeUrl.pathname.length);
+  if (/^(board|funding)(?:\/|$)/.test(relativePath)) return;
 
   // Private localhost preview assets must never enter service-worker storage.
   if (requestUrl.pathname.startsWith("/__ndrt_private__/")) return;

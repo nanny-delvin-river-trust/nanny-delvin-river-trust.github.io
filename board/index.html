@@ -1,13 +1,61 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Board of Directors | Nanny-Delvin Rivers Trust</title><link rel="canonical" href="https://nannydelvin.ie/board/">
-<link rel="stylesheet" href="../assets/css/ndrt-radars.css?v=40"><meta name="description" content="Governance and Board of Directors information for Nanny-Delvin Rivers Trust."></head><body>
-<a class="skip-link" href="#boardMain">Skip to content</a><header class="site-header"><div class="shell nav-wrap"><a class="site-brand" href="../">Nanny-Delvin Rivers Trust</a><nav class="page-nav" aria-label="Main navigation"><a href="../">Trust Home</a> <a href="../citizen-science.html">Nanny Watch</a> <a href="../news/">News</a> <a href="../funding/" >Funding</a> <a href="../board/" aria-current="page">BoD</a></nav></div></header>
-
-<main id="boardMain" class="shell">
-<section class="intro"><h1>Board of Directors</h1><p class="lead">Governance and stewardship of the Nanny and Delvin catchments.</p></section>
-<section class="peer-panel" id="boardPublic"><h2>Board responsibilities</h2><p>The Board oversees governance, strategic direction, funding and accountable delivery for the Trust. Operational funding decisions and application records are handled separately from public information.</p><p><strong>Board workspace:</strong> secure shared access has not been configured. Internal records are not hosted on this public website.</p><p>For Board-related enquiries, contact <a href="mailto:nannydelvin@gmail.com">nannydelvin@gmail.com</a>.</p></section>
-<div id="fundList" hidden></div></main><footer id="contact" class="site-footer">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board of Directors | Nanny-Delvin Rivers Trust</title><meta name="description" content="Board of Directors funding overview">
+<link rel="canonical" href="https://nannydelvin.ie/board/">
+<link rel="stylesheet" href="../assets/css/ndrt-radars.css?v=40">
+<!-- NDRT FEATURES START -->
+  <meta name="theme-color" content="#0F5E46" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Nanny-Delvin" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="../assets/icons/favicon-32.png"
+  />
+  <link
+    rel="apple-touch-icon"
+    href="../assets/icons/apple-touch-icon.png"
+  />
+  <link
+    rel="stylesheet"
+    href="../assets/css/site-tools.css"
+  />
+  <script
+    defer
+    src="../assets/js/site-tools.js"
+  ></script>
+<!-- NDRT FEATURES END -->
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="access.css?v=753">
+<link rel="stylesheet" href="ndrt-compact.css?v=753">
+</head><body><a class="skip-link" id="boardSkip" href="#boardGate">Skip to content</a>
+<header class="site-header"><div class="shell nav-wrap"><a class="site-brand" href="../">Nanny-Delvin Rivers Trust</a><nav class="page-nav" aria-label="Main navigation"><a href="../">Trust Home</a> <a href="../citizen-science.html">Nanny Watch</a> <a href="../news/">News</a> <a href="../board/" aria-current="page">BoD</a></nav></div></header>
+<section id="boardGate" class="board-gate" aria-labelledby="gateTitle">
+  <h1 id="gateTitle">Board of Directors</h1>
+  <p class="board-gate-intro">Funding and strategic planning workspace for Board members.</p>
+  <form id="boardAccessForm" autocomplete="off">
+    <label for="boardUser">Username</label>
+    <input id="boardUser" type="text" required autocapitalize="none" spellcheck="false" autocomplete="off">
+    <label for="boardCode">Access code</label>
+    <input id="boardCode" type="password" required autocomplete="off" spellcheck="false">
+    <button type="submit" id="boardEnter" disabled>Enter Board workspace</button>
+    <p id="boardAccessStatus" role="status" aria-live="polite"></p>
+  </form>
+  <noscript><p>JavaScript is required to open the Board overview.</p></noscript>
+  <p class="board-access-note">Board audience access only. This is not a confidential or secured area. Do not enter a personal password.</p>
+  <a href="../">Return to Trust homepage</a>
+</section>
+<main id="boardMain" class="shell compact-funding" hidden aria-labelledby="boardTitle"><div class="board-workspace-bar"><p>Board of Directors · v7.5.3 Web</p><button id="boardLock" type="button" class="button secondary">Exit workspace</button></div><section class="intro"><div class="compact-title"><h1 id="boardTitle" tabindex="-1">Board funding</h1><p id="sharedSaveStatus" role="status" aria-live="polite">Loading browser-local plan…</p></div><p id="portalError" role="alert"></p><p class="board-local-note">Plan saved in this browser only. Use JSON backups to transfer it to another director or device. Do not enter sensitive personal or financial information here.</p><p class="board-help"><a href="../funding/peers/">Compare other rivers trusts</a></p></section>
+<section id="boardFundingOverview" aria-label="Funding overview"><div class="funding-stats compact-summary" aria-label="Funding summary">
+<div class="stat-summary"><span>Open / rolling</span><strong id="openCount">—</strong></div>
+<div class="stat-summary"><span>Open admin funding</span><strong id="coreCount">—</strong><small>incl. possible</small></div>
+<div class="stat-summary"><span>Next deadline</span><strong id="nextDate">—</strong></div>
+</div>
+<div class="board-deadline-panel"><h2>Next 3 deadlines</h2><ul id="boardDeadlines" aria-live="polite"><li>Loading…</li></ul></div><p id="fundingUpdated">Loading funding register…</p></section>
+<template id="boardFundingHistoryTemplate"><details class="board-panel" id="funding-history"><summary><strong>Funding history and follow-up</strong></summary><p>Past applications, awards and receipts can be recorded in the programme details and application finance section. <a href="../funding/peers/">Compare published funding records</a>. Import your existing Board plan if available.</p></details></template></main><footer id="contact" class="site-footer">
   <!-- NDRT STANDARD FOOTER START -->
   <div class="shell footer-grid">
     <div>
@@ -34,7 +82,7 @@
       <p><a href="../index.html">Trust homepage</a></p>
       <p><a href="../citizen-science.html">Nanny Watch</a></p>
       <p><a href="../news/">News</a></p>
-      <p><a href="../funding/">Funding</a> <a href="../board/">BoD</a></p>
+      <p><a href="../board/">BoD</a></p>
     </div>
 
     <div>
@@ -57,10 +105,10 @@
         Nanny-Delvin Rivers Trust.
         <a href="https://doi.org/10.5281/zenodo.21777313"
            target="_blank"
-           rel="noopener noreferrer">Versioned release archived on Zenodo</a>.
+           rel="noopener noreferrer">Earlier release archived on Zenodo</a>.
       </p>
     </div>
   </div>
   <!-- NDRT STANDARD FOOTER END -->
-<p style="font-size:.77rem;text-align:center;padding:8px;color:#425b50">Website release v4.1 · 24 Dec 2026</p></footer>
-</body></html>
+<p style="font-size:.77rem;text-align:center;padding:8px;color:#425b50">Website release v7.5.3 Web · 26 Dec 2026</p></footer>
+<script src="access.js?v=753" defer></script></body></html>
