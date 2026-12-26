@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=754','funding-plan.js?v=754']);
+ assert.deepEqual(loaded, ['funding-register.js?v=755','funding-plan.js?v=755']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -37,3 +37,22 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.throws(()=>denied.window.NDRTLocalPlan.setItem(key,a),/disabled/);
  console.log('PASS access: incorrect/correct code, lazy script order, local persistence, reload, cross-tab conflict, save failure, exit.');
 })().catch(e=>{console.error(e);process.exit(1)});
+
+
+// Board-screening regression: use the actual planner's count/alert functions,
+// without entering or modifying anyone's browser plan.
+{
+ const source=fs.readFileSync(require('node:path').join(__dirname,'../board/funding-plan.js'),'utf8');
+ const lines=source.slice(source.indexOf('function activeReview('),source.indexOf('function updateDiscoveryBanner('));
+ const stamp='2026-12-26T12:00:00Z',before=Date.parse(stamp)-1;
+ const lead=(url,bucket,signal,stale=false)=>({url,stale,screen:{bucket,alert_key:signal,alert_at:stamp}});
+ const raw=[lead('a','shortlist','a1'),lead('b','watch','b1'),lead('c','filtered','c1'),lead('d','shortlist','d1',true)];
+ const local={lead_reviews:{}};
+ const context={state:local,manualLead:null,reviewList:()=>raw,leadKey:l=>l.url,validScanTime:Date.parse,discoverySeenThrough:before};
+ vm.runInNewContext(lines+';globalThis.test={discoveryCounts,newDiscovery,activeReview};',context);
+ assert.equal(context.test.discoveryCounts().pending,1);assert.equal(context.test.discoveryCounts().fresh,1);
+ local.lead_reviews.a={signal:'a1',date:'2026-12-26'};assert.equal(context.test.discoveryCounts().pending,0);
+ raw[0].screen.alert_key='a2';assert.equal(context.test.discoveryCounts().pending,1);
+ local.lead_reviews.other={signal:'a2',date:'2026-12-26'};assert.equal(context.test.discoveryCounts().pending,0);
+ console.log('PASS shortlist counts, hidden raw noise, cross-link review dedup and material revision re-review.');
+}
