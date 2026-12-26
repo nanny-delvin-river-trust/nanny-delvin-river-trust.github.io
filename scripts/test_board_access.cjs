@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=757','funding-plan.js?v=757']);
+ assert.deepEqual(loaded, ['funding-register.js?v=758','funding-plan.js?v=758']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -52,7 +52,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  const document={querySelector:()=>root,getElementById:()=>null,createElement:()=>{plan=new El();return plan}};
  const ctx=vm.createContext({document,window,URL,Intl,Date:FixedDate,console,DB:db,alert:()=>{},confirm:()=>true});
  let src=read('board/funding-plan.js');
- src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines};})();");
+ src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},setLife:j=>{lifecycleRecords=loadLifecycle(j)?.programmes||{};rebuildCatalogue();renderPlan()},loadLifecycle,isArchived,focusMatches,plannedAction,programmeStatus,scopeProgrammes,editItem,getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines};})();");
  vm.runInContext(src,ctx);const h=ctx.hooks;h.init();const before=h.getCatalogue().length;
  const key=Object.keys(file.records)[0],ifi=file.records[key];
  // The source assessment alone is sufficient, even when the transient raw scan has expired.
@@ -76,5 +76,35 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(h.loadAssessments({schema:1,records:{[key]:{...ifi,source_url:'javascript:alert(1)'}}})[key],undefined);
  const inventory=JSON.parse(read('funding/data/programmes.json'));
  assert(inventory.programmes.length>40);
+
+ // Archive only a programme-specific official retirement, preserving selection,
+ // action history, chosen deadline and identifiers. An inaccessible page is not retirement.
+ const life={state:'retired',basis:'official_discontinued',checked:'2026-12-26',next_review:'2027-06-26',programme_url:updated.url,source_url:updated.url,reason:'Synthetic official retirement evidence',retirement_evidence:'Fixture funder explicitly states permanent programme discontinuation.',call_status:'closed',windows:[]};
+ const rejected={schema:1,sources:{},programmes:{[updated.id]:{...life,basis:'page_missing',retirement_evidence:''}}};
+ assert.equal(h.loadLifecycle(rejected).programmes[updated.id],undefined);
+ const entry=h.editItem(updated);entry.considered=true;entry.notes='Keep Board history';entry.action='Prior agreed application action';entry.application_deadline='2027-02-01';entry.owner='2';
+ h.setLife({schema:1,sources:{},programmes:{[updated.id]:life}});
+ const archived=h.getCatalogue().find(r=>r.id===updated.id);
+ assert(h.isArchived(archived));assert.equal(h.programmeStatus(archived),'Archived');
+ assert.equal(h.item(archived).notes,'Keep Board history');assert.equal(h.item(archived).owner,'2');assert.equal(h.item(archived).application_deadline,'2027-02-01');assert.equal(h.item(archived).considered,true);
+ assert.equal(h.actualDeadlines(archived).length,0);
+ assert.equal(h.focusMatches(archived,{focus:'all'}),false);assert.equal(h.focusMatches(archived,{focus:'recommended'}),false);assert.equal(h.focusMatches(archived,{focus:'archived'}),true);assert.equal(h.focusMatches(archived,{focus:'my-plan'}),true);
+ assert.match(h.plannedAction(h.task(archived)),/no new application/);
+ assert.equal(h.getCatalogue().length,before+2);
+ // Reinstatement with an explicit current call restores same ID without losing history.
+ h.setLife({schema:1,sources:{},programmes:{[updated.id]:{...life,state:'current',basis:'official_current',call_status:'open',windows:[{date:'2027-02-03',time:'17:00'}],retirement_evidence:''}}});
+ const reopened=h.getCatalogue().find(r=>r.id===updated.id);
+ assert(!h.isArchived(reopened));assert.equal(reopened.deadline,'2027-02-03');assert.equal(reopened.deadline_time,'17:00');assert.equal(h.item(reopened).notes,'Keep Board history');
+ // Unrelated URL cannot retire a programme; grouped records cannot be hidden on partial evidence.
+ h.setLife({schema:1,sources:{},programmes:{[updated.id]:{...life,programme_url:'https://example.org/unrelated'}}});
+ assert(!h.isArchived(h.getCatalogue().find(r=>r.id===updated.id)));
+ const grouped=h.getCatalogue().find(r=>r.id==='rbms-csf-2027');
+ h.setLife({schema:1,sources:{},programmes:{[grouped.id]:{...life,programme_url:grouped.url,source_url:grouped.url}}});
+ assert(!h.isArchived(h.getCatalogue().find(r=>r.id===grouped.id)));
+ // Negative fit revisions preserve a previously admitted programme even on a fresh browser.
+ const negative={...revised,decision:'unlikely',assessed_at:'2026-12-26T18:00:00Z'};
+ h.setLife({schema:1,sources:{},programmes:{}});h.setFeed({schema:1,records:{...feed.records,['e'.repeat(24)]:negative}});
+ const excluded=h.getCatalogue().find(r=>r.id===updated.id);assert(h.isArchived(excluded));assert.equal(h.programmeStatus(excluded),'Excluded');assert.equal(h.item(excluded).notes,'Keep Board history');
+ console.log('PASS lifecycle retirement evidence, archive and local plan preservation, checked dates, exact URL binding, grouped safety, reopened and excluded history.');
  console.log('PASS automatic assessed integration, timestamp sorting, persistent revision, fit filtering, deduplication, source validation, explicit print selection and no separate strip.');
 }
