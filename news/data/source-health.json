@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:23:40.543411+00:00",
-  "latest_generated_at": "2026-12-26T17:23:29.023657+00:00",
+  "generated_at": "2026-12-26T17:44:06.281575+00:00",
+  "latest_generated_at": "2026-12-26T17:43:56.111367+00:00",
   "total_items": 115,
   "total_sources": 33,
   "sources_active": 22,
@@ -34,7 +34,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 10,
-      "elapsed_ms": 75,
+      "elapsed_ms": 203,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 57,
-      "elapsed_ms": 121,
+      "elapsed_ms": 60,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "http_status": 200,
       "current_item_count": 8,
       "discovered_hint_count": 14,
-      "elapsed_ms": 95,
+      "elapsed_ms": 33,
       "error": null
     },
     {
@@ -79,7 +79,7 @@
       "http_status": 200,
       "current_item_count": 13,
       "discovered_hint_count": 59,
-      "elapsed_ms": 120,
+      "elapsed_ms": 159,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 11,
-      "elapsed_ms": 92,
+      "elapsed_ms": 32,
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 72,
-      "elapsed_ms": 123,
+      "elapsed_ms": 64,
       "error": null
     },
     {
@@ -124,7 +124,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 71,
-      "elapsed_ms": 100,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "http_status": 200,
       "current_item_count": 5,
       "discovered_hint_count": 100,
-      "elapsed_ms": 116,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -154,7 +154,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 63,
-      "elapsed_ms": 108,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 131,
+      "elapsed_ms": 63,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 50,
-      "elapsed_ms": 109,
+      "elapsed_ms": 57,
       "error": null
     },
     {
@@ -199,7 +199,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 79,
-      "elapsed_ms": 126,
+      "elapsed_ms": 70,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 94,
-      "elapsed_ms": 740,
+      "elapsed_ms": 729,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 352,
-      "elapsed_ms": 549,
+      "elapsed_ms": 434,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 47,
-      "elapsed_ms": 97,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 76,
-      "elapsed_ms": 114,
+      "elapsed_ms": 68,
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 52,
-      "elapsed_ms": 82,
+      "elapsed_ms": 52,
       "error": null
     },
     {
@@ -289,7 +289,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 10,
-      "elapsed_ms": 83,
+      "elapsed_ms": 33,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 23,
-      "elapsed_ms": 84,
+      "elapsed_ms": 40,
       "error": null
     },
     {
@@ -319,7 +319,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 48,
-      "elapsed_ms": 81,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -334,7 +334,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 48,
-      "elapsed_ms": 102,
+      "elapsed_ms": 50,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 43,
-      "elapsed_ms": 78,
+      "elapsed_ms": 53,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 403,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 272,
+      "elapsed_ms": 234,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1024,
+      "elapsed_ms": 861,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 362,
+      "elapsed_ms": 323,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 853,
+      "elapsed_ms": 726,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 917,
+      "elapsed_ms": 955,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 657,
+      "elapsed_ms": 744,
       "error": null
     },
     {
@@ -454,7 +454,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2447,
+      "elapsed_ms": 2034,
       "error": null
     },
     {
@@ -469,7 +469,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 144,
+      "elapsed_ms": 29,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 71,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 15,
       "discovered_hint_count": 207,
-      "elapsed_ms": 567,
+      "elapsed_ms": 540,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 683,
+      "elapsed_ms": 908,
       "error": null
     }
   ]
