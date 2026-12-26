@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=756','funding-plan.js?v=756']);
+ assert.deepEqual(loaded, ['funding-register.js?v=757','funding-plan.js?v=757']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -39,41 +39,42 @@ const tick=()=>new Promise(r=>setImmediate(r));
 })().catch(e=>{console.error(e);process.exit(1)});
 
 
-// Board-screening regression: use the actual planner's count/alert functions,
-// without entering or modifying anyone's browser plan.
-{
- const source=fs.readFileSync(require('node:path').join(__dirname,'../board/funding-plan.js'),'utf8');
- const lines=source.slice(source.indexOf('function activeReview('),source.indexOf('function updateDiscoveryBanner('));
- const stamp='2026-12-26T12:00:00Z',before=Date.parse(stamp)-1;
- const lead=(url,bucket,signal,stale=false)=>({url,stale,screen:{bucket,alert_key:signal,alert_at:stamp}});
- const raw=[lead('a','shortlist','a1'),lead('b','watch','b1'),lead('c','filtered','c1'),lead('d','shortlist','d1',true)];
- const local={lead_reviews:{}};
- const context={state:local,manualLead:null,reviewList:()=>raw,leadKey:l=>l.url,validScanTime:Date.parse,discoverySeenThrough:before};
- vm.runInNewContext(lines+';globalThis.test={discoveryCounts,newDiscovery,activeReview};',context);
- assert.equal(context.test.discoveryCounts().pending,1);assert.equal(context.test.discoveryCounts().fresh,1);
- local.lead_reviews.a={signal:'a1',date:'2026-12-26'};assert.equal(context.test.discoveryCounts().pending,0);
- raw[0].screen.alert_key='a2';assert.equal(context.test.discoveryCounts().pending,1);
- local.lead_reviews.other={signal:'a2',date:'2026-12-26'};assert.equal(context.test.discoveryCounts().pending,0);
- console.log('PASS shortlist counts, hidden raw noise, cross-link review dedup and material revision re-review.');
-}
 
-
-// Deep assessment records are bound to a specific discovery revision and HTTPS
-// source. Evidence is rendered as provisional; no write to Board plan occurs.
+// v7.5.7: test the actual planner/catalogue against the checked-in funding data.
 {
- const source=fs.readFileSync(require('node:path').join(__dirname,'../board/funding-plan.js'),'utf8');
- const lines=source.slice(source.indexOf('let fundingAssessments='),source.indexOf('function renderNewFunding('));
- const id='1fb941eee18e64a819c844d1',record={title:'Synthetic awareness grant',funder:'Example funder',lead_url:'https://example.org/news/call',source_url:'https://example.org/criteria',checked:'2026-12-26',eligibility:'Direct application conditional.',decision:'conditional',amount:'€1,000 per event',deadline:'2027-01-29',objective:'community',action:'Confirm eligibility.',project_idea:'River awareness event.',evidence_note:'Test fixture.',criteria:[{label:'Applicant',status:'conditional',finding:'Check applicant rules.'}],coverage:{admin:{status:'unknown',finding:'Not established.'}}};const file={schema:1,records:{[id]:record}};
- const raw={title:record.title,url:record.lead_url,screen:{alert_key:id,alert_at:'2026-12-26T12:24:43Z',bucket:'shortlist',deadline_signals:['2027-01-29'],provisional:{objective:'community'}}};
- const context={today:'2026-12-26',objectiveIds:['admin','sustainable','restoration','monitoring','community'],objectives:[{id:'community',name:'Community participation'}],safeURL:v=>{try{const u=new URL(String(v));return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}},normalURL:v=>String(v),validDate:v=>typeof v==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(v)?v:'',cleanText:(v,n)=>typeof v==='string'?v.slice(0,n):'',suggestedObjective:()=> 'restoration',esc:v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),fmt:v=>v,reviewList:()=>[raw],manualLead:null,shortlisted:l=>l.screen?.bucket==='shortlist',activeReview:()=>false,newDiscovery:()=>true,leadKey:l=>l.url,discoveryState:{status:'available'},state:{lead_reviews:{},reviewed_programmes:{}},file};
- vm.runInNewContext(lines+'; fundingAssessments=loadAssessments(file);globalThis.test={sourcedAssessment,candidateAssessment,newFundingHTML,loadAssessments};',context);
- assert.equal(context.test.candidateAssessment(raw).researched,true);
- assert.equal(context.test.candidateAssessment(raw).coverage.admin.status,'unknown');
- assert.equal(context.test.sourcedAssessment({...raw,url:'https://example.com/unrelated'}),null);
- assert.equal(context.test.candidateAssessment({...raw,screen:{...raw.screen,alert_key:'a'.repeat(24)}}).researched,false);
- const html=context.test.newFundingHTML();assert.match(html,/Community participation/);assert.match(html,/€1,000/);assert.match(html,/Conditional fit/);assert.match(html,/Full assessment/);assert.match(html,/Review \/ add to verified register/);assert.match(html,/provisional opportunities/);
- assert.equal(Object.keys(context.state.reviewed_programmes).length,0);
- assert.equal(Object.keys(context.state.lead_reviews).length,0);
- assert.equal(context.test.loadAssessments({schema:1,records:{[id]:{...record,source_url:'javascript:alert(1)'}}})[id],undefined);
- console.log('PASS v7.5.6: evidence bound to revision, no plan change, criteria and hierarchy displayed, unsafe source rejected.');
+ const path=require('node:path');
+ const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+ const db=JSON.parse(read('funding/data/programmes.json')),file={"schema":1,"records":{"1fb941eee18e64a819c844d1":{"title":"IFI Sponsorship Programme 2027","lead_url":"https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027","source_url":"https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme","checked":"2026-12-26","funder":"Inland Fisheries Ireland","decision":"conditional","eligibility":"A constituted river trust could be considered for a fisheries awareness or conservation event; direct applicant and event eligibility must be confirmed by IFI.","criteria":[{"label":"Organisation","status":"conditional","finding":"Groups, clubs, associations and other suitable bodies may receive support; ask whether NDRT as a CLG can apply directly."},{"label":"Registered charity","status":"unknown","finding":"Registered charity status is not specified in the published criteria; do not assume exemption."},{"label":"Activity","status":"yes","finding":"Fisheries conservation, awareness and education events are explicitly within scope."},{"label":"Geography","status":"conditional","finding":"A Nanny–Delvin event in Ireland is plausibly within the programme; confirm location and activity with IFI."},{"label":"Operational conditions","status":"conditional","finding":"Confirm public liability cover, biosecurity and child safeguarding if relevant; submit event reporting and claim documentation."},{"label":"Angling partner","status":"unknown","finding":"No universal requirement for an angling-club partner is stated; ask IFI about direct river-trust applications and, if useful, a local partner."}],"amount":"Up to €1,000 per fisheries awareness/conservation event (not the full €60,000 programme budget).","deadline":"2027-01-29","deadline_time":"","scope":"Event sponsorship for fisheries awareness, conservation, education and relevant angling initiatives; optional IFI assistance, subject to availability.","coverage":{"admin":{"status":"unknown","finding":"No evidence that general Trust administration or salary is covered."},"project_staff":{"status":"unknown","finding":"IFI can provide its own personnel; this is not funding for an NDRT employee. Ask about paid delivery costs."},"project_admin":{"status":"unknown","finding":"Event-specific administrative costs are not expressly established."},"running":{"status":"unknown","finding":"Not a general core-running-cost grant."}},"objective":"community","priority":"Medium","effort":"Low–moderate","project_idea":"Nanny–Delvin River Ecology and Fisheries Awareness Day: habitat education, water-quality demonstrations, biosecurity and river stewardship, potentially at Sonairte if agreed.","action":"Ask IFI whether a constituted river trust can apply directly for a conservation/awareness event; confirm eligible event costs and insurance before preparing a bid.","contact":"sponsorship@fisheriesireland.ie","evidence_note":"Official 2027 scheme criteria checked 26 Dec 2026. Individual eligibility and award remain unconfirmed; the €1,000 cap is specific to awareness/conservation activities.","added_at":"2026-12-26T17:20:02Z","assessed_at":"2026-12-26T17:20:02Z","call_status":"open","programme_id":"board-e9113d98"}}};
+ const clock=Date.UTC(2026,11,26,18);class FixedDate extends Date{constructor(...a){super(...(a.length?a:[clock]))}static now(){return clock}}
+ class El{constructor(){this.innerHTML='';this.textContent='';this.dataset={};this.events={};this.children=[];}addEventListener(e,cb){const old=this.events[e];this.events[e]=old?async(ev)=>{await old(ev);await cb(ev)}:cb}querySelector(){return null}querySelectorAll(){return []}append(){}}
+ const root=new El();root.id='boardMain';let plan;const prefs=new Map(),storage=new Map();let counts=[];
+ const window={innerWidth:1440,addEventListener(){},NDRTLocalPlan:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},localStorage:{getItem:k=>prefs.get(k),setItem:(k,v)=>prefs.set(k,v)},NDRTFundingStatus:p=>p.status,NDRTUpdateFundingSummary:p=>{counts=p}};
+ const document={querySelector:()=>root,getElementById:()=>null,createElement:()=>{plan=new El();return plan}};
+ const ctx=vm.createContext({document,window,URL,Intl,Date:FixedDate,console,DB:db,alert:()=>{},confirm:()=>true});
+ let src=read('board/funding-plan.js');
+ src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines};})();");
+ vm.runInContext(src,ctx);const h=ctx.hooks;h.init();const before=h.getCatalogue().length;
+ const key=Object.keys(file.records)[0],ifi=file.records[key];
+ // The source assessment alone is sufficient, even when the transient raw scan has expired.
+ h.setFeed(file);const p=h.getCatalogue().find(p=>p.name===ifi.title);
+ assert(p);assert.equal(h.getCatalogue().length,before+1);assert.equal(p.status,'open');assert.equal(p.deadline,'2027-01-29');
+ assert.equal(h.suggestedObjective(p),'community');assert.equal(h.fitHint(p),'Conditional fit');assert.equal(h.item(p).considered,false);
+ assert.equal(h.getState().items[p.id],undefined);assert.equal(counts.filter(p=>p.status==='open').length, db.programmes.filter(p=>p.status==='open'&&!['rbms-csf-stream1','rbms-csf-next','cfi-biodiversity'].includes(p.id)).length+1);
+ h.setBoardSort('added-desc');assert.match(plan.innerHTML,/Date added/);assert.match(plan.innerHTML,/IFI Sponsorship Programme/);assert.match(plan.innerHTML,/Conditional fit/);assert.match(plan.innerHTML,/Added 26 Dec 2026/);
+ assert(!h.printableReport().includes(ifi.title));assert(!read('board/index.html').includes('newFundingRegister'));assert(!read('board/index.html').includes('discoveryBanner'));
+ const x={...ifi,programme_id:'',title:'Synthetic second grant',funder:'Example organisation',source_url:'https://example.org/other',lead_url:'https://example.org/other',added_at:'2026-12-26T17:55:00Z',assessed_at:'2026-12-26T17:55:00Z',decision:'likely'};
+ const unknown={...x,title:'Uncertain grant',source_url:'https://example.org/unknown',decision:'unknown'},bad={...x,title:'Excluded grant',source_url:'https://example.org/bad',decision:'unlikely'};
+ const revised={...ifi,programme_id:p.id,assessed_at:'2026-12-26T17:59:00Z',action:'Revised action',deadline:'2027-02-01'};
+ const feed={schema:1,records:{...file.records,['a'.repeat(24)]:x,['b'.repeat(24)]:unknown,['c'.repeat(24)]:bad,['d'.repeat(24)]:revised}};
+ h.setFeed(feed);assert.equal(h.getCatalogue().length,before+2);
+ const second=h.getCatalogue().find(p=>p.name===x.title),updated=h.getCatalogue().find(row=>row.id===p.id&&row.name===ifi.title);
+ assert.equal(updated.id,p.id);assert.equal(updated.deadline,revised.deadline);assert.equal(updated.added_at,p.added_at);
+ h.setBoardSort('added-desc');assert(h.compareTasks(h.task(second),h.task(updated))<0);h.setBoardSort('added-asc');assert(h.compareTasks(h.task(second),h.task(updated))>0);
+ const old=h.getCatalogue().find(p=>!p.automatic_assessment);assert(h.compareTasks(h.task(updated),h.task(old))<0);
+ assert.equal(Object.keys(h.getState().items).length,0);
+ assert(!h.printableReport().includes(ifi.title));
+ assert.equal(h.loadAssessments({schema:1,records:{[key]:{...ifi,source_url:'javascript:alert(1)'}}})[key],undefined);
+ const inventory=JSON.parse(read('funding/data/programmes.json'));
+ assert(inventory.programmes.length>40);
+ console.log('PASS automatic assessed integration, timestamp sorting, persistent revision, fit filtering, deduplication, source validation, explicit print selection and no separate strip.');
 }

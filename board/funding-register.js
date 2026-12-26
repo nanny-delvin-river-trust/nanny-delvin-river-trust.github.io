@@ -77,7 +77,7 @@ function updateSummary(data,checked){
   const rollingCount=$("rollingCount");if(rollingCount)rollingCount.textContent=data.filter(p=>status(p)==="rolling").length;
   $("coreCount").textContent=data.filter(p=>active(p)&&["yes","conditional"].includes(p.coverage?.admin)).length;
   $("nextDate").textContent=upcoming.length?fmt(upcoming[0].deadline):"None verified";
-  $("fundingUpdated").textContent="Curated register checked "+fmt(checked)+" · Board-reviewed additions included where available";
+  $("fundingUpdated").textContent="Curated register checked "+fmt(checked)+" · Includes source-assessed discoveries";
   $("boardDeadlines").innerHTML=upcoming.length?upcoming.slice(0,3).map(p=>'<li><span><strong>'+esc(p.name)+'</strong></span><time datetime="'+esc(p.deadline)+'">'+esc(fmt(p.deadline))+(p.deadline_time?' · '+esc(p.deadline_time):'')+'</time></li>').join(""):"<li>No confirmed upcoming deadlines.</li>";
 }
 window.NDRTUpdateFundingSummary=updateSummary;
@@ -85,3 +85,4 @@ async function load(){try{const j=await window.NDRTProgrammes;updateSummary(j.pr
 }
 load();
 })();
+

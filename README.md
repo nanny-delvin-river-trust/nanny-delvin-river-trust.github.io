@@ -265,41 +265,45 @@ may miss unusual wording. Staff/cost signals are mentions, not permission.
 Eligibility and deadlines are never automatically asserted as verified grants.
 Stable alert keys and timestamps identify new shortlisted opportunities or
 new date evidence, not raw links or meaningless page fingerprint changes.
-A director still verifies an appropriate opportunity before adding or updating
-the curated local hierarchy. No changes to the existing Board plan storage or
+Source-assessed eligible opportunities enter the main funding hierarchy automatically. A director still verifies individual eligibility before applying. No changes to the existing Board plan storage or
 daily scan schedule. Audit records are retained under the existing 90-day
 stale-link policy and 500-link cap.
 
 
-### New funding and evidence assessments (v7.5.6 Web)
+### Automatically integrated opportunities (v7.5.7 Web)
 
-The top of the Board workspace now contains an **Automatically added
-opportunities** section, independent of email or ChatGPT notifications.
-New, non-stale shortlisted leads appear automatically under the same strategic
-objective hierarchy, with an explicit provisional status. NEW is a
-browser-local unread marker; marking seen does not remove a candidate.
-The main verified open/rolling counters, print selections and existing
-local plans are unchanged. The review form is prefilled from available
-evidence but the director must explicitly verify/approve before creating
-or updating a programme. Approved additions are visible locally.
+The existing Board funding table is the only day-to-day register. Source-assessed
+likely and conditional fits appear automatically under the applicable strategic
+focus. The separately displayed discovery strip and provisional cards have been
+removed. A director only ticks **Consider** to include a programme in the
+browser-local plan. Existing plan selections and owners are unchanged. Eligibility
+conditions and detailed official evidence remain accessible by expanding the row.
+Open/rolling counts include assessed calls when official dates/status support them.
 
-The daily GitHub refresh adds preliminary, conservatively extracted signals
-for applicant requirements, event/project caps, salary/core exclusions and
-strategic objective. It does not confuse the overall fund pot with a grant
-cap or assert eligibility. For fuller source assessment, the existing
-08:30 NDRT New Funding Alerts task is instructed to inspect only new
-shortlist revisions and update the public evidence-only file
-`funding/data/assessments.json` on main (schema 1, records keyed by
-discovery `screen.alert_key`). That file holds public funder information,
-not Board plans. A source URL and checked date are required, plus the
-discovery lead URL, decision, criteria, amount, dates, cost coverage,
-objective, suggested use and action. The renderer binds a record to its
-specific alert key and lead/related URL. If the task cannot retrieve official
-criteria or cannot commit, the provisional item remains visible with
-preliminary screening and the limitation explicitly shown. No second
-hosting service, API key, or automated approval is required.
+The table displays the first addition timestamp in Irish time and offers
+**Sort → Date added · newest / oldest**, with undated legacy records at the end.
+The default target-date sort remains available. The Automatically added focus
+shows only source-assessed discoveries; uncertain and unsuitable discoveries are
+retained for audit, not presented as recommendations.
 
-The initial IFI assessment uses the official 2027 programme rules; the
-specific event cap and direct-applicant eligibility question are distinct
-from the overall programme budget. Assessments and recommendations are
-advisory and not awards or confirmed eligibility.
+The 08:30 NDRT New Funding Alerts task researches new shortlist revisions and
+updates only funding/data/assessments.json on main (schema 1, keyed by alert_key).
+In addition to the v7.5.6 evidence fields, write:
+* added_at: ISO timestamp of first admission to the main register, retained for
+  later revisions; empty for a never-admitted unknown/unlikely candidate.
+* assessed_at: ISO timestamp of the assessment/reassessment.
+* call_status: open/rolling/closed/enquire/watch, supported by current rules;
+  use enquire if uncertain. Open requires a published deadline.
+* programme_id: optional stable board- plus eight hex characters; derive from
+  canonical programme URL and title using planner stableId on initial admission,
+  and preserve this ID, exact title/source identity and added_at for revisions
+  of the same round. Different rounds need separate identities.
+
+The assessment file is persistent independently of raw discovery retention.
+Historical records must not be deleted on scan expiry. New status or eligibility
+evidence can revise the same programme without resetting the date added or
+creating another plan item. A source-specific cap, eligibility caveat and
+appropriate action are mandatory; the scanner's raw language signals alone
+do not qualify as a source assessment. If publishing fails, report that failure
+rather than implying the programme is in the register. No new hosting or API key.
+No grant is guaranteed; verify eligibility and submission rules before applying.
