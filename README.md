@@ -307,3 +307,57 @@ appropriate action are mandatory; the scanner's raw language signals alone
 do not qualify as a source assessment. If publishing fails, report that failure
 rather than implying the programme is in the register. No new hosting or API key.
 No grant is guaranteed; verify eligibility and submission rules before applying.
+
+
+### v7.5.8: self-maintaining funding intelligence
+
+The existing 05:21 UTC GitHub refresh scans all curated providers and a bounded
+rotation (up to 12) of automatically discovered official source pages daily.
+A persistent last-attempt map makes the rotation fair; an outage or unscanned
+source is not evidence that a grant is discontinued. The extended provider
+registry is separate from the 52 hand-curated sources. Automatic request URLs
+must use HTTPS, public DNS and the verified provider's hostname (including
+controlled redirects); login forms and private addresses are rejected. The
+08:30 Irish-time NDRT New Funding Alerts task expands the provider network
+through official-source web research, assesses directly announced calls as
+well as the GitHub shortlist, and reviews existing programme lifecycle
+evidence. This is bounded ongoing research, not a guarantee of total coverage.
+
+The public intelligence.json (schema 1) has two maps: sources (auto-* IDs) and
+programmes (exact persistent programme IDs). Sources require name, url,
+evidence_url, reason, checked and added_at. A relocated/discontinued source
+can be marked state=retired, retirement_basis=official_replaced or
+official_discontinued, retirement_evidence and official evidence_url.
+Programme review entries require state=current|recurring|uncertain|retired,
+basis, checked, next_review (ISO dates), exact programme_url, source_url,
+reason, call_status (empty, open, rolling, closed, enquire, watch), windows
+(array of date/time objects, complete current-round official deadlines when
+call_status=open), retirement_evidence and optional successor_url. Retirement
+requires explicit official_discontinued, official_one_off_complete or
+official_replaced basis and nonempty programme-specific evidence; URL and
+programme ID must match. A known closing date, old year, lack of news, 404
+or absent search result alone never establishes retirement.
+
+Archived opportunities are excluded from normal focus views and upcoming
+counts; **Focus → Archived funding** opens all historical records. An archived
+programme cannot be newly selected with Consider; existing selections,
+notes, owners, application references, awards and receipts are kept. Past
+applications can be followed up; do not make a new application against a
+retired route. Grouped records are only retired when all underlying members
+have official retirement evidence. Official reopening can restore the same
+programme without resetting its ID or date added. Newly adverse eligibility
+is recorded as excluded, not deleted. Uncertain grants are monitored and
+ineligible ones excluded from active recommendations. Original programmes,
+assessments, and browser-local plan records are never deleted or rewritten
+by lifecycle automation. Last validated public feeds can be used if
+network refresh fails, with warning; they are separate from Board plan
+data.
+
+New providers and lifecycle evidence are written by the existing scheduled
+task only to intelligence.json and assessments.json, with optimistic SHA
+checks. The GitHub workflow reads extensions in its next regular scan; the
+site reads both evidence files directly. The first seed demonstrates a real
+new provider: EOCA's announced March 2027 conservation funding round.
+The exact future closing date is unconfirmed and the entry is monitored,
+not marked open. No original programme is archived without funder evidence.
+No new host, secret, administrative review queue or extra scheduled task.
