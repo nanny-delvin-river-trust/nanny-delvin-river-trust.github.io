@@ -11,6 +11,8 @@ on:
       - "news/data/source-registry.json"
       - "news/data/curated-items.json"
       - "scripts/refresh_ndrt_funding.py"
+      - "scripts/test_funding_discovery.py"
+      - "scripts/test_board_access.cjs"
       - "funding/data/sources.json"
       - "funding/data/programmes.json"
 permissions:
@@ -33,6 +35,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Validate Board access and discovery regressions
+        run: |
+          node scripts/test_board_access.cjs
+          node --check board/funding-plan.js
+          node --check board/funding-register.js
+          python scripts/test_funding_discovery.py
       - name: Install existing news dependencies
         run: |
           python -m pip install --upgrade pip
