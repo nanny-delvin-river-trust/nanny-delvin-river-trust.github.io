@@ -269,3 +269,37 @@ A director still verifies an appropriate opportunity before adding or updating
 the curated local hierarchy. No changes to the existing Board plan storage or
 daily scan schedule. Audit records are retained under the existing 90-day
 stale-link policy and 500-link cap.
+
+
+### New funding and evidence assessments (v7.5.6 Web)
+
+The top of the Board workspace now contains an **Automatically added
+opportunities** section, independent of email or ChatGPT notifications.
+New, non-stale shortlisted leads appear automatically under the same strategic
+objective hierarchy, with an explicit provisional status. NEW is a
+browser-local unread marker; marking seen does not remove a candidate.
+The main verified open/rolling counters, print selections and existing
+local plans are unchanged. The review form is prefilled from available
+evidence but the director must explicitly verify/approve before creating
+or updating a programme. Approved additions are visible locally.
+
+The daily GitHub refresh adds preliminary, conservatively extracted signals
+for applicant requirements, event/project caps, salary/core exclusions and
+strategic objective. It does not confuse the overall fund pot with a grant
+cap or assert eligibility. For fuller source assessment, the existing
+08:30 NDRT New Funding Alerts task is instructed to inspect only new
+shortlist revisions and update the public evidence-only file
+`funding/data/assessments.json` on main (schema 1, records keyed by
+discovery `screen.alert_key`). That file holds public funder information,
+not Board plans. A source URL and checked date are required, plus the
+discovery lead URL, decision, criteria, amount, dates, cost coverage,
+objective, suggested use and action. The renderer binds a record to its
+specific alert key and lead/related URL. If the task cannot retrieve official
+criteria or cannot commit, the provisional item remains visible with
+preliminary screening and the limitation explicitly shown. No second
+hosting service, API key, or automated approval is required.
+
+The initial IFI assessment uses the official 2027 programme rules; the
+specific event cap and direct-applicant eligibility question are distinct
+from the overall programme budget. Assessments and recommendations are
+advisory and not awards or confirmed eligibility.
