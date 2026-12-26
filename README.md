@@ -246,3 +246,26 @@ new. Marking leads seen clears their new indicator without changing their
 review state; this preference is stored in the user's browser. Candidate links
 and changed programme pages are not verified grants. Scan timestamps and
 review counts remain visible.
+
+
+### Board discovery screening (v7.5.5 Web)
+
+The same daily GitHub workflow now retains the raw discovery feed and publishes
+screening decisions (schema 3). The default Board inbox and “NEW” counts show
+only unreviewed, non-stale shortlisted leads. Other links are available through
+Monitoring, Screened out / known / duplicate and All raw links (audit).
+Each decision includes a screening reason and where available date evidence,
+applicant/cost wording, related links and the last detail check. A current
+published date, rolling wording or a clearly announced future call is required
+for shortlisting; family aliases suppress known rounds without blocking
+explicitly newer rounds. The screening checks a rotating, bounded set of up
+to 24 candidate detail pages from configured HTTPS official domains per run;
+details may be unavailable, PDFs may require manual verification and rules
+may miss unusual wording. Staff/cost signals are mentions, not permission.
+Eligibility and deadlines are never automatically asserted as verified grants.
+Stable alert keys and timestamps identify new shortlisted opportunities or
+new date evidence, not raw links or meaningless page fingerprint changes.
+A director still verifies an appropriate opportunity before adding or updating
+the curated local hierarchy. No changes to the existing Board plan storage or
+daily scan schedule. Audit records are retained under the existing 90-day
+stale-link policy and 500-link cap.
