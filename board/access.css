@@ -29,3 +29,10 @@
 .board-access-note { font-size: .84rem; line-height: 1.5; color: #53685e; padding-top: 12px; border-top: 1px solid #e1e9e4; }
 .board-workspace-bar { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; justify-content: space-between; padding: 10px 0; }
 .board-workspace-bar p { font-size: .87rem; margin: 0; color: #486056; }
+.board-local-note { color:#435f53; font-size:.84rem; margin:4px 0 7px; }
+.board-help { margin:4px 0 8px; font-size:.84rem; }
+#portalError:empty { display:none; }
+#portalError { color:#9b3525; font-size:.88rem; }
+#boardTitle:focus { outline:none; }
+#sharedSaveStatus { white-space: normal; }
+@media print { .board-gate, .board-workspace-bar, .board-local-note, .board-help { display:none!important; } }
