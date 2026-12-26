@@ -116,3 +116,11 @@ public_dns.cache_clear()
 with patch("refresh_ndrt_funding.socket.getaddrinfo",return_value=[(2,1,6,"",("10.0.0.1",443))]):assert not public_dns("malicious.example.org")
 public_dns.cache_clear()
 print("PASS v7.5.8 automatic provider vetting, stable deduplication, rotation fairness, source health, private-address rejection.")
+
+from refresh_ndrt_funding import governance_signals
+assert governance_signals("The constitution of the organisation must prohibit the payment of remuneration to the directors.")["constitutional_prohibition"]
+assert governance_signals("Directors must be unpaid.")["unpaid_directors"]
+assert governance_signals("Payments to directors are not eligible.")["director_cost_exclusion"]
+assert not governance_signals("Eligible staffing and administration costs; board directors are encouraged to register.")
+assert detail_signals("<main>Applicants must have a constitution. The constitution must prohibit director remuneration.</main>",stamp)["preliminary"]["governance_signals"]
+print("PASS governance: explicit wording signals, no inference from silence or ordinary staffing eligibility.")

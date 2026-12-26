@@ -206,6 +206,20 @@ class DetailText(HTMLParser):
   if not self.skip:
    self.body.append(data)
    if self.region:self.main.append(data)
+def governance_signals(txt):
+ # A phrase is a review signal only; it is not a determination about the company,
+ # the current funding round or separate operational employment.
+ patterns={
+  "constitutional_prohibition":r"constitution(?: of the organi[sz]ation)? (?:must|shall|is required to) prohibit (?:the payment of )?(?:remuneration to (?:the )?directors|director remuneration)|prohibit director remuneration in (?:its|the|their) constitution",
+  "unpaid_directors":r"(?:directors|trustees) (?:must|shall) (?:be unpaid|not be paid|not receive (?:any )?remuneration)|(?:unpaid|voluntary) directors (?:are|is) (?:mandatory|required)",
+  "director_cost_exclusion":r"(?:remuneration|payments|salaries|fees) (?:to|for) (?:directors|trustees) (?:are|is) (?:ineligible|not eligible|excluded|not funded)",
+ }
+ normalized=norm(txt);out={}
+ for k,pattern in patterns.items():
+  m=re.search(r"\b(?:"+pattern+r")\b",normalized)
+  if m:out[k]=m.group()[:220]
+ return out
+
 def preliminary_signals(txt):
  # Limited, local rules. These are source signals, not eligibility or payment decisions.
  # Keep monetary values only where the surrounding wording indicates an applicant/event cap.
@@ -220,7 +234,7 @@ def preliminary_signals(txt):
  charity=bool(re.search(r"\b(?:applicants?|organisations|organizations) (?:must|are required to) be (?:a )?registered charit",normalized))
  nonpay=bool(re.search(r"\b(?:staff (?:salaries|costs)|salary costs|core costs|running costs) (?:are|is) (?:not eligible|excluded|not covered)\b",normalized))
  local=bool(re.search(r"\b(?:county meath|meath|fingal|county dublin|republic of ireland|nationwide|ireland)\b",normalized))
- return {"caps":sorted(caps)[:6],"registered_charity_requirement":charity,"salary_or_core_exclusion":nonpay,"ireland_mention":local}
+ return {"caps":sorted(caps)[:6],"registered_charity_requirement":charity,"salary_or_core_exclusion":nonpay,"ireland_mention":local,"governance_signals":governance_signals(txt)}
 def provisional_summary(l):
  screen=l["screen"];detail=l.get("detail",{});signals=detail.get("preliminary",{})
  txt=label_text(l)
@@ -231,7 +245,7 @@ def provisional_summary(l):
          "charity_requirement_signal":bool(signals.get("registered_charity_requirement")),
          "cost_exclusion_signal":bool(signals.get("salary_or_core_exclusion")),
          "ireland_mention":bool(signals.get("ireland_mention")),
-         "detail_checked":str(detail.get("checked_at",""))[:10]}
+         "detail_checked":str(detail.get("checked_at",""))[:10],"governance_signals":signals.get("governance_signals",{})}
 def detail_signals(doc,stamp):
  parser=DetailText();parser.feed(doc);txt=" ".join(" ".join(parser.main or parser.body).split())
  # Preserve only factual signals, not the scraped page.

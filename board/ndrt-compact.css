@@ -200,3 +200,10 @@
 .v757-added{color:var(--muted);font-size:.73rem!important;font-weight:400;margin:2px 0 4px;display:block}
 
 .v758-lifecycle{font-size:.82rem;line-height:1.45;color:var(--muted);margin:8px 0}
+
+/* Governance scenario comparison is opt-in under Focus. */
+.governance-panel { margin: 12px 0; padding: 14px; }
+.governance-panel .plan-fields { grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); }
+.governance-panel td small { display:block; margin-top:5px; }
+.governance-details { margin:10px 0; padding:10px; border:1px solid #d8e2de; border-radius:6px; background:#f6faf8; }
+.governance-details h4 { margin:0 0 6px; }

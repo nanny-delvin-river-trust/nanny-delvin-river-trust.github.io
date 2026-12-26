@@ -194,7 +194,15 @@
       "recurrence": "Next round not announced.",
       "payment_signal": "Reimbursement; interim claims",
       "match_signal": "Check terms",
-      "peer_group": "rbms-csf"
+      "peer_group": "rbms-csf",
+      "governance": {
+        "constitution_prohibition": "required",
+        "unpaid_directors": "required",
+        "director_operational_pay": "unknown",
+        "source_url": "https://consult.riverbasin.ie/sites/default/files/uploads/webform/107/RBMS%20Catchment%20Support%20Fund%202027%20review%20Guidelines..pdf",
+        "checked": "2026-12-26",
+        "finding": "2027 guide, Stream 2 eligibility, p. 6: constitutional prohibition on director remuneration is mandatory. Confirm separately paid operational work; do not extend these terms to a future call or Stream 1."
+      }
     },
     {
       "id": "rbms-csf-next",
@@ -800,7 +808,15 @@
       "guidelines": "https://www.heritagecouncil.ie/content/files/HOSF-Guide-2027.pdf",
       "payment_signal": "Claims mainly after expenditure",
       "match_signal": "Rate not verified",
-      "peer_group": "heritage-hosf"
+      "peer_group": "heritage-hosf",
+      "governance": {
+        "constitution_prohibition": "required",
+        "unpaid_directors": "required",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.heritagecouncil.ie/content/files/HOSF-Guide-2027.pdf",
+        "checked": "2026-12-26",
+        "finding": "2027 guide, eligibility and supporting documents (pp. 2 and 15): constitution must prohibit director remuneration. Confirm separately paid operational work with the funder."
+      }
     },
     {
       "id": "rivers-trust-development",

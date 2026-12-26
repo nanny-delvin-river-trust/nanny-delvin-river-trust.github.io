@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=758','funding-plan.js?v=758']);
+ assert.deepEqual(loaded, ['funding-register.js?v=759','funding-plan.js?v=759']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -52,8 +52,18 @@ const tick=()=>new Promise(r=>setImmediate(r));
  const document={querySelector:()=>root,getElementById:()=>null,createElement:()=>{plan=new El();return plan}};
  const ctx=vm.createContext({document,window,URL,Intl,Date:FixedDate,console,DB:db,alert:()=>{},confirm:()=>true});
  let src=read('board/funding-plan.js');
- src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},setLife:j=>{lifecycleRecords=loadLifecycle(j)?.programmes||{};rebuildCatalogue();renderPlan()},loadLifecycle,isArchived,focusMatches,plannedAction,programmeStatus,scopeProgrammes,editItem,getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines};})();");
+ src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},setLife:j=>{lifecycleRecords=loadLifecycle(j)?.programmes||{};rebuildCatalogue();renderPlan()},loadLifecycle,isArchived,focusMatches,plannedAction,programmeStatus,scopeProgrammes,editItem,getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines,assessGovernance,governanceOf,governancePanel};})();");
  vm.runInContext(src,ctx);const h=ctx.hooks;h.init();const before=h.getCatalogue().length;
+ const hosf=h.getCatalogue().find(p=>p.id==='heritage-hosf-2027');
+ assert.equal(h.assessGovernance(hosf,{constitution:'unknown',pay:'unknown'}).status,'conditional');
+ assert.equal(h.assessGovernance(hosf,{constitution:'permits',pay:'unpaid'}).status,'ineligible');
+ assert.equal(h.assessGovernance(hosf,{constitution:'prohibits',pay:'director'}).status,'ineligible');
+ assert.equal(h.assessGovernance(hosf,{constitution:'prohibits',pay:'operational'}).status,'conditional');
+ assert.equal(h.assessGovernance(hosf,{constitution:'prohibits',pay:'unpaid'}).status,'compatible');
+ const noEvidence=h.getCatalogue().find(p=>p.id==='rbms-cwdf-2027');
+ assert.equal(h.assessGovernance(noEvidence,{constitution:'prohibits',pay:'unpaid'}).status,'unknown');
+ assert.match(h.governancePanel(),/Scenario only/);assert.match(h.governancePanel(),/Heritage Organisations Support Fund/);
+ 
  const key=Object.keys(file.records)[0],ifi=file.records[key];
  // The source assessment alone is sufficient, even when the transient raw scan has expired.
  h.setFeed(file);const p=h.getCatalogue().find(p=>p.name===ifi.title);
