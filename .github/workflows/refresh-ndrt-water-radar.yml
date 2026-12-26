@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "21 5 * * *"
   push:
+    branches: [main]
     paths:
       - ".github/workflows/refresh-ndrt-water-radar.yml"
       - "news/ops/**"
@@ -14,11 +15,13 @@ on:
       - "funding/data/programmes.json"
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: refresh-ndrt-water-radar
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -73,6 +76,14 @@ jobs:
             sleep 5
           done
           exit 1
+      - name: Refresh the published Pages site
+        if: steps.news.outcome == 'success' || steps.funding.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Bot commits alone do not trigger a branch-source Pages build.
+          # Request a fresh build of the configured default-branch source.
+          gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
       - name: Report failed refresh independently
         if: steps.news.outcome != 'success' || steps.funding.outcome != 'success'
         run: |
