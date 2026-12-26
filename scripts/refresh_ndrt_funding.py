@@ -5,6 +5,9 @@ from collections import Counter
 import unicodedata
 import datetime as dt
 import hashlib
+import ipaddress
+import socket
+from functools import lru_cache
 import json
 import re
 from html.parser import HTMLParser
@@ -48,10 +51,39 @@ def fingerprint(doc):
  # Dates and deadline/eligibility text are a conservative change signal, not extracted facts.
  snippets=[text[max(0,m.start()-80):min(len(text),m.end()+100)] for m in re.finditer(r"\b20[2-9][0-9]\b|deadline|closing date|eligibility|applications open|applications close",text,re.I)]
  return hashlib.sha256(" ".join(snippets[:300]).encode()).hexdigest() if snippets else None
+# Auto-discovered provider URLs are subject to stricter checks than the original
+# curated registry. HTTPS, public DNS only, no credentials or nonstandard port.
+def public_url(url):
+ try:
+  p=urlsplit(url)
+  h=p.hostname or ""
+  if p.scheme!="https" or p.username or p.password or p.port not in (None,443) or len(url)>1000 or not re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?",h) or "." not in h or h.endswith((".local",".internal",".localhost",".test",".invalid")):return False
+  try:ipaddress.ip_address(h);return False
+  except ValueError:pass
+  return all(x and not x.startswith("-") and not x.endswith("-") for x in h.split("."))
+ except (TypeError,ValueError):return False
+@lru_cache(maxsize=256)
+def public_dns(hostname):
+ try:
+  records=socket.getaddrinfo(hostname,443,type=socket.SOCK_STREAM)
+  return bool(records) and all(ipaddress.ip_address(r[4][0]).is_global for r in records)
+ except (OSError,ValueError):return False
+def safe_public_request(url,hosts):
+ return public_url(url) and allowed_detail(url,hosts) and public_dns(urlsplit(url).hostname)
+class VerifiedRedirect(HTTPRedirectHandler):
+ def __init__(self,hosts):super().__init__();self.hosts=hosts
+ def redirect_request(self,req,fp,code,msg,headers,newurl):
+  if not safe_public_request(newurl,self.hosts):raise ValueError("Non-public or unregistered provider redirect")
+  return super().redirect_request(req,fp,code,msg,headers,newurl)
 def fetch(source):
  try:
   req=Request(source["url"],headers={"User-Agent":"NDRT-Funding-Radar/1.0 (public grant discovery; links only)"})
-  with urlopen(req,timeout=20) as res:
+  if source.get("automatic"):
+   hosts={host(source["url"])}
+   if not safe_public_request(source["url"],hosts):raise ValueError("Unsafe automatic provider URL")
+   response=build_opener(VerifiedRedirect(hosts)).open(req,timeout=20)
+  else:response=urlopen(req,timeout=20)
+  with response as res:
    final=res.geturl(); raw=res.read(2_000_000); charset=res.headers.get_content_charset() or "utf-8"
   matches=scan(raw.decode(charset,errors="replace"),source,final)
   return {"id":source["id"],"status":"Scanned: "+str(len(matches))+" candidate links","fingerprint":fingerprint(raw.decode(charset,errors="replace")),"final_url":final},matches
@@ -211,15 +243,11 @@ def allowed_detail(url,hosts):
  except ValueError:return False
 def check_detail(l,hosts,stamp):
  # Only official configured domains, including redirects; no arbitrary links, third-party forms or wrappers.
- if not allowed_detail(l["url"],hosts):return None
- class OfficialRedirect(HTTPRedirectHandler):
-  def redirect_request(self,req,fp,code,msg,headers,newurl):
-   if not allowed_detail(newurl,hosts):raise ValueError("Unregistered detail redirect")
-   return super().redirect_request(req,fp,code,msg,headers,newurl)
+ if not safe_public_request(l["url"],hosts):return None
  try:
   req=Request(l["url"],headers={"User-Agent":"NDRT-Funding-Radar/1.1 (public grant screening)"})
-  with build_opener(OfficialRedirect).open(req,timeout=12) as res:
-   if not allowed_detail(res.geturl(),hosts) or res.headers.get_content_type() not in ("text/html","application/xhtml+xml"):return None
+  with build_opener(VerifiedRedirect(hosts)).open(req,timeout=12) as res:
+   if not safe_public_request(res.geturl(),hosts) or res.headers.get_content_type() not in ("text/html","application/xhtml+xml"):return None
    return detail_signals(res.read(1_000_000).decode(res.headers.get_content_charset() or "utf-8",errors="replace"),stamp)
  except Exception:return None
 def family_match(l,programmes):
@@ -344,17 +372,53 @@ def validate_sources(sources):
   if sid in ids or key in urls:raise ValueError("Duplicate monitored source: "+sid)
   ids.add(sid);urls.add(key)
  return sources
+AUTO_SOURCE_BUDGET=12
+def read_extensions(data,base,now):
+ if not isinstance(data,dict) or data.get("schema")!=1 or not isinstance(data.get("sources"),dict):return []
+ ids={s["id"] for s in base};urls={canonical(s["url"]) for s in base};out=[]
+ for sid,r in sorted(data["sources"].items()):
+  if not re.fullmatch(r"auto-[a-z0-9-]{1,90}",sid) or sid in ids or not isinstance(r,dict):continue
+  if r.get("state")=="retired" and r.get("retirement_basis") in ("official_discontinued","official_replaced") and isinstance(r.get("retirement_evidence"),str) and r["retirement_evidence"].strip() and public_url(r.get("evidence_url","")):continue
+  name=r.get("name");url=r.get("url");evidence=r.get("evidence_url");reason=r.get("reason")
+  if not isinstance(name,str) or not name.strip() or len(name)>210 or not isinstance(reason,str) or not reason.strip():continue
+  if not isinstance(url,str) or not isinstance(evidence,str) or not public_url(url) or not public_url(evidence):continue
+  try:
+   checked=dt.date.fromisoformat(r.get("checked",""));added=dt.datetime.fromisoformat(r.get("added_at","").replace("Z","+00:00"))
+   if checked>now.date() or added.tzinfo is None or added>now:continue
+  except (TypeError,ValueError,AttributeError):continue
+  key=canonical(url)
+  if key in urls:continue
+  ids.add(sid);urls.add(key);out.append({"id":sid,"name":name,"url":url,"automatic":True})
+ return out
+def rotate_sources(base,extensions,old):
+ history=old.get("source_scan_history",{})
+ if not isinstance(history,dict):history={}
+ selected=sorted(extensions,key=lambda s:(str(history.get(s["id"],"")),s["id"]))[:AUTO_SOURCE_BUDGET]
+ return base+selected
+def source_scan_metadata(payload,all_sources,selected,old,now):
+ stamp=now.isoformat();history=old.get("source_scan_history",{})
+ history=dict(history) if isinstance(history,dict) else {}
+ for s in selected:history[s["id"]]=stamp
+ payload["source_scan_history"]={s["id"]:history[s["id"]] for s in all_sources if s["id"] in history}
+ selected_ids={s["id"] for s in selected}
+ for s in all_sources:
+  if s["id"] not in selected_ids:payload["sources"].append({"id":s["id"],"status":"Queued for rotating scan","last_attempt":history.get(s["id"])})
+ payload["source_network"]={"curated":sum(not s.get("automatic") for s in all_sources),"automatic":sum(bool(s.get("automatic")) for s in all_sources),"scanned":len(selected),"rotation_budget":AUTO_SOURCE_BUDGET}
 def main():
- sources=validate_sources(json.loads((DATA/"sources.json").read_text())["sources"])
+ base=validate_sources(json.loads((DATA/"sources.json").read_text())["sources"])
  programmes=json.loads((DATA/"programmes.json").read_text())["programmes"]
  old=json.loads((DATA/"discovery.json").read_text()) if (DATA/"discovery.json").exists() else {"leads":[]}
+ now=utc_now()
+ try:network=json.loads((DATA/"intelligence.json").read_text())
+ except (OSError,ValueError):network={};print("Automatic source network unavailable; using curated registry.")
+ extensions=read_extensions(network,base,now);all_sources=base+extensions;sources=rotate_sources(base,extensions,old)
  with concurrent.futures.ThreadPoolExecutor(max_workers=4) as executor:
   results=list(executor.map(fetch,sources))
  try:
-  now=utc_now();payload=merge(sources,programmes,old,results,now);payload=enrich_screening(payload,programmes,sources,old,now)
+  now=utc_now();payload=merge(sources,programmes,old,results,now);payload=enrich_screening(payload,programmes,all_sources,old,now);source_scan_metadata(payload,all_sources,sources,old,now)
  except ValueError as exc:raise SystemExit(str(exc))
  tmp=DATA/"discovery.tmp";tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n");tmp.replace(DATA/"discovery.json")
- print(f"Scanned {len(sources)} sources; {len(payload['leads'])} raw leads; screening: {payload['screening']['counts']}; {payload['omitted_count']} omitted by cap.")
+ print(f"Scanned {len(sources)} of {len(all_sources)} sources; {len(payload['leads'])} raw leads; screening: {payload['screening']['counts']}; {payload['omitted_count']} omitted by cap.")
 if __name__=="__main__":main()
 
 

@@ -198,3 +198,5 @@
 .newfund-criterion dt{font-weight:600}.newfund-criterion dd{margin:0;line-height:1.4}
 @media(max-width:650px){.newfund-criterion{grid-template-columns:1fr;gap:3px}}
 .v757-added{color:var(--muted);font-size:.73rem!important;font-weight:400;margin:2px 0 4px;display:block}
+
+.v758-lifecycle{font-size:.82rem;line-height:1.45;color:var(--muted);margin:8px 0}

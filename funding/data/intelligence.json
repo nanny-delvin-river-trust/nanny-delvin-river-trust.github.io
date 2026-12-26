@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "sources": {
+    "auto-eoca-grants": {
+      "name": "European Outdoor Conservation Association · grants",
+      "url": "https://www.eocaconservation.org/our-projects/apply-for-funding/",
+      "evidence_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/?pageid=20",
+      "reason": "International nonprofit conservation grants; inland waters, wetlands and non-urban conservation relevant to NDRT. Official March 2027 round announced.",
+      "checked": "2026-12-26",
+      "added_at": "2026-12-26T17:36:03Z"
+    }
+  },
+  "programmes": {
+    "board-794a6abe": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-26",
+      "next_review": "2027-01-25",
+      "programme_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/",
+      "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/?pageid=20",
+      "reason": "EOCA announces annual March funding with the 2027 round planned for March; 2026 closed. Exact 2027 application deadline not yet established.",
+      "call_status": "watch",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": ""
+    }
+  }
+}

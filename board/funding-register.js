@@ -63,7 +63,7 @@ const deadlineTime=p=>{
  const m=offset.match(/GMT([+-])(\d{2}):(\d{2})/);
  const timestamp=wall-(m?(m[1]==="-"?-1:1)*(Number(m[2])*60+Number(m[3]))*60000:0);deadlineCache.set(key,timestamp);return timestamp;
 };
-const status=p=>p.status!=="open"?p.status:nextDeadline(p)?"open":(p.deadline||p.additional_deadlines?.length)?"closed":"enquire";
+const status=p=>p.archived?"retired":p.status!=="open"?p.status:nextDeadline(p)?"open":(p.deadline||p.additional_deadlines?.length)?"closed":"enquire";
 window.NDRTFundingStatus=status;
 
 window.NDRTDeadlineTime=deadlineTime;

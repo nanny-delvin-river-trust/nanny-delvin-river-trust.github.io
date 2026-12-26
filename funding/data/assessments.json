@@ -74,6 +74,80 @@
       "assessed_at": "2026-12-26T17:20:02Z",
       "call_status": "open",
       "programme_id": "board-e9113d98"
+    },
+    "19c200be72abb19387ff23af": {
+      "title": "EOCA Conservation Grants 2027",
+      "lead_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/",
+      "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/",
+      "checked": "2026-12-26",
+      "funder": "European Outdoor Conservation Association (EOCA)",
+      "decision": "conditional",
+      "eligibility": "Nonprofit organisations are eligible in principle; NDRT must prove its nonprofit registration, demonstrate relevant conservation experience or acceptable references, and identify a qualifying non-urban project. March 2027 round announced; confirm updated rules when opened.",
+      "criteria": [
+        {
+          "label": "Applicant",
+          "status": "conditional",
+          "finding": "Registered nonprofit organisation; confirm NDRT CLG documentation and references satisfy the published requirements.",
+          "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/who-can-apply/"
+        },
+        {
+          "label": "Geographic scope",
+          "status": "yes",
+          "finding": "Ireland is within geographic scope; proposed site must be a qualifying wild, non-urban location.",
+          "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/funding-criteria/"
+        },
+        {
+          "label": "Conservation activity",
+          "status": "conditional",
+          "finding": "Practical work addressing threats to an important habitat/species and reconnecting people with nature; a research-only or awareness-only bid is outside scope.",
+          "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/funding-criteria/"
+        },
+        {
+          "label": "References",
+          "status": "conditional",
+          "finding": "Provide documented nonprofit registration and relevant referees; FAQ offers a reference route for newer organisations. Clarify how this applies to NDRT.",
+          "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/what-to-include-with-your-application/"
+        },
+        {
+          "label": "Selection",
+          "status": "conditional",
+          "finding": "Two-stage competitive process, with shortlisted projects potentially requiring supporter mobilisation for a vote.",
+          "source_url": "https://www.eocaconservation.org/our-projects/apply-for-funding/frequently-asked-questions/"
+        }
+      ],
+      "amount": "Up to €30,000 per project under published criteria; confirm 2027 rules.",
+      "deadline": "",
+      "deadline_time": "",
+      "scope": "Restoration of inland water systems, wetlands and habitats in non-urban landscapes; local participation and measurable ecological outcomes over up to two years. No purely educational, research-only or general operational applications.",
+      "coverage": {
+        "admin": {
+          "status": "no",
+          "finding": "General salaries and ongoing organisational administration excluded."
+        },
+        "project_staff": {
+          "status": "unknown",
+          "finding": "General salary payments excluded; confirm any specifically contracted project delivery or specialist costs before budgeting."
+        },
+        "project_admin": {
+          "status": "conditional",
+          "finding": "Necessary project-specific overheads may be considered case by case."
+        },
+        "running": {
+          "status": "no",
+          "finding": "General running costs are explicitly excluded."
+        }
+      },
+      "objective": "restoration",
+      "priority": "High",
+      "effort": "Moderate–high; competitive two-stage process and possible public vote",
+      "project_idea": "Landowner-agreed rural riparian or wetland restoration demonstration with practical invasive-species control or native habitat recovery, volunteer participation and quantified restoration/monitoring outcomes.",
+      "action": "Identify a rural site and practical conservation outcome, confirm references and permissions; recheck official call when applications open in March 2027.",
+      "contact": "",
+      "evidence_note": "Funder announces next round March 2027. The specific application date is not yet asserted here; the displayed maximum and criteria are published general rules, subject to future revision.",
+      "added_at": "2026-12-26T17:36:03Z",
+      "assessed_at": "2026-12-26T17:36:03Z",
+      "programme_id": "board-794a6abe",
+      "call_status": "watch"
     }
   }
 }
