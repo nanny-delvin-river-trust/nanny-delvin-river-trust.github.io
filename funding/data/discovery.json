@@ -1,5 +1,5 @@
 {
-  "schema": 2,
+  "schema": 3,
   "generated_at": "2026-12-26T12:24:43.471718+00:00",
   "sources": [
     {
@@ -262,127 +262,89 @@
   "omitted_count": 0,
   "leads": [
     {
-      "title": "Catchment Support Fund",
-      "url": "https://riverbasin.ie/catchment-support-fund/",
-      "source": "RBMS funding",
-      "source_id": "rbms",
+      "title": "IFI launches its €60,000 Sponsorship Programme for 2027",
+      "url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
+      "source": "Inland Fisheries Ireland media releases (ongoing)",
+      "source_id": "ifi-news",
       "kind": "link",
       "source_ids": [
-        "rbms",
-        "rbms-awards-25",
-        "rbms-awards-26",
-        "rbms-news"
+        "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "9f2dfaab9de732e2b0d5e14e",
-      "stale": false
+      "lead_id": "a980c3d64432c5a20d73fb4d",
+      "stale": false,
+      "screening_note": {
+        "checked_at": "2026-12-26",
+        "dates": [
+          "2027-01-29"
+        ],
+        "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
+        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027"
+      },
+      "screen": {
+        "bucket": "shortlist",
+        "score": 75,
+        "reason": "Relevant funding signal; new future deadline signal. Verify eligibility, dates and cost rules.",
+        "group": "ifi-sponsorship",
+        "matched_programmes": [],
+        "deadline_signals": [
+          "2027-01-29"
+        ],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Official source checked 2026-12-26",
+        "scope_note": "Angling clubs, groups and associations: novice and youth angling, awareness and sustainable rural angling events. NDRT may need an angling partner; no general administrator funding established.",
+        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
+        "related_links": [
+          {
+            "title": "Inland Fisheries Ireland sponsorship programme",
+            "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme"
+          }
+        ],
+        "alert_key": "1fb941eee18e64a819c844d1",
+        "alert_at": "2026-12-26T12:24:43.471718+00:00"
+      }
     },
     {
-      "title": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
-      "url": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
+      "title": "27.11.26 Paul Meade Collaborating for Impact Fund Opens for Applications Community Foundation Ireland is inviting applications for the Collaborating for… read more",
+      "url": "https://www.wheel.ie/news-and-updates/collaborating-for-impact-fund-opens-for-applications/",
+      "source": "The Wheel Fundingpoint",
+      "source_id": "wheel-funding",
       "kind": "link",
       "source_ids": [
-        "rbms-news"
+        "wheel-funding"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "a5962b511c979c522ce1bcba",
-      "stale": false
-    },
-    {
-      "title": "Community Water Development Fund 2026 – List of awards",
-      "url": "https://riverbasin.ie/app/uploads/2026/04/Community-Water-Development-Fund-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "source_ids": [
-        "rbms-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "a4522fc7d152074f1255fc1d",
-      "stale": false
-    },
-    {
-      "title": "Catchment Support Fund 2026 – List of awards",
-      "url": "https://riverbasin.ie/app/uploads/2026/04/Catchment-Support-Fund-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "source_ids": [
-        "rbms-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "b9d1e946210f5bf1efadd28a",
-      "stale": false
-    },
-    {
-      "title": "Slides from the presentation used in the Community Water Development Fund webinar",
-      "url": "https://riverbasin.ie/app/uploads/2025/12/2025-12-5_Open-Call_Funding-Clinic-2026.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "source_ids": [
-        "rbms-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "f7b5b9b5890eeed094d1fad6",
-      "stale": false
-    },
-    {
-      "title": "Community Water Development Fund 2026 Guidelines",
-      "url": "https://riverbasin.ie/app/uploads/2025/11/CWDF-2026-Guidelines-Final.pdf",
-      "source": "RBMS latest funding news",
-      "source_id": "rbms-news",
-      "kind": "link",
-      "source_ids": [
-        "rbms-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "50faa299a0dc2e993df3cae1",
-      "stale": false
-    },
-    {
-      "title": "Rural Development Grants",
-      "url": "https://www.meath.ie/council/council-services/rural-regeneration/rural-development-grants",
-      "source": "Meath community grants",
-      "source_id": "meath",
-      "kind": "link",
-      "source_ids": [
-        "leader",
-        "meath",
-        "meath-climate",
-        "meath-community-2026",
-        "meath-leaf"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "7436e1ce433c715583fe99ee",
-      "stale": false
-    },
-    {
-      "title": "Water Grants and Subsidies",
-      "url": "https://www.meath.ie/council/council-services/drinking-water-and-waste-water/drinking-water/water-grants-and-subsidies",
-      "source": "Meath community grants",
-      "source_id": "meath",
-      "kind": "link",
-      "source_ids": [
-        "leader",
-        "meath",
-        "meath-climate",
-        "meath-community-2026",
-        "meath-leaf"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "41ceabd0ede0c655aa608602",
-      "stale": false
+      "lead_id": "adb07efc58ddfb641405fc50",
+      "stale": false,
+      "screening_note": {
+        "checked_at": "2026-12-26",
+        "dates": [
+          "2027-01-22"
+        ],
+        "round_end": "2027-03-19",
+        "conditional_scope": true,
+        "staff_signal": true,
+        "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
+        "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 25,
+        "reason": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
+        "group": "wheel.ie:27 11 26 paul meade collaborating for impact fund opens for applications community foundation ireland is inviting applications for the collaborating for read more",
+        "matched_programmes": [],
+        "deadline_signals": [
+          "2027-01-22"
+        ],
+        "staff_signal": true,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official source checked 2026-12-26",
+        "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
+        "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
+      }
     },
     {
       "title": "Biodiversity Plans and Funding",
@@ -400,7 +362,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "2d5f0f21ceb95ab8bdcce598",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "meath.ie:biodiversity plans and funding",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Heritage Projects & Grants",
@@ -418,7 +393,483 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9c3cd3e0a994e3cec1d658b7",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "meath.ie:heritage projects grants",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Community Environment Action Fund (previously Local Agenda 21)",
+      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-environment-action-fund-previously-local-agenda-21",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "source_ids": [
+        "meath"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "783c581d19c4eeff51bad5f9",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "meath.ie:community environment action fund previously local agenda 21",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "€500,000 in funding for Community-Led Peatland Projects",
+      "url": "https://www.npws.ie/news/€500000-funding-community-led-peatland-projects",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "source_ids": [
+        "npws"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "ee05ecfe30c37246f4661e10",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "npws.ie:500 000 in funding for community led peatland projects",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme open",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-open",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "source_ids": [
+        "npws"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "b38944a11c6a11f1cc604715",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "npws.ie:curlew conservation partnership grant scheme open",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Curlew Conservation Partnership grant scheme announced",
+      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-announced",
+      "source": "National Parks and Wildlife Service news",
+      "source_id": "npws",
+      "kind": "link",
+      "source_ids": [
+        "npws"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "8afe7797032e744f5bba8860",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "npws.ie:curlew conservation partnership grant scheme announced",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Inland Fisheries Ireland sponsorship programme",
+      "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "source": "Inland Fisheries Ireland restoration announcement",
+      "source_id": "ifi",
+      "kind": "link",
+      "source_ids": [
+        "ifi",
+        "ifi-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "fe74c284c001761afb3c0186",
+      "stale": false,
+      "screen": {
+        "bucket": "duplicate",
+        "score": 15,
+        "reason": "Alternate link to shortlisted opportunity.",
+        "group": "ifi-sponsorship",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": "",
+        "duplicate_of": "a980c3d64432c5a20d73fb4d"
+      }
+    },
+    {
+      "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "source_ids": [
+        "heritage-core"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "f7bd17217034f4eaac79ee3d",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "heritagecouncil.ie:waterways ireland community heritage and biodiversity grant the aim of this scheme is to support projects that compliment or fulfill the delivery of the waterways ireland heritage plan arrow",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Tóchar Wetland Restoration Project Tóchar is a three-year wetlands restoration project, co-funded by the Government of Ireland and the European Union through the EU Just Transition Fund Programme. Arrow",
+      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/tochar-wetland-restoration-project",
+      "source": "Heritage Council operational funding",
+      "source_id": "heritage-core",
+      "kind": "link",
+      "source_ids": [
+        "heritage-core"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "beda9661b3b9bb64c00a6917",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "heritagecouncil.ie:tochar wetland restoration project tochar is a three year wetlands restoration project co funded by the government of ireland and the european union through the eu just transition fund programme arrow",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "European Maritime, Fisheries & Aquaculture Fund",
+      "url": "https://bim.ie/about/european-maritime-fisheries-and-aquaculture-fund/",
+      "source": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
+      "source_id": "bim-flag-ne-2027",
+      "kind": "link",
+      "source_ids": [
+        "bim-flag-ne-2027"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "66c4d7c49e2f1dc4c6f107a9",
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 15,
+        "reason": "Potentially relevant route; no current application signal yet.",
+        "group": "bim.ie:european maritime fisheries aquaculture fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Catchment Support Fund",
+      "url": "https://riverbasin.ie/catchment-support-fund/",
+      "source": "RBMS funding",
+      "source_id": "rbms",
+      "kind": "link",
+      "source_ids": [
+        "rbms",
+        "rbms-awards-25",
+        "rbms-awards-26",
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "9f2dfaab9de732e2b0d5e14e",
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "rbms-csf",
+        "matched_programmes": [
+          "rbms-csf-2027",
+          "rbms-csf-next",
+          "rbms-csf-stream1"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "url": "https://consult.riverbasin.ie/en/content/rbms-catchment-support-fund-2027",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "a5962b511c979c522ce1bcba",
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "rbms-csf",
+        "matched_programmes": [
+          "rbms-csf-2027",
+          "rbms-csf-next",
+          "rbms-csf-stream1"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Community Water Development Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Community-Water-Development-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "a4522fc7d152074f1255fc1d",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "rbms-cwdf",
+        "matched_programmes": [
+          "rbms-cwdf-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Catchment Support Fund 2026 – List of awards",
+      "url": "https://riverbasin.ie/app/uploads/2026/04/Catchment-Support-Fund-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "b9d1e946210f5bf1efadd28a",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "rbms-csf",
+        "matched_programmes": [
+          "rbms-csf-2027",
+          "rbms-csf-next",
+          "rbms-csf-stream1"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Slides from the presentation used in the Community Water Development Fund webinar",
+      "url": "https://riverbasin.ie/app/uploads/2025/12/2025-12-5_Open-Call_Funding-Clinic-2026.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "f7b5b9b5890eeed094d1fad6",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "rbms-cwdf",
+        "matched_programmes": [
+          "rbms-cwdf-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Community Water Development Fund 2026 Guidelines",
+      "url": "https://riverbasin.ie/app/uploads/2025/11/CWDF-2026-Guidelines-Final.pdf",
+      "source": "RBMS latest funding news",
+      "source_id": "rbms-news",
+      "kind": "link",
+      "source_ids": [
+        "rbms-news"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "50faa299a0dc2e993df3cae1",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "rbms-cwdf",
+        "matched_programmes": [
+          "rbms-cwdf-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Rural Development Grants",
+      "url": "https://www.meath.ie/council/council-services/rural-regeneration/rural-development-grants",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "source_ids": [
+        "leader",
+        "meath",
+        "meath-climate",
+        "meath-community-2026",
+        "meath-leaf"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "7436e1ce433c715583fe99ee",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath.ie:rural development grants",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Water Grants and Subsidies",
+      "url": "https://www.meath.ie/council/council-services/drinking-water-and-waste-water/drinking-water/water-grants-and-subsidies",
+      "source": "Meath community grants",
+      "source_id": "meath",
+      "kind": "link",
+      "source_ids": [
+        "leader",
+        "meath",
+        "meath-climate",
+        "meath-community-2026",
+        "meath-leaf"
+      ],
+      "first_seen": "2026-12-24T16:28:33.319496+00:00",
+      "last_seen": "2026-12-26T12:24:43.471718+00:00",
+      "lead_id": "41ceabd0ede0c655aa608602",
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath.ie:water grants and subsidies",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Funding for Architectural Heritage Conservation",
@@ -436,7 +887,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "7d6404809e40ce2eb329e23d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "meath.ie:funding for architectural heritage conservation",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Activities Fund - Under the Community Enhancement Programme",
@@ -450,7 +914,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "63f6a10a4b2d3d6a13ee6e01",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "Environmental fit or organisational-cost support not established.",
+        "group": "meath.ie:community activities fund under the community enhancement programme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Amenity Project Scheme",
@@ -464,21 +941,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "78a67d518d6b51696123881c",
-      "stale": false
-    },
-    {
-      "title": "Community Environment Action Fund (previously Local Agenda 21)",
-      "url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-environment-action-fund-previously-local-agenda-21",
-      "source": "Meath community grants",
-      "source_id": "meath",
-      "kind": "link",
-      "source_ids": [
-        "meath"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "783c581d19c4eeff51bad5f9",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "Environmental fit or organisational-cost support not established.",
+        "group": "meath.ie:community amenity project scheme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Involvement Scheme for Public Road Improvements",
@@ -492,7 +968,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "8e861d028fd830c4ab24ceb5",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "meath.ie:community involvement scheme for public road improvements",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Involvement Scheme for Public Road Improvements",
@@ -506,7 +995,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3e53312a3ba3c289d71b617f",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "meath.ie:community involvement scheme for public road improvements",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Recognition Fund",
@@ -520,7 +1022,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e1bd5a2fa4be3574f38af52e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "Environmental fit or organisational-cost support not established.",
+        "group": "meath.ie:community recognition fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Dormant Accounts Fund 2024 to support LGBTI+ Community Organisations",
@@ -534,7 +1049,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c4d1e14d3e86525f6e65138e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "meath.ie:dormant accounts fund 2024 to support lgbti community organisations",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "General Criteria for Groups Applying for the Community Funding Scheme",
@@ -548,7 +1076,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5c6b740b67ec604e48f0a01d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "fingal.ie:general criteria for groups applying for the community funding scheme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister O’Sullivan publishes Ireland’s draft Nature Restoration Plan and announces €20m pathfinder fund",
@@ -562,7 +1103,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5a6477be77bf27f6f03daae1",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-pathfinder",
+        "matched_programmes": [
+          "npws-pathfinder-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister O’Sullivan announces funding to support conservation efforts at Fota Wildlife Park",
@@ -576,7 +1132,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d80240cf36590b79772dab1a",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "npws.ie:minister osullivan announces funding to support conservation efforts at fota wildlife park",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister of State O’Sullivan announces €3 million funding for local biodiversity projects",
@@ -590,7 +1159,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "821585bcb07f70d0cc040253",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-lbaf",
+        "matched_programmes": [
+          "npws-lbaf"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister O’Sullivan launches expanded Peatlands and Natura Community Engagement Scheme 2026",
@@ -604,7 +1188,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "780090c56cb1abb209805093",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Ministers announce €2.9 million funding for local biodiversity projects",
@@ -618,7 +1217,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "014151b445cedd59668728fa",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-lbaf",
+        "matched_programmes": [
+          "npws-lbaf"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Ministers announce €800,000 in funding for community projects under the Peatlands and Natura Community Engagement Scheme",
@@ -632,7 +1246,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "8b74aeace6c619c7916855c0",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Expressions of interest sought for participation in a Leaders’ Forum on the development of the national Nature Restoration Plan",
@@ -646,7 +1275,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "35493e389ae83d402a3438f5",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "npws.ie:expressions of interest sought for participation in a leaders forum on the development of the national nature restoration plan",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister Noonan launches Peatlands and Natura Community Engagement Scheme 2025",
@@ -660,7 +1302,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ae5ade8daa5b9eb00247907c",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Past-year round; no current deadline evidence.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister Noonan opens 2025 Farm Plan Scheme to support nature restoration at farm level",
@@ -674,7 +1331,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "61602e089c1a736af77534ff",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "npws.ie:minister noonan opens 2025 farm plan scheme to support nature restoration at farm level",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister Noonan announces €458,000 in funding for 36 local community projects under the Peatlands and Natura Community Engagement Scheme",
@@ -688,7 +1358,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "4d8aa0208f0178da8eead5cf",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "€600,000 in funding for New Community-Led Peatlands and Natura Community Engagement Scheme",
@@ -702,7 +1387,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d94f51375b3ce2687e18030d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister Noonan announces € 2.8 million funding awarded for local biodiversity projects",
@@ -716,7 +1416,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "1dfb764dcbb5f560b85d627a",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "npws.ie:minister noonan announces 2 8 million funding awarded for local biodiversity projects",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Minister Noonan announces 78 Community Biodiversity Grants",
@@ -730,7 +1443,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e7b388b690d5e9ce8d41c930",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "npws.ie:minister noonan announces 78 community biodiversity grants",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "NPWS announces call for new Farm Plan Scheme participants to benefit nature",
@@ -744,21 +1470,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "346b237a2f88104ac61add6b",
-      "stale": false
-    },
-    {
-      "title": "€500,000 in funding for Community-Led Peatland Projects",
-      "url": "https://www.npws.ie/news/€500000-funding-community-led-peatland-projects",
-      "source": "National Parks and Wildlife Service news",
-      "source_id": "npws",
-      "kind": "link",
-      "source_ids": [
-        "npws"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "ee05ecfe30c37246f4661e10",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "npws.ie:npws announces call for new farm plan scheme participants to benefit nature",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "NPWS to take in new Farm Plan Scheme participants to benefit nature",
@@ -772,7 +1497,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "65e227c147a2f9e3da520def",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "npws.ie:npws to take in new farm plan scheme participants to benefit nature",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Peatlands Community Engagement Scheme, is now open for applications for 2022.",
@@ -786,7 +1524,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "370beb2315ee5939baa139fd",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Past-year round; no current deadline evidence.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Biodiversity Recorders Grant Scheme for 2020",
@@ -800,21 +1553,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b078e3f6baf1242bc4035fde",
-      "stale": false
-    },
-    {
-      "title": "Curlew Conservation Partnership grant scheme open",
-      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-open",
-      "source": "National Parks and Wildlife Service news",
-      "source_id": "npws",
-      "kind": "link",
-      "source_ids": [
-        "npws"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "b38944a11c6a11f1cc604715",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Past-year round; no current deadline evidence.",
+        "group": "npws.ie:biodiversity recorders grant scheme for 2020",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Irish Rural Link are hosting information evenings about the deep retrofit pilot scheme",
@@ -828,21 +1580,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "f41ce6a36f068db17584783a",
-      "stale": false
-    },
-    {
-      "title": "Curlew Conservation Partnership grant scheme announced",
-      "url": "https://www.npws.ie/news/curlew-conservation-partnership-grant-scheme-announced",
-      "source": "National Parks and Wildlife Service news",
-      "source_id": "npws",
-      "kind": "link",
-      "source_ids": [
-        "npws"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "8afe7797032e744f5bba8860",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "npws.ie:irish rural link are hosting information evenings about the deep retrofit pilot scheme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Habitats & Conservation Funding Call 2025",
@@ -857,7 +1608,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "96b55bbae4a3fc8c255b3b05",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "ifi-habitats",
+        "matched_programmes": [
+          "ifi-habitats-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Habitats & Conservation Funding Call 2027",
@@ -872,7 +1638,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3211ae0c8cac2c91a59e52c9",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "ifi-habitats",
+        "matched_programmes": [
+          "ifi-habitats-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Habitats and conservation funding call 2024",
@@ -887,22 +1668,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "d5770151ef9915801574130b",
-      "stale": false
-    },
-    {
-      "title": "Inland Fisheries Ireland sponsorship programme",
-      "url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
-      "source": "Inland Fisheries Ireland restoration announcement",
-      "source_id": "ifi",
-      "kind": "link",
-      "source_ids": [
-        "ifi",
-        "ifi-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "fe74c284c001761afb3c0186",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Past-year round; no current deadline evidence.",
+        "group": "ifi-habitats",
+        "matched_programmes": [
+          "ifi-habitats-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Heritage Funding Opportunities",
@@ -917,7 +1698,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "48a4324e7aeca7e2526b5ef2",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "heritagecouncil.ie:heritage funding opportunities",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Heritage Grant Scheme 2027 – General Guidance",
@@ -931,7 +1725,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c016cd8b4d9a3ea7285f015c",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "heritage-community",
+        "matched_programmes": [
+          "heritage-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Online Grants System | The Heritage Council",
@@ -945,7 +1754,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fe801814aa7e0dff6929b838",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "eur02.safelinks.protection.outlook.com:online grants system the heritage council",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grants and Initiatives",
@@ -962,7 +1784,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5be7127d85a988048afe8413",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath.ie:community grants and initiatives",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Education & Innovation Heart of the Community Fund SistersIN Empowering the next generation of female leaders. Learn More",
@@ -976,7 +1811,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "32d517256576d085de03482d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story education innovation heart of the community fund sistersin empowering the next generation of female leaders learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund Rural Support Creating connection and community for older farmers at risk of isolation. Learn More",
@@ -990,7 +1838,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "bc8fa2cd94f44c9ab51ed9af",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund rural support creating connection and community for older farmers at risk of isolation learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund Youth Action NI Helping young people find their voice and realize their potential. Learn More",
@@ -1004,7 +1865,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c2c86990b630eb03795df084",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund youth action ni helping young people find their voice and realize their potential learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund Mind Your Mate and Yourself (MYMY) Providing vital mental health support when it is needed most. Learn More",
@@ -1018,7 +1892,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ef189a98d29dce902e1634a7",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund mind your mate and yourself mymy providing vital mental health support when it is needed most learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Education & Innovation Heart of the Community Fund WOMEN’STEC Opening pathways to employment and economic opportunity for women and girls Learn More",
@@ -1032,7 +1919,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "93befc401b155f7fd5e58869",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story education innovation heart of the community fund womenstec opening pathways to employment and economic opportunity for women and girls learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund BCT NI Supporting young people to overcome barriers and build brighter futures. Learn More",
@@ -1046,7 +1946,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "1c2bc6a5699fb2f7fb4c55c2",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund bct ni supporting young people to overcome barriers and build brighter futures learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Heart of the Community Fund Peace & Reconciliation Corrymeela Community Building understanding, healing and hope across divided communities. Learn More",
@@ -1060,7 +1973,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "11479fd4a8a45c127c04dd83",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story heart of the community fund peace reconciliation corrymeela community building understanding healing and hope across divided communities learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund O4O Cookstown Creating connection and wellbeing for older people in rural communities. Learn More",
@@ -1074,7 +2000,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5cd5c7ff3f21e3e13712f861",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund o4o cookstown creating connection and wellbeing for older people in rural communities learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Impact Story Community Development Heart of the Community Fund COPE Galway COPE Galway provides essential services combatting homelessness, domestic abuse, and isolation. Learn More",
@@ -1088,7 +2027,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "6eb600f3acfabeb164cd337e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "irelandfunds.org:impact story community development heart of the community fund cope galway cope galway provides essential services combatting homelessness domestic abuse and isolation learn more",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "LEAF Funding Boost for 30 Fingal Community Projects",
@@ -1102,7 +2054,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "62b5f0ae64a49c6243736725",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "fingal-leaf",
+        "matched_programmes": [
+          "fingal-leaf-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Climate Action Programme Fund Phase 2 .pdf",
@@ -1116,7 +2083,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "af2650ad4a5d2b839570562c",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath-climate",
+        "matched_programmes": [
+          "meath-ccap-phase2"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Climate Action Grant Info PowerPoint",
@@ -1130,7 +2112,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fedbf199468f64f4488e8742",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath-climate",
+        "matched_programmes": [
+          "meath-ccap-phase2"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Fingal County Council launches €1.3m fund for Community Climate Action Programme",
@@ -1144,7 +2141,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "804892a11f0670672a0152aa",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "fingal-climate",
+        "matched_programmes": [
+          "fingal-ccap-phase2"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Over €1.1 million in Community Climate Action funding available to help cut emissions",
@@ -1158,7 +2170,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ee853a0bb06373d7846c420d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "fingal-climate",
+        "matched_programmes": [
+          "fingal-ccap-phase2"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Historic Towns Initiative Heritage Council Scheme The Historic Towns Initiative aims to provide support to historic towns engaged in a programme of heritage-led regeneration. Arrow",
@@ -1172,35 +2199,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "512150b4ccb0041bfc2d0830",
-      "stale": false
-    },
-    {
-      "title": "Waterways Ireland - Community Heritage and Biodiversity Grant The aim of this scheme is to support projects that compliment or fulfill the delivery of the Waterways Ireland Heritage Plan. Arrow",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/waterways-ireland-community-heritage-and-biodiversity-grant",
-      "source": "Heritage Council operational funding",
-      "source_id": "heritage-core",
-      "kind": "link",
-      "source_ids": [
-        "heritage-core"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "f7bd17217034f4eaac79ee3d",
-      "stale": false
-    },
-    {
-      "title": "Tóchar Wetland Restoration Project Tóchar is a three-year wetlands restoration project, co-funded by the Government of Ireland and the European Union through the EU Just Transition Fund Programme. Arrow",
-      "url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/tochar-wetland-restoration-project",
-      "source": "Heritage Council operational funding",
-      "source_id": "heritage-core",
-      "kind": "link",
-      "source_ids": [
-        "heritage-core"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "beda9661b3b9bb64c00a6917",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "heritagecouncil.ie:historic towns initiative heritage council scheme the historic towns initiative aims to provide support to historic towns engaged in a programme of heritage led regeneration arrow",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Funding - Fisheries",
@@ -1214,21 +2226,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "41d4bd96dec690cc82df2d79",
-      "stale": false
-    },
-    {
-      "title": "European Maritime, Fisheries & Aquaculture Fund",
-      "url": "https://bim.ie/about/european-maritime-fisheries-and-aquaculture-fund/",
-      "source": "Bord Iascaigh Mhara · FLAG North East · Coastal Communities Development",
-      "source_id": "bim-flag-ne-2027",
-      "kind": "link",
-      "source_ids": [
-        "bim-flag-ne-2027"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "66c4d7c49e2f1dc4c6f107a9",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "bim.ie:funding fisheries",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "European Maritime & Fisheries Fund",
@@ -1242,7 +2253,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "3c3e8c2ae17268906600e319",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "bim.ie:european maritime fisheries fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Protected Raised Bog Restoration Incentive Scheme",
@@ -1257,7 +2281,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "899f5030b5001e9bea043976",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "npws.ie:protected raised bog restoration incentive scheme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Dublin Rural LEADER Funding Areas - Dublin Rural Leader",
@@ -1271,7 +2308,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e936fb7a98c05a8a0897f0c4",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "dublinruralleader.ie:dublin rural leader funding areas dublin rural leader",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Apply Online for Residents Association Community Grant",
@@ -1285,7 +2335,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "5a47aceda6bb669a8b98787c",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "submit.link:apply online for residents association community grant",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Apply Online for Tidy Towns Community Grant",
@@ -1299,7 +2362,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "f0b27d6c52e2be924a0796a6",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "submit.link:apply online for tidy towns community grant",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Apply Online for Equality and Social Inclusion Community Grant",
@@ -1313,7 +2389,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9dc6eb9ca4b386fabd7b7a8b",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "submit.link:apply online for equality and social inclusion community grant",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Apply Online for Recreation and Sport Community Grant",
@@ -1327,7 +2416,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "49bfa9f0d4ee2236d37eb953",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Scope or applicant wording points outside NDRT's remit; retained for audit.",
+        "group": "submit.link:apply online for recreation and sport community grant",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Apply Online for Festivals & Events Community Grant.",
@@ -1341,7 +2443,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "9f6e1c2b9476a32137f51fe7",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "Environmental fit or organisational-cost support not established.",
+        "group": "submit.link:apply online for festivals events community grant",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients 2026",
@@ -1355,7 +2470,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ce0d2dbeef82c1904533662e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2025",
@@ -1369,7 +2499,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "4557174c239a78f1ad9c1d28",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2024",
@@ -1383,7 +2528,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "fcfe93001d1321b9b0e48a1e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2023",
@@ -1397,7 +2557,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "ed0c042db69cfda4b1ff07c0",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2022",
@@ -1411,7 +2586,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "433b84ddac27e5a4a23bb492",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2021",
@@ -1425,7 +2615,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "aa79f124cb519d732da2a109",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2020",
@@ -1439,7 +2644,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e8668b018d89ed15a012f496",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2019",
@@ -1453,7 +2673,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "2791423b4bb2039e3860838e",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2018",
@@ -1467,7 +2702,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "0774dbfbf1f68eb28fd8f726",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Community Grant Scheme Recipients for 2017",
@@ -1481,7 +2731,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "91e394501c67018ee1eb4374",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "COMM013 - Community Grant Scheme",
@@ -1495,7 +2760,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "e76d1e5c9ab1dc815909f538",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "meath-community",
+        "matched_programmes": [
+          "meath-community-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Funding Nature Restoration in Ireland Report",
@@ -1509,21 +2789,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "efcd17aa707d33ce14e2f531",
-      "stale": false
-    },
-    {
-      "title": "27.11.26 Paul Meade Collaborating for Impact Fund Opens for Applications Community Foundation Ireland is inviting applications for the Collaborating for… read more",
-      "url": "https://www.wheel.ie/news-and-updates/collaborating-for-impact-fund-opens-for-applications/",
-      "source": "The Wheel Fundingpoint",
-      "source_id": "wheel-funding",
-      "kind": "link",
-      "source_ids": [
-        "wheel-funding"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "adb07efc58ddfb641405fc50",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "ien.ie:funding nature restoration in ireland report",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Building the Capacity to Access EU Funds – 2014 and Beyond",
@@ -1537,7 +2816,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b71c6d94ae9d04d2c3906466",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "wheel.ie:building the capacity to access eu funds 2014 and beyond",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Heritage Council's online grants system.",
@@ -1551,7 +2843,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "539e1b1aa758bb597f64e3a8",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Guidance, directory or supporting document; not a separate application.",
+        "group": "heritagecouncil.ie:heritage council s online grants system",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "#Catchment Support Fund,",
@@ -1566,7 +2871,24 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "c56dd083b6d4c67dff9ed6a0",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "rbms-csf",
+        "matched_programmes": [
+          "rbms-csf-2027",
+          "rbms-csf-next",
+          "rbms-csf-stream1"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "#Community Water Development Fund,",
@@ -1580,21 +2902,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "b3ed5d482c04b2d0879e0e6f",
-      "stale": false
-    },
-    {
-      "title": "IFI launches its €60,000 Sponsorship Programme for 2027",
-      "url": "https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027",
-      "source": "Inland Fisheries Ireland media releases (ongoing)",
-      "source_id": "ifi-news",
-      "kind": "link",
-      "source_ids": [
-        "ifi-news"
-      ],
-      "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2026-12-26T12:24:43.471718+00:00",
-      "lead_id": "a980c3d64432c5a20d73fb4d",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "rbms-cwdf",
+        "matched_programmes": [
+          "rbms-cwdf-2027"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Inland Fisheries Ireland opens new funding scheme to support river connectivity",
@@ -1608,7 +2931,30 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "94092b509f63c6e30c488665",
-      "stale": false
+      "stale": false,
+      "screening_note": {
+        "checked_at": "2026-12-26",
+        "dates": [
+          "2026-09-22"
+        ],
+        "scope_note": "The third Barrier Mitigation Fund round accepted submissions until 22 September 2026. Local angling groups or barrier owners could nominate projects; state agencies/local authorities were the intended applicants.",
+        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/inland-fisheries-ireland-opens-new-funding-scheme-to-support-river-connectivity"
+      },
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Published deadline signal has passed or page says applications closed.",
+        "group": "fisheriesireland.ie:inland fisheries ireland opens new funding scheme to support river connectivity",
+        "matched_programmes": [],
+        "deadline_signals": [
+          "2026-09-22"
+        ],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Official source checked 2026-12-26",
+        "scope_note": "The third Barrier Mitigation Fund round accepted submissions until 22 September 2026. Local angling groups or barrier owners could nominate projects; state agencies/local authorities were the intended applicants.",
+        "evidence_url": "https://www.fisheriesireland.ie/news/media-releases/inland-fisheries-ireland-opens-new-funding-scheme-to-support-river-connectivity"
+      }
     },
     {
       "title": "IFI announces €729k in grants for 16 new salmon and sea trout projects",
@@ -1622,7 +2968,20 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "04cfd72b811c17fdd58d23ce",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Award, recipient list, impact story or tag, not a new call.",
+        "group": "fisheriesireland.ie:ifi announces 729k in grants for 16 new salmon and sea trout projects",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "title": "Peatlands and Natura Community Engagement Scheme 2026",
@@ -1636,7 +2995,22 @@
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
       "last_seen": "2026-12-26T12:24:43.471718+00:00",
       "lead_id": "da298862f811bedf75983548",
-      "stale": false
+      "stale": false,
+      "screen": {
+        "bucket": "known",
+        "score": 0,
+        "reason": "Programme family or official URL already represented in curated register.",
+        "group": "npws-natura",
+        "matched_programmes": [
+          "npws-natura-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     },
     {
       "kind": "page_change",
@@ -1650,7 +3024,36 @@
       "stale": true,
       "source_ids": [
         "fingal-leaf"
-      ]
+      ],
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "fingal-leaf",
+        "matched_programmes": [
+          "fingal-leaf-2026"
+        ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Applicant eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
     }
-  ]
+  ],
+  "screening": {
+    "version": 1,
+    "counts": {
+      "shortlist": 1,
+      "watch": 15,
+      "known": 13,
+      "filtered": 67,
+      "duplicate": 1
+    },
+    "alert_history": {
+      "1fb941eee18e64a819c844d1": "2026-12-26T12:24:43.471718+00:00"
+    },
+    "detail_limit": 24
+  }
 }
