@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:34:32.428978+00:00",
+  "generated_at": "2026-12-26T17:04:32.460679+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -2594,6 +2594,47 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
     },
     {
+      "id": "c4ededa33daaed89",
+      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
+      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
+      "published": "2026-07-21",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 98,
+      "freshness_status": "reference",
+      "freshness_label": "158 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "delvin",
+          "julianstown",
+          "julianstown traffic relief scheme",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
       "id": "b1a780cd84a20d90",
       "title": "Reflections on the last two months of Mainstreaming Nature-based Solutions in Northern Ireland - The Rivers Trust",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWNFLXFMU2t6LXJJMFlCRERoMTZPcU9nOXZZR2swZm1xY1dzX2VkWFJrR2puaWVmYmZrTXNYejBJUTBLSV9lemN6MnNZdzNwWVMzb3BPRUlOQ1ptVUF4a1RsNnVQOGlZbmR2OGJ2QzhFc21BRUd4QUlUdUFjZVotbXFmNmF2M3ZSRThVQjhkU2w5VjBMV0ZCdXd1VFNCdw?oc=5",
@@ -2623,77 +2664,6 @@
       },
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures.",
       "research_use_type": "NbS effectiveness"
-    },
-    {
-      "id": "f4af8caa70a4f6f6",
-      "title": "Inland Fisheries Ireland investigate fish kill across 1km of Offaly river - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSDdaY29XSlJYUFlyOTd0MGNJbWxnMHZiUTFuUEwwTzFxbUlmUEFhUkwxZkNCSjJsS1FGUklWRGtBNjNZVGtTczNsNC10SEQ1M0wyMUdPS2ZSU2xIRTNod0hESFdYMHM3RXMtWHRYRzgxTmtURHNpSHZHUXNuU29KdWFremdvaDlwa2ZWckNLcHZaYUUyZy10RmxkZ0tmcGZwN3RZaHdUclFEcWNtM0JpUnRxYm4wLWFyWEFfaHpRM290ZXNQTGJ4blhrOA?oc=5",
-      "summary": "Inland Fisheries Ireland investigate fish kill across 1km of Offaly river Irish Independent",
-      "published": "2026-09-24",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
-      "section": "ireland-catchment-practice",
-      "theme": "incident-alert",
-      "tags": [
-        "incident-alert"
-      ],
-      "score": 97,
-      "freshness_status": "reference",
-      "freshness_label": "93 days old · background",
-      "pressure_categories": [
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
-      "id": "c4ededa33daaed89",
-      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
-      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
-      "published": "2026-07-21",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 97,
-      "freshness_status": "reference",
-      "freshness_label": "158 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "east meath",
-          "julianstown",
-          "meath",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
-      }
     },
     {
       "id": "5691d937ae8ea9e6",
@@ -3062,68 +3032,6 @@
       "research_use_type": "Policy / governance"
     },
     {
-      "id": "88eec6a51d42b9de",
-      "title": "New River Derg monitoring project launched to strengthen protection of water quality - omaghnow.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3d6OThNNDJGNTVHeUNKX2QxdGV4U3l1aTlqZzdacWxOcGVZZHllLUcwVlpZSDdmUG9GY1ZtanotRjZDSklzWmpmMmM0WmxaaHcxYVFuMmZ4VnJ4UDUzd0E3bTZWdUQzY2I3Y1hObnZJYk1JOVpmcnpGWi04UFhadUpRUlUzUDZqZ3JwczRxQjIzOXNjbmdWQlBSSHU2TVl5U1l2MlVVVVFOUlVfbXRPcWo4bkJpd2tfN0hfNlF2TWZTdw?oc=5",
-      "summary": "New River Derg monitoring project launched to strengthen protection of water quality omaghnow.co.uk",
-      "published": "2026-10-29",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
-      "section": "ireland-catchment-practice",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "citizen-science"
-      ],
-      "score": 90,
-      "freshness_status": "fresh",
-      "freshness_label": "58 days old",
-      "pressure_categories": [
-        "citizen science / monitoring"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
-      "research_use_type": "Monitoring method"
-    },
-    {
-      "id": "f41921847d1879e6",
-      "title": "Northern Ireland farmer fined after slurry pollution causes fish kill - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGRTSi1mOTNseVdXMmhOakhwemtMcEhQSm1PRU50MFNOZHAwNlpuY29JX1VtUWotSnFSckx2a0lYelhEbERsNHhwVWtyLWpWQjFWVUtDc1JxU2ZFcjFIUl9YSTVCRFpPaV9rUk1zM1JMMnkzakZiOEN2VDM5RTljY3pNMmliY2lkT01PdkhQNnhaYVdIZUpNazBsamNzSXJvQVV4QjBTdmtkcWx2N3E3TGRUbw?oc=5",
-      "summary": "Northern Ireland farmer fined after slurry pollution causes fish kill Water Magazine",
-      "published": "2026-09-28",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
-      "section": "ireland-catchment-practice",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "incident-alert"
-      ],
-      "score": 90,
-      "freshness_status": "fresh",
-      "freshness_label": "89 days old",
-      "pressure_categories": [
-        "agricultural runoff",
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
       "id": "a38c861f5124c0a5",
       "title": "New citizen science app launched to help communities monitor Ireland’s rivers - Farming Life",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRm05Q2dfQUlxZ0t0R1V4WXpmV3Fza2JaRHJrSTNIMTF5OGtvODlldjR2djRQeEhXUER6MWY5SDB3UGE4Z1ZVZUE2ZGlGODN3VHdKei1HNnNpdUw2S2dmWjg4VmZzLWNUT21GWmNKMEF5emFRLVZEUHBlbG5lN1NZeXNqb3hyc2FQanRiNWgwRGRYY2d1VlBOMWN2QWFISmEzbHJFT1BsM1YxZS1QTTh3N09kYnpKcHNDZ0Q3U01xeUxWZFVBNDdYZ1Q5RUc?oc=5",
@@ -3409,54 +3317,6 @@
         ]
       },
       "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred."
-    },
-    {
-      "id": "41704ce48955b209",
-      "title": "Planning permission granted for major redevelopment of Old Mill site in Julianstown - Drogheda Life",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUZSZnpFNnotc0xVT1hlcDRBYVlWcFhpS1RmN1ZDTEMySThXZVlncmNTbWdVWmFhZUxQbVVIS21TUkYtWFN5YW1LLWZCOXVkWlJmeDJNV1ZqSG1QNGlDRWRoLUdVUTU4Mk00dlYwOGRfd0xHd3JPODZUNkRSUnRlOWVIYlZjTVhnYzhuRk04S0lnRVp0a2lrVTd3eC02ckFiaW1mV09LYXFNc0xseUE?oc=5",
-      "summary": "Planning permission granted for major redevelopment of Old Mill site in Julianstown Drogheda Life",
-      "published": "2026-08-15",
-      "source_id": "google-news-julianstown-traffic-relief",
-      "source_name": "Google News: Julianstown Traffic Relief Scheme",
-      "publisher": "Google News: Julianstown Traffic Relief Scheme",
-      "section": "planning-infrastructure",
-      "theme": "planning-infrastructure",
-      "tags": [
-        "nanny-delvin-local",
-        "grant",
-        "planning-infrastructure"
-      ],
-      "score": 86,
-      "freshness_status": "reference",
-      "freshness_label": "133 days old · background",
-      "pressure_categories": [
-        "funding / grant",
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "delvin",
-          "julianstown",
-          "julianstown traffic relief scheme",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support funding / grant, planning / infrastructure, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "Low",
-        "score": 35,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      },
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
-      }
     },
     {
       "id": "e0a31e081af39abb",
@@ -4003,6 +3863,73 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
+      "id": "2513eeeb2ba21aee",
+      "title": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways - Irish Wildlife Trust",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbDRuZFVCakxtc2s3X2N2R0ZleTF0R1draV91QXROY3ZjWUhtZUY1bjRDYmVJRzdhdi1qOEtHU1JndlNqd2FmZzRsQjh5QWFoWmEyZmo5TTFndkVnNU9lNw?oc=5",
+      "summary": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways Irish Wildlife Trust",
+      "published": "2026-06-05",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
+      "section": "ireland-catchment-practice",
+      "theme": "incident-alert",
+      "tags": [
+        "incident-alert"
+      ],
+      "score": 79,
+      "freshness_status": "reference",
+      "freshness_label": "204 days old · background",
+      "pressure_categories": [
+        "incident / alert"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+    },
+    {
+      "id": "71277a42e6a18e51",
+      "title": "New citizen science project launched to help Mayo communities monitor rivers - The Mayo News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNE1DN01hajF2MmNkOE5NRjZONGpOT1VKRVhka19Id3gwdko4aG1BVWlLQW5jS0VWS0NHSE53UDA2Ty1XcGYxd0g2NGRaekpISE0ybkNjdTRjMmRydjB1a1lIQnAtcGlBeDBpSE8xcVlWNWxoZmlCMFZOOG5mdno4ZW5mX09RZmRyWlZZbF9wSGNxd3F4T2ZsS2xwM2ZnejhwWkVSbHV5NDl0aWRGTEU5WGg4WQ?oc=5",
+      "summary": "New citizen science project launched to help Mayo communities monitor rivers The Mayo News",
+      "published": "2026-09-27",
+      "source_id": "google-news-community-water-grants",
+      "source_name": "Google News: water and biodiversity grants Ireland",
+      "publisher": "Google News: water and biodiversity grants Ireland",
+      "section": "waterbody-evidence-alerts",
+      "theme": "citizen-science",
+      "tags": [
+        "citizen-science"
+      ],
+      "score": 78,
+      "freshness_status": "fresh",
+      "freshness_label": "90 days old",
+      "pressure_categories": [
+        "habitat / biodiversity",
+        "citizen science / monitoring",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, citizen science / monitoring, funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "High",
+        "score": 89,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      },
+      "research_use_type": "Monitoring method"
+    },
+    {
       "id": "38ead0bdd3ed16af",
       "title": "Funding Available for Small Dam Removal and River Restoration - fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGkyWWU2a0lRbGsyMU1PNGItUC13elJDdm95VU9LZnNFbXdVYUFPdHg3Z2JKMWh1QTFUNzRRMlY4NUIwa2JkRGNpcm5HbjR1aEhQbXFGMmprNGgtMDZWRFc4b0NUZG1lYlNaa2Fqekc3RDh0UVB5dEllNldnSjVOVC1adUpzbmY2MzIwQUY3aldYdFlHYkdWMnhQaUhwMUctbkR2QTYxLUlEZ9IBrwFBVV95cUxQSVktMUx2T0dCVXhEaG9sNEdJMmdSMXdxSncyYUdGQ2JQU0RhODV0TTlXNFNxcmZUM2k0UFZOTkkxdmtYcUhYZmxSeGNVRlBiajVhejlmOUNnOGc1WDI0UmlqSlYtWldzTHhUWVd1bEowWjVxY29CaEZxakg1QnhiekZST1NPLXRCRDF5QUV2VkxBSzZGRnVELW5nWVAyTmp0SlppT1R1Q0ZuUS1SSXRz?oc=5",
@@ -4158,6 +4085,82 @@
         ]
       },
       "action_relevance": "Ecology signal: bird and wetland indicators can help connect river, estuary, lagoon, saltmarsh, and habitat condition to visible biodiversity outcomes."
+    },
+    {
+      "id": "238561121bcf4e2a",
+      "title": "Minister rules out changes to grants for septic tanks - Agriland",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPemxFWlp1Z1NMNmE3VmRuM1dzeUl6bnNnNFNiTEhqU2hPNlhTaWNxLUE2WVF4a2dROHZxd1lfZTZWMkp3OGZQa29sSmNsVmVJMU1GLXF1STR1SmVvMlZKM2VWVUI4Q0FBa1FwMXZiVjhhYV9MdWloWnhTUDYwcTVlX1prOFdQWTRDNVc5V3BqT1lfNG5CZVE?oc=5",
+      "summary": "Minister rules out changes to grants for septic tanks Agriland",
+      "published": "2024-05-03",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "grants-opportunities",
+      "theme": "septic-wastewater",
+      "tags": [
+        "septic-wastewater",
+        "grant",
+        "planning-infrastructure"
+      ],
+      "score": 77,
+      "freshness_status": "reference",
+      "freshness_label": "967 days old · background",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "funding / grant",
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, planning / infrastructure, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
+      "id": "665de7cabb914cee",
+      "title": "Homeowner grants more than doubled to tackle failing septic tanks - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlIyVmxwUUt2YU90M1A0Nm9aSGVmWk0tbkVVc1JWU3UzUGlkeEVxTzFiTFZSd3N4a3ZfSFVSYVUzYmdBd2E2WUdKb0lZS2ZvNHN2RjRQSm0xRHpuVFdmZHo3XzBjSU9aZVRQNkNncVVzaFdBMHktQnczYlFzN0ZHekFWRnNuZERxQXdsUDhRRTdpQkVlYVd5aE0ya2xzck44X3N2X2lyRXZrZVRUR0ZhQkZDanpaaGR1VnBTZg?oc=5",
+      "summary": "Homeowner grants more than doubled to tackle failing septic tanks Irish Independent",
+      "published": "2023-11-04",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "grants-opportunities",
+      "theme": "septic-wastewater",
+      "tags": [
+        "septic-wastewater",
+        "grant"
+      ],
+      "score": 77,
+      "freshness_status": "reference",
+      "freshness_label": "1148 days old · background",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
     }
   ]
 }
