@@ -75,3 +75,12 @@ refresh=screen_feed(refresh,curated,later,screened)
 assert newstaff["screen"]["alert_at"]==later.isoformat()
 assert newstaff["screen"]["alert_key"]!=staff["screen"]["alert_key"]
 print("PASS v7.5.5 screening: historical and duplicate exclusion, new round, relevant core cost signal, change evidence, stable alert and no automatic open status.")
+
+from refresh_ndrt_funding import preliminary_signals
+sig=preliminary_signals("Programme budget €60,000. Maximum €1,000 per event. Applicants must be a registered charity. Staff salaries are not eligible. Ireland.")
+assert sig["caps"]==["€1,000"],sig
+assert sig["registered_charity_requirement"] and sig["salary_or_core_exclusion"] and sig["ireland_mention"]
+assert not preliminary_signals("Funding budget €60,000. This is not a grant cap.")["caps"]
+assert screened["screening"]["version"]==2
+assert staff["screen"]["provisional"]["objective"] in ("sustainable","community")
+print("PASS v7.5.6: provisional hierarchy, cap signals separated from programme budget, charity and exclusion signals.")
