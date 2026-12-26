@@ -29,13 +29,13 @@
   ></script>
 <!-- NDRT FEATURES END -->
 <meta name="robots" content="noindex,nofollow">
-<link rel="stylesheet" href="access.css?v=1">
-</head><body><a class="skip-link" href="#main">Skip to content</a>
+<link rel="stylesheet" href="access.css?v=753">
+<link rel="stylesheet" href="ndrt-compact.css?v=753">
+</head><body><a class="skip-link" id="boardSkip" href="#boardGate">Skip to content</a>
 <header class="site-header"><div class="shell nav-wrap"><a class="site-brand" href="../">Nanny-Delvin Rivers Trust</a><nav class="page-nav" aria-label="Main navigation"><a href="../">Trust Home</a> <a href="../citizen-science.html">Nanny Watch</a> <a href="../news/">News</a> <a href="../board/" aria-current="page">BoD</a></nav></div></header>
-<main id="main" class="shell">
 <section id="boardGate" class="board-gate" aria-labelledby="gateTitle">
   <h1 id="gateTitle">Board of Directors</h1>
-  <p class="board-gate-intro">Funding and strategic planning overview for Board members.</p>
+  <p class="board-gate-intro">Funding and strategic planning workspace for Board members.</p>
   <form id="boardAccessForm" autocomplete="off">
     <label for="boardUser">Username</label>
     <input id="boardUser" type="text" required autocapitalize="none" spellcheck="false" autocomplete="off">
@@ -48,35 +48,14 @@
   <p class="board-access-note">Board audience access only. This is not a confidential or secured area. Do not enter a personal password.</p>
   <a href="../">Return to Trust homepage</a>
 </section>
-<section id="boardWorkspace" hidden aria-labelledby="boardTitle">
-  <div class="board-workspace-bar"><p>Board of Directors · Read-only funding overview</p><button id="boardLock" type="button" class="button secondary">Exit workspace</button></div>
-<section class="intro"><h1 id="boardTitle" tabindex="-1">Funding opportunities</h1><p class="lead">Funding for the Nanny and Delvin catchments: open grants, recommended future opportunities and their staff, running-cost and project eligibility.</p><div class="meta-line"><span id="fundingUpdated">Loading funding register…</span><a class="peer-comparison-link" href="../funding/peers/">Compare funding of NDRT and other rivers trusts →</a></div></section>
-<div class="funding-stats compact-summary" aria-label="Funding summary">
-<div class="stat-summary"><span>Open / rolling calls</span><strong id="openCount">—</strong></div>
-<div class="stat-summary"><span>Open admin salary routes</span><strong id="coreCount">—</strong><small>Including conditional routes</small></div>
-<div class="stat-summary"><span>Next confirmed deadline</span><strong id="nextDate">—</strong></div>
+<main id="boardMain" class="shell compact-funding" hidden aria-labelledby="boardTitle"><div class="board-workspace-bar"><p>Board of Directors · v7.5.3 Web</p><button id="boardLock" type="button" class="button secondary">Exit workspace</button></div><section class="intro"><div class="compact-title"><h1 id="boardTitle" tabindex="-1">Board funding</h1><p id="sharedSaveStatus" role="status" aria-live="polite">Loading browser-local plan…</p></div><p id="portalError" role="alert"></p><p class="board-local-note">Plan saved in this browser only. Use JSON backups to transfer it to another director or device. Do not enter sensitive personal or financial information here.</p><p class="board-help"><a href="../funding/peers/">Compare other rivers trusts</a></p></section>
+<section id="boardFundingOverview" aria-label="Funding overview"><div class="funding-stats compact-summary" aria-label="Funding summary">
+<div class="stat-summary"><span>Open / rolling</span><strong id="openCount">—</strong></div>
+<div class="stat-summary"><span>Open admin funding</span><strong id="coreCount">—</strong><small>incl. possible</small></div>
+<div class="stat-summary"><span>Next deadline</span><strong id="nextDate">—</strong></div>
 </div>
-<section class="funding-controls" aria-labelledby="filterTitle">
-<h2 id="filterTitle">What do you need to fund?</h2>
-<p class="purpose-hint">Select the costs you need to cover. All selected needs must match.</p>
-<div class="purpose-checks" role="group" aria-labelledby="filterTitle">
-<label class="purpose-check"><input id="purposeAdmin" type="checkbox" value="admin"><span>General administrator</span></label>
-<label class="purpose-check"><input id="purposeProjectAdmin" type="checkbox" value="project_admin"><span>Project administration</span></label>
-<label class="purpose-check"><input id="purposeProjectStaff" type="checkbox" value="project_staff"><span>Pay project staff</span></label>
-<label class="purpose-check"><input id="purposeRunning" type="checkbox" value="running"><span>Running costs</span></label>
-<label class="purpose-check"><input id="purposeProject" type="checkbox" value="project"><span>Environmental projects</span></label>
-</div>
-<div class="filter-panel fund-filters primary-filters">
-<label>Search<input id="fundSearch" type="search" placeholder="Fund, activity, place…"></label>
-<label>Availability<select id="fundStatus"><option value="all">All opportunities</option><option value="actionable">Open, rolling &amp; enquire</option><option value="open">Open now (open / rolling)</option><option value="closed">Closed / prepare next time</option><option value="watch">Monitor / future rules</option><option value="recommended">Recommended (including closed)</option></select></label>
-</div><details class="advanced-filters"><summary>More filters</summary><div class="filter-panel fund-filters advanced-filter-grid"><label>NDRT eligibility<select id="fundEligibility"><option value="all">All eligibility levels</option><option value="conditional">Potential direct fit</option><option value="restricted">Restrictions to resolve</option><option value="partner">Partner route</option><option value="unclear">Not established / future</option></select></label>
-<label>Sort<select id="fundSort"><option value="priority">NDRT priority</option><option value="deadline">Upcoming deadline</option><option value="staff">Administrator funding first</option></select></label>
-</div></details>
-<div class="filter-footer"><p>General admin means Trust-wide; project admin is grant-specific. Conditional costs need confirmation.</p><button id="resetFilters" type="button" class="text-button">Reset filters</button></div>
-</section>
-<section aria-label="Funding programmes"><div class="result-head fund-results"><h2>Funding register</h2><p id="fundSummary" role="status">Loading…</p></div><div id="fundList" class="fund-cards" aria-live="polite"></div><button id="showMore" class="button secondary" type="button" hidden>Show more programmes</button></section>
-<details class="disclosure"><summary>Automatically discovered leads <span id="leadCount"></span></summary><p>These are links surfaced from official monitoring sources. They are not confirmed funding calls and must not be treated as open until a person checks the guidelines, deadline and NDRT eligibility.</p><div id="leadList" class="feed"></div></details>
-<p class="method-link"><a href="../news/how-it-works/">How the news and funding radar works</a></p><details class="disclosure"><summary>Monitoring sources and eligibility assumptions</summary><p>NDRT is an Irish company limited by guarantee, not currently a registered charity, operating across both the Nanny and Delvin catchments (Meath and Fingal). Grants may require cash up front, insurance, tax clearance, a track record, geographic eligibility or a partner. Status is calculated against published deadlines; always check the official page before applying.</p><div id="sourceList"></div></details></section></main><footer id="contact" class="site-footer">
+<div class="board-deadline-panel"><h2>Next 3 deadlines</h2><ul id="boardDeadlines" aria-live="polite"><li>Loading…</li></ul></div><p id="fundingUpdated">Loading funding register…</p></section>
+<template id="boardFundingHistoryTemplate"><details class="board-panel" id="funding-history"><summary><strong>Funding history and follow-up</strong></summary><p>Past applications, awards and receipts can be recorded in the programme details and application finance section. <a href="../funding/peers/">Compare published funding records</a>. Import your existing Board plan if available.</p></details></template></main><footer id="contact" class="site-footer">
   <!-- NDRT STANDARD FOOTER START -->
   <div class="shell footer-grid">
     <div>
@@ -126,10 +105,10 @@
         Nanny-Delvin Rivers Trust.
         <a href="https://doi.org/10.5281/zenodo.21777313"
            target="_blank"
-           rel="noopener noreferrer">Versioned release archived on Zenodo</a>.
+           rel="noopener noreferrer">Earlier release archived on Zenodo</a>.
       </p>
     </div>
   </div>
   <!-- NDRT STANDARD FOOTER END -->
-<p style="font-size:.77rem;text-align:center;padding:8px;color:#425b50">Website release v4.1 · 24 Dec 2026</p></footer>
-<script src="access.js?v=1" defer></script></body></html>
+<p style="font-size:.77rem;text-align:center;padding:8px;color:#425b50">Website release v7.5.3 Web · 26 Dec 2026</p></footer>
+<script src="access.js?v=753" defer></script></body></html>
