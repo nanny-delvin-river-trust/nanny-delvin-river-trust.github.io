@@ -84,3 +84,35 @@ assert not preliminary_signals("Funding budget €60,000. This is not a grant ca
 assert screened["screening"]["version"]==2
 assert staff["screen"]["provisional"]["objective"] in ("sustainable","community")
 print("PASS v7.5.6: provisional hierarchy, cap signals separated from programme budget, charity and exclusion signals.")
+
+
+# Automatic source extension is separate from curator-owned source registry.
+from refresh_ndrt_funding import public_url, read_extensions, rotate_sources, source_scan_metadata, AUTO_SOURCE_BUDGET, public_dns
+assert not public_url("https://127.0.0.1/funding")
+assert not public_url("https://sub.local/funding")
+assert not public_url("https://user@example.org/funding")
+assert not public_url("https://example.org:8080/funding")
+assert not public_url("https://bad..example.org/funding")
+assert not public_url("http://example.org/funding")
+assert public_url("https://www.example.org/funding")
+provider=lambda n: {"name":f"Official conservation provider {n}","url":f"https://provider{n}.example.org/grants","evidence_url":f"https://provider{n}.example.org/about","reason":"Irish nonprofit conservation eligibility (fixture)","checked":"2026-12-26","added_at":"2026-12-26T11:00:00Z"}
+network={"schema":1,"sources":{f"auto-{i}":provider(i) for i in range(AUTO_SOURCE_BUDGET+3)}}
+network["sources"]["auto-unsafe"]={**provider(50),"url":"https://127.0.0.1/grants"}
+network["sources"]["auto-duplicate"]={**provider(51),"url":sources[0]["url"]}
+network["sources"]["auto-missing"]={**provider(52),"evidence_url":""}
+extension=read_extensions(network,sources,now)
+assert len(extension)==AUTO_SOURCE_BUDGET+3
+batch=rotate_sources(sources,extension,{})
+assert len(batch)==len(sources)+AUTO_SOURCE_BUDGET
+payload={"sources":[{"id":s["id"],"status":"Scanned: 0 candidate links"} for s in batch]}
+source_scan_metadata(payload,sources+extension,batch,{},now)
+next_batch=rotate_sources(sources,extension,payload)
+assert {s["id"] for s in extension if s not in batch}.issubset({s["id"] for s in next_batch})
+assert len(payload["sources"])==len(sources)+len(extension)
+assert payload["source_network"]["automatic"]==len(extension)
+assert read_extensions({"schema":1,"sources":[]},sources,now)==[]
+from unittest.mock import patch
+public_dns.cache_clear()
+with patch("refresh_ndrt_funding.socket.getaddrinfo",return_value=[(2,1,6,"",("10.0.0.1",443))]):assert not public_dns("malicious.example.org")
+public_dns.cache_clear()
+print("PASS v7.5.8 automatic provider vetting, stable deduplication, rotation fairness, source health, private-address rejection.")
