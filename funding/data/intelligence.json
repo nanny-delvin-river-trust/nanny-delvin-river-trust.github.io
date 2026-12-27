@@ -8,6 +8,22 @@
       "reason": "International nonprofit conservation grants; inland waters, wetlands and non-urban conservation relevant to NDRT. Official March 2027 round announced.",
       "checked": "2026-12-26",
       "added_at": "2026-12-26T17:36:03Z"
+    },
+    "auto-open-rivers-programme": {
+      "name": "European Open Rivers Programme · grant calls",
+      "url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "evidence_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf",
+      "reason": "Three annual calls for small barrier removal, specifically eligible registered Irish nonprofit organisations for A2/A3/A4/B; Ireland excluded from A1. February–March 2027 window confirmed.",
+      "checked": "2026-12-27",
+      "added_at": "2026-12-27T08:56:02Z"
+    },
+    "auto-rethink-ireland-funds": {
+      "name": "Rethink Ireland · Open Funds",
+      "url": "https://rethinkireland.ie/open-funds/",
+      "evidence_url": "https://rethinkireland.ie/current_fund/sustainability-step-up-fund/",
+      "reason": "Irish social innovation funder has supported grassroots nonprofits in environmental stewardship and biodiversity restoration through Sustainability Step-Up. That round is closed, no open funds on 27 Dec; future eligibility needs confirmation.",
+      "checked": "2026-12-27",
+      "added_at": "2026-12-27T08:56:02Z"
     }
   },
   "programmes": {
@@ -23,6 +39,178 @@
       "windows": [],
       "retirement_evidence": "",
       "successor_url": ""
+    },
+    "rbms-csf-2027": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-27",
+      "next_review": "2027-02-01",
+      "programme_url": "https://riverbasin.ie/river-basin-management-service-launches-catchment-support-fund-2027/",
+      "source_url": "https://consult.riverbasin.ie/sites/default/files/uploads/webform/107/RBMS%20Catchment%20Support%20Fund%202027%20review%20Guidelines..pdf",
+      "reason": "2027 Stream 2 closed 16 Nov 2026; guideline p.9 states 23:30 but portal header shows 23:50; exact final closing time uncertain. 2028 application envisaged (p.10), subject to budget; 2027 results expected week of 1 Feb.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-11-16",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "required",
+        "unpaid_directors": "required",
+        "director_operational_pay": "unknown",
+        "source_url": "https://consult.riverbasin.ie/sites/default/files/uploads/webform/107/RBMS%20Catchment%20Support%20Fund%202027%20review%20Guidelines..pdf",
+        "checked": "2026-12-27",
+        "finding": "2027 Stream 2 eligibility p.6 requires constitution to prohibit director remuneration. Pp.7–9 fund staff including administrative roles with fair recruitment; separate director employment not expressly settled. Linked recruitment PDF inaccessible; ask RBMS. No inference about future rounds."
+      }
+    },
+    "rbms-csf-stream1": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-27",
+      "next_review": "2027-02-01",
+      "programme_url": "https://riverbasin.ie/river-basin-management-service-launches-catchment-support-fund-2027/",
+      "source_url": "https://consult.riverbasin.ie/sites/default/files/uploads/webform/107/RBMS%20Catchment%20Support%20Fund%202027%20review%20Guidelines..pdf",
+      "reason": "Stream 1 closed 16 Nov 2026, guideline says 23:30, portal header 23:50. Core non-project running costs supported. Programme guide envisages 2028 application subject to funding; no next deadline.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-11-16",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://consult.riverbasin.ie/sites/default/files/uploads/webform/107/RBMS%20Catchment%20Support%20Fund%202027%20review%20Guidelines..pdf",
+        "checked": "2026-12-27",
+        "finding": "2027 Stream 1 pp.4–5 requires established constitution and organisation bank account; director remuneration prohibition appears under Stream 2 eligibility (p.6), not Stream 1. No express exemption or separate director employment rule; ask RBMS."
+      }
+    },
+    "heritage-hosf-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-27",
+      "next_review": "2027-01-15",
+      "programme_url": "https://www.heritagecouncil.ie/news/news-features/1-8m-in-funding-available-as-heritage-council-opens-scheme-supporting-heritage-focused-organisations",
+      "source_url": "https://www.heritagecouncil.ie/content/files/HOSF-Guide-2027.pdf",
+      "reason": "2027 guide confirms 22 Jan at 17:00, core operations/staffing for qualifying independent regional heritage CLGs; applicant must demonstrate heritage role in two or more local authorities. Eligibility and award not assumed.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-01-22",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "required",
+        "unpaid_directors": "required",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.heritagecouncil.ie/content/files/HOSF-Guide-2027.pdf",
+        "checked": "2026-12-27",
+        "finding": "2027 guide eligibility p.3 requires constitutional prohibition of director remuneration; core staffing eligible. Separate operational employment by a director not expressly addressed; seek funder clarification."
+      }
+    },
+    "rbms-cwdf-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-27",
+      "next_review": "2027-01-11",
+      "programme_url": "https://riverbasin.ie/cwdf/",
+      "source_url": "https://consult.riverbasin.ie/en/content/community-water-development-fund-grant-application-form-2027",
+      "reason": "Application portal confirms 18 Jan 2027, 23:30, direct water-quality projects and minimum €5,000; medium and larger awards described. The linked full 2027 guidance PDF returned access challenge; deadline confirmed; not a new costs assessment.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-01-18",
+          "time": "23:30"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://consult.riverbasin.ie/en/content/community-water-development-fund-grant-application-form-2027",
+        "checked": "2026-12-27",
+        "finding": "Official 2027 portal sets project criteria but does not state director remuneration rules; linked checklist/guidelines PDF inaccessible on recheck. Prior cost exclusions do not establish organisational director-pay rules. Ask RBMS; unknown."
+      }
+    },
+    "epa-sponsorship-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-27",
+      "next_review": "2027-01-08",
+      "programme_url": "https://www.epa.ie/who-we-are/corporate-sponsorship/",
+      "source_url": "https://www.epa.ie/who-we-are/corporate-sponsorship/",
+      "reason": "All five 2027 deadline dates confirmed on EPA sponsorship page; form must be submitted 12 weeks ahead of event. Closing times not specified; linked 2027 Word form was inaccessible.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-01-15",
+          "time": ""
+        },
+        {
+          "date": "2027-03-19",
+          "time": ""
+        },
+        {
+          "date": "2027-06-18",
+          "time": ""
+        },
+        {
+          "date": "2027-09-17",
+          "time": ""
+        },
+        {
+          "date": "2027-11-19",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.epa.ie/who-we-are/corporate-sponsorship/",
+        "checked": "2026-12-27",
+        "finding": "2027 published sponsorship criteria specify activity, rationale and environmental messaging; no explicit director pay terms located. Linked 2027 Word application unavailable for inspection. Separate operational pay not verified; ask EPA."
+      }
+    },
+    "board-e9113d98": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-27",
+      "next_review": "2027-01-22",
+      "programme_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "source_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+      "reason": "2027 financial event sponsorship Award limits by category; official deadline 29 Jan (submit before date; exact time unconfirmed). Awareness/conservation event cap €1,000; nonfinancial applications any time. No NDRT salary support established.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-01-29",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
+        "checked": "2026-12-27",
+        "finding": "2027 programme eligibility, application guidance and published terms give event and organiser conditions; no express constitutional prohibition, unpaid director requirement or separate director employment terms located. Login-only application and award conditions not assessed; ask IFI."
+      }
     }
   }
 }
