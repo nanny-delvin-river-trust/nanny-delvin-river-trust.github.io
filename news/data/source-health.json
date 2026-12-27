@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-26T19:14:51.194101+00:00",
-  "latest_generated_at": "2026-12-26T19:14:15.322228+00:00",
+  "generated_at": "2026-12-27T11:54:39.495563+00:00",
+  "latest_generated_at": "2026-12-27T11:54:27.837594+00:00",
   "total_items": 115,
   "total_sources": 33,
-  "sources_active": 21,
-  "sources_checked_no_current_items": 8,
-  "sources_failed": 4,
+  "sources_active": 22,
+  "sources_checked_no_current_items": 9,
+  "sources_failed": 2,
   "items_by_section": {
     "research-papers": 36,
-    "grants-opportunities": 14,
+    "grants-opportunities": 16,
     "planning-infrastructure": 22,
-    "ireland-catchment-practice": 14,
+    "ireland-catchment-practice": 12,
     "waterbody-evidence-alerts": 29
   },
   "annotation_coverage": {
     "action_relevance": 115,
     "pressure_categories": 115,
     "local_relevance": 79,
-    "opportunity_fit": 16,
-    "research_use_type": 59
+    "opportunity_fit": 17,
+    "research_use_type": 58
   },
-  "archive_snapshots": 144,
+  "archive_snapshots": 145,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -34,7 +34,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 10,
-      "elapsed_ms": 45,
+      "elapsed_ms": 86,
       "error": null
     },
     {
@@ -48,8 +48,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 57,
-      "elapsed_ms": 60,
+      "discovered_hint_count": 56,
+      "elapsed_ms": 115,
       "error": null
     },
     {
@@ -64,7 +64,7 @@
       "http_status": 200,
       "current_item_count": 7,
       "discovered_hint_count": 14,
-      "elapsed_ms": 43,
+      "elapsed_ms": 68,
       "error": null
     },
     {
@@ -78,8 +78,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 15,
-      "discovered_hint_count": 59,
-      "elapsed_ms": 59,
+      "discovered_hint_count": 58,
+      "elapsed_ms": 106,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 11,
-      "elapsed_ms": 40,
+      "elapsed_ms": 86,
       "error": null
     },
     {
@@ -108,8 +108,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 72,
-      "elapsed_ms": 64,
+      "discovered_hint_count": 74,
+      "elapsed_ms": 124,
       "error": null
     },
     {
@@ -123,8 +123,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 71,
-      "elapsed_ms": 62,
+      "discovered_hint_count": 68,
+      "elapsed_ms": 98,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 8,
+      "current_item_count": 5,
       "discovered_hint_count": 100,
-      "elapsed_ms": 72,
+      "elapsed_ms": 112,
       "error": null
     },
     {
@@ -153,8 +153,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 4,
-      "discovered_hint_count": 63,
-      "elapsed_ms": 63,
+      "discovered_hint_count": 65,
+      "elapsed_ms": 100,
       "error": null
     },
     {
@@ -169,7 +169,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 62,
+      "elapsed_ms": 130,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 50,
-      "elapsed_ms": 59,
+      "elapsed_ms": 96,
       "error": null
     },
     {
@@ -197,9 +197,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 2,
-      "discovered_hint_count": 80,
-      "elapsed_ms": 65,
+      "current_item_count": 1,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 121,
       "error": null
     },
     {
@@ -210,12 +210,12 @@
       "scope": "ireland biodiversity invasive ecology",
       "url": "https://biodiversityireland.ie/",
       "host": "biodiversityireland.ie",
-      "status": "failed",
-      "http_status": null,
+      "status": "checked-no-current-items",
+      "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 25193,
-      "error": "HTTPSConnectionPool(host='biodiversityireland.ie', port=443): Read timed out. (read timeout=25)"
+      "discovered_hint_count": 94,
+      "elapsed_ms": 790,
+      "error": null
     },
     {
       "id": "birdwatch-ireland-news",
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 352,
-      "elapsed_ms": 1420,
+      "elapsed_ms": 569,
       "error": null
     },
     {
@@ -243,8 +243,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 48,
-      "elapsed_ms": 52,
+      "discovered_hint_count": 47,
+      "elapsed_ms": 80,
       "error": null
     },
     {
@@ -259,7 +259,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 76,
-      "elapsed_ms": 64,
+      "elapsed_ms": 134,
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 51,
-      "elapsed_ms": 55,
+      "elapsed_ms": 90,
       "error": null
     },
     {
@@ -289,7 +289,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 10,
-      "elapsed_ms": 39,
+      "elapsed_ms": 82,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 23,
-      "elapsed_ms": 42,
+      "elapsed_ms": 90,
       "error": null
     },
     {
@@ -319,7 +319,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 48,
-      "elapsed_ms": 50,
+      "elapsed_ms": 99,
       "error": null
     },
     {
@@ -332,9 +332,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
+      "current_item_count": 3,
       "discovered_hint_count": 48,
-      "elapsed_ms": 54,
+      "elapsed_ms": 88,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 43,
-      "elapsed_ms": 49,
+      "elapsed_ms": 82,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 403,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 291,
+      "elapsed_ms": 349,
       "error": null
     },
     {
@@ -377,9 +377,9 @@
       "host": "lawaters.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 730,
+      "current_item_count": 2,
+      "discovered_hint_count": 117,
+      "elapsed_ms": 965,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 391,
+      "elapsed_ms": 385,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 866,
+      "elapsed_ms": 768,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 997,
+      "elapsed_ms": 973,
       "error": null
     },
     {
@@ -437,9 +437,9 @@
       "host": "www.heritagecouncil.ie",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 1,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 568,
+      "current_item_count": 4,
+      "discovered_hint_count": 84,
+      "elapsed_ms": 723,
       "error": null
     },
     {
@@ -454,7 +454,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2349,
+      "elapsed_ms": 2340,
       "error": null
     },
     {
@@ -466,10 +466,10 @@
       "url": "https://cinea.ec.europa.eu/programmes/life/calls-proposals_en",
       "host": "cinea.ec.europa.eu",
       "status": "failed",
-      "http_status": 429,
+      "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 678,
+      "elapsed_ms": 113,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 79,
+      "elapsed_ms": 66,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 15,
       "discovered_hint_count": 207,
-      "elapsed_ms": 586,
+      "elapsed_ms": 514,
       "error": null
     },
     {
@@ -510,11 +510,11 @@
       "scope": "practice reference",
       "url": "https://www.therrc.co.uk/news",
       "host": "www.therrc.co.uk",
-      "status": "failed",
-      "http_status": 403,
-      "current_item_count": 0,
-      "discovered_hint_count": 0,
-      "elapsed_ms": 455,
+      "status": "active",
+      "http_status": 200,
+      "current_item_count": 1,
+      "discovered_hint_count": 109,
+      "elapsed_ms": 945,
       "error": null
     }
   ]
