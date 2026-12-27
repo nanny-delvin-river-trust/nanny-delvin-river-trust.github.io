@@ -148,6 +148,118 @@
       "assessed_at": "2026-12-26T17:36:03Z",
       "programme_id": "board-794a6abe",
       "call_status": "watch"
+    },
+    "7a944db06e447a075b158d6ec": {
+      "title": "European Open Rivers Programme · Winter 2027 Call",
+      "lead_url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "source_url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "checked": "2026-12-27",
+      "added_at": "2026-12-27T08:55:19Z",
+      "assessed_at": "2026-12-27T08:55:19Z",
+      "programme_id": "",
+      "call_status": "watch",
+      "funder": "European Open Rivers Programme",
+      "decision": "conditional",
+      "eligibility": "Irish registered not-for-profit organisations may lead eligible dam-removal or preparatory projects, independently of charitable status. NDRT's nonprofit documentation, track record, financial capacity and a qualifying identified barrier with owner and authority support must be established. Ireland is expressly excluded from A1 identification grants.",
+      "criteria": [
+        {
+          "label": "Applicant / charity",
+          "status": "conditional",
+          "finding": "A registered not-for-profit organisation or charity can lead; verify NDRT's nonprofit legal status and ability to coordinate.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Geography",
+          "status": "yes",
+          "finding": "Ireland is eligible for A2/A3/A4/B under the published guide; Ireland is specifically excluded from A1.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Activity",
+          "status": "conditional",
+          "finding": "A2 prepares a specific known barrier for full removal; A3 funds removal, A4 follows prior ORP preparation; B prepares removal funded elsewhere. Next round category availability needs confirmation.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Ecological benefit",
+          "status": "conditional",
+          "finding": "Target substantial longitudinal connectivity, generally 10 km upstream; shorter lengths need exceptional ecological justification; full vertical removal, not a fish pass.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Track record and finance",
+          "status": "conditional",
+          "finding": "Environmental restoration experience, legitimate applicant, three years' accounts, steady income and capacity proportionate to award expected.",
+          "source_url": "https://openrivers.eu/grants/frequently-asked-questions/"
+        },
+        {
+          "label": "Support and consents",
+          "status": "conditional",
+          "finding": "Secure owner and authority support before applying; consult relevant river basin managers; assess permissions and community acceptance.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Match",
+          "status": "yes",
+          "finding": "No general mandatory match for nonprofit applicants; co-funding strengthens bids. Category B needs another demolition funder; public lead applicants face different terms.",
+          "source_url": "https://openrivers.eu/grants/frequently-asked-questions/"
+        },
+        {
+          "label": "Insurance",
+          "status": "conditional",
+          "finding": "Public liability cover required for implementation; related project insurance can be budgeted.",
+          "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf"
+        },
+        {
+          "label": "Duration and payment",
+          "status": "conditional",
+          "finding": "Aim for delivery within 12 months; payments generally staged at contract, interim and final report. No pre-award expenditure.",
+          "source_url": "https://openrivers.eu/grants/frequently-asked-questions/"
+        },
+        {
+          "label": "Call timing",
+          "status": "yes",
+          "finding": "Official application page announces 1 February–5 March 2027; applications not yet accepted. Closing time not published there.",
+          "source_url": "https://openrivers.eu/grants/apply-for-a-grant/"
+        }
+      ],
+      "amount": "A2/A3/A4/B: no published maximum for most grants; case-specific value-for-money budget. €100,000 A1 cap is irrelevant to Ireland. No round pot stated.",
+      "deadline": "2027-03-05",
+      "deadline_time": "",
+      "scope": "Preparation for and complete removal of identified man-made longitudinal barriers to restore natural river connectivity. No A1 in Ireland, partial lowering, fishways, equipment purchases or unrelated standalone monitoring. Simple project monitoring may qualify.",
+      "coverage": {
+        "admin": {
+          "status": "no",
+          "finding": "Project-specific grant only; expenditure must be necessary to complete the approved barrier removal project, not general Trust administration."
+        },
+        "project_staff": {
+          "status": "yes",
+          "finding": "Official FAQ explicitly includes project staff and subcontractor costs in typical budgets; approval depends on necessity and value."
+        },
+        "project_admin": {
+          "status": "unknown",
+          "finding": "Necessary project activities are budgeted; separate administrative salary or indirect overhead treatment not expressly established. Ask before budgeting."
+        },
+        "running": {
+          "status": "no",
+          "finding": "General Trust overheads are outside the project-only scope; project-specific insurance may be included."
+        }
+      },
+      "objective": "restoration",
+      "priority": "Medium",
+      "effort": "High; technical feasibility, landowner and public authority support, accounts, environmental evidence, permits pathway and staged delivery.",
+      "project_idea": "If a known obsolete weir or other longitudinal barrier in either catchment has credible ecological benefit and owner support, propose A2 feasibility/design and permissions for its complete removal, with IFI/RBMS and the relevant authority consulted. No suitable barrier or partner assumed.",
+      "action": "Screen existing barrier inventories with IFI/RBMS and identify one viable candidate with owner/authority support; confirm A2 availability and cost/governance terms when the 1 February call opens.",
+      "contact": "applications@openrivers.eu",
+      "evidence_note": "Official application page confirms 1 Feb opening (13:00 CET) and 5 Mar closing date. Current linked October 2026 Information Guide, grant categories, FAQ and portal reviewed. Portal displays an old round and templates not accessible through research tool; 2027 category availability, exact closing time, funding and specific terms require recheck when open. No NDRT site, accounts, capacity, permission or award assumed.",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf",
+        "checked": "2026-12-27",
+        "finding": "Information Guide sections 3.1–3.3 and FAQ state nonprofit eligibility and project staff cost scope, but no express director remuneration or separate director employment rule located. Ask funder; NDRT constitution and remuneration arrangements unverified."
+      }
     }
   }
 }
