@@ -24,6 +24,14 @@
       "reason": "Irish social innovation funder has supported grassroots nonprofits in environmental stewardship and biodiversity restoration through Sustainability Step-Up. That round is closed, no open funds on 27 Dec; future eligibility needs confirmation.",
       "checked": "2026-12-27",
       "added_at": "2026-12-27T08:56:02Z"
+    },
+    "auto-lush-charity-pot": {
+      "name": "Lush Charity Pot · UK and Ireland",
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "evidence_url": "https://www.lush.com/ie/en/a/you-and-lush-have-donated-100m",
+      "reason": "Relaunched 1 Nov 2026 rolling grant for small volunteer-led grassroots organisations; non-charities expressly eligible in principle, environmental campaigning targeting causes of harm relevant to river protection. Salary-primary application ruled out; income and ethical conditions apply.",
+      "checked": "2026-12-28",
+      "added_at": "2026-12-28T08:58:07Z"
     }
   },
   "programmes": {
@@ -210,6 +218,152 @@
         "source_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme",
         "checked": "2026-12-27",
         "finding": "2027 programme eligibility, application guidance and published terms give event and organiser conditions; no express constitutional prohibition, unpaid director requirement or separate director employment terms located. Login-only application and award conditions not assessed; ask IFI."
+      }
+    },
+    "carranstown-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-27",
+      "programme_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/carranstown-environmental-projects-grant-scheme",
+      "source_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/carranstown-environmental-projects-grant-scheme",
+      "reason": "Council confirms 5 Feb 2027 at 17:00. Community benefit to defined Carranstown/Duleek district required; public-space environmental improvements qualify. General annual scheme guidelines exclude operating costs (§3.4). Attached form labelled 2026; obtain correct form before submission. No new location or award assumed.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-02-05",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/carranstown-environmental-projects-grant-scheme",
+        "checked": "2026-12-28",
+        "finding": "Current call identifies community groups (not solely charities); published general scheme guidelines §§3.4,6 require formal group evidence and exclude ordinary operational expenses. No explicit director-pay rule located. Current attachment form labelled 2026, so confirm 2027 form and whether separate director service costs are permitted."
+      }
+    },
+    "meath-lep-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-27",
+      "programme_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/local-enhancement-programme-2027",
+      "source_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/local-enhancement-programme-2027",
+      "reason": "Meath deadline 4 Mar 2027 at 17:00. Capital and eligible current costs paid in calendar 2026; county pot €222,535.73, not individual award. Employment/project-management costs excluded from capital, current cost list excludes salaries. Local applicant cap not established.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-03-04",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/local-enhancement-programme-2027",
+        "checked": "2026-12-28",
+        "finding": "2027 call Capital Funding expressly excludes employment and project-management costs; Current Funding permits only enumerated 2026 expenditure, not salaries. This is a cost exclusion, not proof of an organisational director-pay ban. Separate fees/consultancy by directors and constitutional rules unknown; linked 2027 Word forms/guidelines not retrievable."
+      }
+    },
+    "bim-flag-ne-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-06",
+      "programme_url": "https://bim.ie/flag-north-east/",
+      "source_url": "https://bim.ie/fisheries/funding/fisheries-local-action-groups-flags/",
+      "reason": "Call 18 Nov 2026–17 Feb 2027, 17:00. Community organisations must be CRO-registered legal entities; charity category distinct. Generally site within 10 km of coast; North East table lists up to 80% aid and €300k cap for public-good community category (verify individual calculation); relevant regional workshop 6 Jan.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-02-17",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://bim.ie/fisheries/funding/fisheries-local-action-groups-flags/",
+        "checked": "2026-12-28",
+        "finding": "Current linked 25-page applicant guide, ineligible expenditure list and Who can apply distinguish CRO community groups from registered charities; no express constitutional prohibition or unpaid-director/paid director role criterion located. Unrelated consultancy is ineligible; project staff and director-specific contractual terms unconfirmed. Ask FLAG officer."
+      }
+    },
+    "erasmus-ka210-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-27",
+      "programme_url": "https://www.leargas.ie/application-process/deadlines/",
+      "source_url": "https://www.leargas.ie/application-process/deadlines/",
+      "reason": "Léargas 2027 Adult Education Small-scale Partnerships deadline 9 Mar at 11:00 Irish time; no additional Irish KA210 Adult Education round announced (optional EU 5 Oct is not confirmed here). €30k/€60k project lump sum; minimum two organisations across two programme countries, adult education purpose and capacity.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-03-09",
+          "time": "11:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/small-scale-partnerships",
+        "checked": "2026-12-28",
+        "finding": "2027 Programme Guide Small-scale Partnerships eligibility allows public or private organisations; eligible project lump sum is not unrestricted payroll. Part C says grant agreement controls contractual/financial provisions. No specific director-pay/constitution restriction or express permission for separate director employment established in reviewed criteria. Check Léargas grant agreement before budgeting."
+      }
+    },
+    "ien-core": {
+      "state": "uncertain",
+      "basis": "official_membership_criteria_no_current_grant_call",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-11",
+      "programme_url": "https://ien.ie/",
+      "source_url": "https://www.ien.ie/app/uploads/2025/12/Eligibility-criteria-for-an-organisation-seeking-or-renewing-membership-of-the-Irish-Environmental-Network.pdf",
+      "reason": "Current IEN membership criteria linked from its Members page require charity registration/Charities Governance Code, national remit, incorporated 18 months, independence and tax clearance (items 2–5,7–10). NDRT's non-charity status is an actual barrier for membership. No public direct member-core 2027 call or application window established; not retired.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.ien.ie/app/uploads/2025/12/Eligibility-criteria-for-an-organisation-seeking-or-renewing-membership-of-the-Irish-Environmental-Network.pdf",
+        "checked": "2026-12-28",
+        "finding": "Membership criteria 2–3 require registered constitution and charity registration/Governance Code compliance; 8–9 impose board independence and appointment constraints. Neither membership criteria nor a public 2027 core-grant agreement explicitly establishes the three director-remuneration questions. Do not equate charity/code compliance with a specific director-pay prohibition; ask IEN."
+      }
+    },
+    "rbms-small": {
+      "state": "recurring",
+      "basis": "official_recurring_portal_between_rounds",
+      "checked": "2026-12-28",
+      "next_review": "2027-01-11",
+      "programme_url": "https://riverbasin.ie/small-grants-and-events-scheme/",
+      "source_url": "https://consult.riverbasin.ie/en/content/lawpro-small-grants-and-events-scheme-2026",
+      "reason": "Linked 2026 application portal closed 2 Nov 2026 at 15:00; 2027 CWDF application page describes Small Grants as available year-round for projects below €5k, but no live 2027 form found. Ask local CWO before application; scheme not retired. Previous 2026 staffing exclusions not assumed for future call.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://consult.riverbasin.ie/en/content/community-water-development-fund-grant-application-form-2027",
+        "checked": "2026-12-28",
+        "finding": "Current 2027 CWDF page confirms small-grant route but no current-specific governance provisions or live 2027 form. Prior 2026 guide excludes salaries/overheads for any applicant; not evidence of constitutional prohibition or separate paid-director restriction for 2027. Ask CWO for current terms."
       }
     }
   }
