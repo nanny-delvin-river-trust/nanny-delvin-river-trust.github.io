@@ -1,4 +1,4 @@
-const CACHE_NAME = "ndrt-site-v20-board-web-753";
+const CACHE_NAME = "ndrt-site-v21-board-web-7510";
 const BASE = self.registration.scope;
 
 const CORE_PATHS = [

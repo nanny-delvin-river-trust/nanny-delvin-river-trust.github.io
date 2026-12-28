@@ -18,7 +18,7 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(el('boardMain').hidden,true);assert.match(el('boardAccessStatus').textContent,/not recognised/);
  el('boardCode').value='NDRT';el('boardAccessForm').submit({preventDefault(){}});await tick();
  assert.equal(el('boardMain').hidden,false);assert.equal(el('boardGate').hidden,true);
- assert.deepEqual(loaded, ['funding-register.js?v=759','funding-plan.js?v=759']);
+ assert.deepEqual(loaded, ['funding-register.js?v=7510','funding-plan.js?v=7510']);
  let key='ndrt-funding-board-plan-v1',a=JSON.stringify({version:1,members:['','','',''],items:{a:{considered:true}}});
  assert.equal(window.NDRTLocalPlan.getItem(key),null);
  window.NDRTLocalPlan.setItem(key,a);assert.equal(local.get('ndrt-web:'+key),a);
@@ -45,14 +45,18 @@ const tick=()=>new Promise(r=>setImmediate(r));
  const path=require('node:path');
  const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
  const db=JSON.parse(read('funding/data/programmes.json')),file={"schema":1,"records":{"1fb941eee18e64a819c844d1":{"title":"IFI Sponsorship Programme 2027","lead_url":"https://www.fisheriesireland.ie/news/media-releases/ifi-launches-its-60000-sponsorship-programme-for-2027","source_url":"https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme","checked":"2026-12-26","funder":"Inland Fisheries Ireland","decision":"conditional","eligibility":"A constituted river trust could be considered for a fisheries awareness or conservation event; direct applicant and event eligibility must be confirmed by IFI.","criteria":[{"label":"Organisation","status":"conditional","finding":"Groups, clubs, associations and other suitable bodies may receive support; ask whether NDRT as a CLG can apply directly."},{"label":"Registered charity","status":"unknown","finding":"Registered charity status is not specified in the published criteria; do not assume exemption."},{"label":"Activity","status":"yes","finding":"Fisheries conservation, awareness and education events are explicitly within scope."},{"label":"Geography","status":"conditional","finding":"A Nanny–Delvin event in Ireland is plausibly within the programme; confirm location and activity with IFI."},{"label":"Operational conditions","status":"conditional","finding":"Confirm public liability cover, biosecurity and child safeguarding if relevant; submit event reporting and claim documentation."},{"label":"Angling partner","status":"unknown","finding":"No universal requirement for an angling-club partner is stated; ask IFI about direct river-trust applications and, if useful, a local partner."}],"amount":"Up to €1,000 per fisheries awareness/conservation event (not the full €60,000 programme budget).","deadline":"2027-01-29","deadline_time":"","scope":"Event sponsorship for fisheries awareness, conservation, education and relevant angling initiatives; optional IFI assistance, subject to availability.","coverage":{"admin":{"status":"unknown","finding":"No evidence that general Trust administration or salary is covered."},"project_staff":{"status":"unknown","finding":"IFI can provide its own personnel; this is not funding for an NDRT employee. Ask about paid delivery costs."},"project_admin":{"status":"unknown","finding":"Event-specific administrative costs are not expressly established."},"running":{"status":"unknown","finding":"Not a general core-running-cost grant."}},"objective":"community","priority":"Medium","effort":"Low–moderate","project_idea":"Nanny–Delvin River Ecology and Fisheries Awareness Day: habitat education, water-quality demonstrations, biosecurity and river stewardship, potentially at Sonairte if agreed.","action":"Ask IFI whether a constituted river trust can apply directly for a conservation/awareness event; confirm eligible event costs and insurance before preparing a bid.","contact":"sponsorship@fisheriesireland.ie","evidence_note":"Official 2027 scheme criteria checked 26 Dec 2026. Individual eligibility and award remain unconfirmed; the €1,000 cap is specific to awareness/conservation activities.","added_at":"2026-12-26T17:20:02Z","assessed_at":"2026-12-26T17:20:02Z","call_status":"open","programme_id":"board-e9113d98"}}};
- const clock=Date.UTC(2026,11,26,18);class FixedDate extends Date{constructor(...a){super(...(a.length?a:[clock]))}static now(){return clock}}
+ const clock=Date.UTC(2026,11,28,14);class FixedDate extends Date{constructor(...a){super(...(a.length?a:[clock]))}static now(){return clock}}
  class El{constructor(){this.innerHTML='';this.textContent='';this.dataset={};this.events={};this.children=[];}addEventListener(e,cb){const old=this.events[e];this.events[e]=old?async(ev)=>{await old(ev);await cb(ev)}:cb}querySelector(){return null}querySelectorAll(){return []}append(){}}
  const root=new El();root.id='boardMain';let plan;const prefs=new Map(),storage=new Map();let counts=[];
  const window={innerWidth:1440,addEventListener(){},NDRTLocalPlan:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},localStorage:{getItem:k=>prefs.get(k),setItem:(k,v)=>prefs.set(k,v)},NDRTFundingStatus:p=>p.status,NDRTUpdateFundingSummary:p=>{counts=p}};
  const document={querySelector:()=>root,getElementById:()=>null,createElement:()=>{plan=new El();return plan}};
  const ctx=vm.createContext({document,window,URL,Intl,Date:FixedDate,console,DB:db,alert:()=>{},confirm:()=>true});
+ const registerWindow={};vm.runInNewContext(read('board/funding-register.js'),{window:registerWindow,document,URL,Intl,Date:FixedDate,console,fetch:()=>new Promise(()=>{})});
+ window.NDRTDeadlineTime=registerWindow.NDRTDeadlineTime;window.NDRTFundingStatus=registerWindow.NDRTFundingStatus;
+ assert.equal(window.NDRTDeadlineTime({deadline:'2027-01-18',deadline_time:'23:30'}),Date.UTC(2027,0,18,23,30));
+ assert.equal(window.NDRTDeadlineTime({deadline:'2027-06-18',deadline_time:'17:00'}),Date.UTC(2027,5,18,16));
  let src=read('board/funding-plan.js');
- src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},setLife:j=>{lifecycleRecords=loadLifecycle(j)?.programmes||{};rebuildCatalogue();renderPlan()},loadLifecycle,isArchived,focusMatches,plannedAction,programmeStatus,scopeProgrammes,editItem,getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines,assessGovernance,governanceOf,governancePanel};})();");
+ src=src.replace(/\(window.NDRTProgrammes\|\|[\s\S]*?\n\}\)\(\);\s*$/,"globalThis.hooks={init:()=>{publicProgrammes=DB.programmes;rebuildCatalogue();renderPlan()},setFeed:j=>{fundingAssessments=loadAssessments(j)||{};rebuildCatalogue();renderPlan()},setLife:j=>{lifecycleRecords=loadLifecycle(j)?.programmes||{};rebuildCatalogue();renderPlan()},loadLifecycle,isArchived,focusMatches,plannedAction,programmeStatus,scopeProgrammes,editItem,getCatalogue:()=>catalogue,getState:()=>state,item,task,makePlan,cleanPlanner,compareTasks,setBoardSort,addedStamp,addedLabel,fitHint,loadAssessments,printableReport,suggestedObjective,actualDeadlines,setConsidered,announcedWindow,windowNote,sourcedAssessment,assessGovernance,governanceOf,governancePanel};})();");
  vm.runInContext(src,ctx);const h=ctx.hooks;h.init();const before=h.getCatalogue().length;
  const hosf=h.getCatalogue().find(p=>p.id==='heritage-hosf-2027');
  assert.equal(h.assessGovernance(hosf,{constitution:'unknown',pay:'unknown'}).status,'conditional');
@@ -117,4 +121,68 @@ const tick=()=>new Promise(r=>setImmediate(r));
  const excluded=h.getCatalogue().find(r=>r.id===updated.id);assert(h.isArchived(excluded));assert.equal(h.programmeStatus(excluded),'Excluded');assert.equal(h.item(excluded).notes,'Keep Board history');
  console.log('PASS lifecycle retirement evidence, archive and local plan preservation, checked dates, exact URL binding, grouped safety, reopened and excluded history.');
  console.log('PASS automatic assessed integration, timestamp sorting, persistent revision, fit filtering, deduplication, source validation, explicit print selection and no separate strip.');
+ // Full public snapshot: enforce relationships that remain true as new entries
+ // are assessed, without hard-coding the growing catalogue's size.
+ const liveStore=new Map(),liveWindow={...window,NDRTLocalPlan:{getItem:k=>liveStore.get(k),setItem:(k,v)=>liveStore.set(k,v)},localStorage:{getItem:()=>null,setItem(){}},NDRTUpdateFundingSummary(){}};
+ const realRegister={};vm.runInNewContext(read('board/funding-register.js'),{window:realRegister,document,URL,Intl,Date,console,fetch:()=>new Promise(()=>{})});
+ liveWindow.NDRTDeadlineTime=realRegister.NDRTDeadlineTime;liveWindow.NDRTFundingStatus=realRegister.NDRTFundingStatus;
+ const liveCtx=vm.createContext({document,window:liveWindow,URL,Intl,Date,console,DB:db,alert:()=>{},confirm:()=>true});
+ vm.runInContext(src,liveCtx);const live=liveCtx.hooks;live.init();
+ const liveFeed=JSON.parse(read('funding/data/assessments.json'));
+ const accepted=live.loadAssessments(liveFeed);assert.equal(Object.keys(accepted).length,Object.keys(liveFeed.records).length,'No published source assessment may silently disappear');
+ live.setFeed(liveFeed);live.setLife(JSON.parse(read('funding/data/intelligence.json')));
+ const rows=live.getCatalogue();assert.equal(new Set(rows.map(p=>p.id)).size,rows.length);
+ assert.equal(rows.filter(p=>p.name===ifi.title).length,1);
+ assert(!rows.some(p=>['rbms-csf-stream1','rbms-csf-next'].includes(p.id)));
+ assert(!rows.some(p=>p.id==='cfi-biodiversity'));
+ for(const p of rows){
+   const dates=live.actualDeadlines(p);
+   assert.equal(new Set(dates).size,dates.length);
+   if(p.status!=='open'||live.isArchived(p)||p.lifecycle?.state==='uncertain')assert.equal(dates.length,0,p.name+' must not expose an active deadline');
+   if(liveWindow.NDRTFundingStatus(p)==='open')assert(dates.length,p.name+' must have a current deadline');
+ }
+ const upcoming=rows.find(p=>p.name.includes('European Open Rivers Programme'));
+ const lush=rows.find(p=>p.name.includes('Lush Charity Pot'));
+ assert(upcoming,'Direct Open Rivers assessment was lost');assert(lush,'Direct Lush Charity Pot assessment was lost');
+ if(upcoming.automatic_assessment){
+  const u=upcoming.automatic_assessment;
+  const lead={title:u.title,url:u.lead_url,screen:{deadline_signals:u.deadline?[u.deadline]:[]}};
+  assert(live.sourcedAssessment(lead),'Direct assessment should link to the same official lead');
+  assert.equal(live.sourcedAssessment({...lead,screen:{deadline_signals:['2099-01-01']}}),null,'A new deadline cannot be hidden behind a prior assessment');
+ }
+ if(upcoming&&live.announcedWindow(upcoming)){
+   assert.equal(live.actualDeadlines(upcoming).length,0);
+   assert.match(live.windowNote(upcoming),/Announced window:.*not verified open/);
+   live.setConsidered(upcoming,true);assert.equal(live.task(upcoming).choice,'');assert.match(live.plannedAction(live.task(upcoming)),/Enquiry \/ preparation only/);live.setConsidered(upcoming,false);
+ }
+ // Test selection and printing with a real multi-window opportunity and a
+ // single-window opportunity. No accidental selection of alternate windows.
+ const epa=rows.find(p=>p.id==='epa-sponsorship-2027'), water=rows.find(p=>p.id==='rbms-cwdf-2027');
+ for(const p of rows)live.editItem(p).considered=false;
+ if(water&&live.actualDeadlines(water).length===1){
+   live.setConsidered(water,true);assert.equal(live.task(water).choice,live.actualDeadlines(water)[0]);assert.equal(live.task(water).deadlines.length,1);
+   const one=live.makePlan(live.cleanPlanner({focus:'my-plan',period:'12'}),true);
+   assert.equal(Object.values(one.groups).flat().length,1);assert.equal(Object.values(one.groups).flat()[0].id,water.id);
+   assert.match(live.printableReport(),/Community Water Development Fund/);
+   assert(!live.printableReport().includes('EPA Sponsorship'));
+   live.setConsidered(water,false);
+ }
+ if(epa&&live.actualDeadlines(epa).length>1){
+   const windows=live.actualDeadlines(epa);live.setConsidered(epa,true);assert.equal(live.task(epa).choice,'');assert.equal(live.task(epa).deadlines.length,0);
+   const i=live.editItem(epa);i.application_deadline=windows[1];assert.equal(live.task(epa).deadlines.length,1);
+   const one=live.makePlan(live.cleanPlanner({focus:'my-plan',period:'12'}),true),flat=Object.values(one.groups).flat();
+   assert.equal(flat.length,1);assert.equal(flat[0].deadline,windows[1]);
+   i.application_deadline='2026-01-01';i.action='Agree event scope';assert.equal(live.task(epa).choice,'');assert.match(live.plannedAction(live.task(epa)),/revalidate/);assert.match(live.plannedAction(live.task(epa)),/Agree event scope/);
+   live.setConsidered(epa,false);
+ }
+ // Future and past test fixtures continue to be covered even if the public
+ // grant dates are subsequently revised.
+ const fake={id:'fixture-watch',name:'Fixture',status:'watch',deadline:'2027-04-15',opens:'2027-03-01'};
+ assert.equal(h.actualDeadlines(fake).length,0);
+ assert.equal(h.actualDeadlines({...fake,status:'closed'}).length,0);
+ assert.equal(h.actualDeadlines({...fake,status:'open',lifecycle:{state:'uncertain',call_status:''}}).length,0);
+ assert.equal(h.actualDeadlines({...fake,status:'open'}).length,0);assert.equal(h.actualDeadlines({...fake,status:'open',opens:''}).length,1);
+ const liveCounts={catalogue:rows.length,fixed:rows.filter(p=>liveWindow.NDRTFundingStatus(p)==='open').length,rolling:rows.filter(p=>liveWindow.NDRTFundingStatus(p)==='rolling').length};
+ console.log('PASS public snapshot, timezone, watch-vs-open, single and multi-window selection, one printed row, stale selection warning:',JSON.stringify(liveCounts));
+
 }

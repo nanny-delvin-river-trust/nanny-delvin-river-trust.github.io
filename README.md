@@ -361,3 +361,36 @@ new provider: EOCA's announced March 2027 conservation funding round.
 The exact future closing date is unconfirmed and the entry is monitored,
 not marked open. No original programme is archived without funder evidence.
 No new host, secret, administrative review queue or extra scheduled task.
+
+### v7.5.10: verified application windows and release consistency
+
+The release footer, Board asset query versions and service-worker cache name
+are validated together by `scripts/test_site_release.py`. The current release
+preserves the existing browser-local plan and its stable programme IDs.
+
+The register accepts 24–64 hexadecimal assessment identifiers (including
+legacy direct-source records), or `direct-` plus 24 hexadecimal characters.
+Discovery alert IDs remain 24 hexadecimal characters. Source assessments
+with valid evidence are not silently dropped solely because a direct-source
+identifier has a different hash length. Direct assessments match discovered
+leads only by official URL and compatible round/deadline evidence; an altered
+deadline is not treated as already reviewed.
+
+A source-assessed prospective call may include an ISO `opens` date as well as
+its advertised closing date. It remains "Monitor" until the opening/status is
+verified. Closed and unconfirmed calls cannot expose an actionable application
+window. Selecting Consider on a new single-window opportunity selects that one
+date; multiple windows require explicit selection. Existing choices are not
+silently moved on a date revision, and printing still emits one row per selected
+programme. Saved notes, owners, objectives and history are retained. The
+scheduled scanner separates conflicting round years, avoids merging same-title
+unrelated dated calls, and does not carry a disappeared deadline through a
+successful detail refresh. Explicitly closed pages with future date signals
+remain for rechecking, not application.
+
+28 December 2026 verification: all eight fixed-deadline programmes in the
+current register matched the published funder dates at the time checked.
+European Open Rivers Programme announces 1 February–5 March 2027, but is not
+currently accepting applications. Dates and eligibility must be rechecked
+before an application is submitted. The scanner coverage is limited to
+accessible providers; absence of a lead is not evidence that no funding exists.

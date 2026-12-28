@@ -169,7 +169,7 @@ COMMUNITY=re.compile(r"\b(?:community|charit(?:y|ies|able)|non profit|not for pr
 STAFF=re.compile(r"\b(?:core (?:funding|costs|support)|operating costs|running costs|staff costs|staff salaries|salary costs|administration costs|capacity building|organisational development|coordinator|coordination costs)\b",re.I)
 CALL=re.compile(r"\b(?:open(?:s|ed)? (?:for |to )?applications|applications? (?:are |is |now )?open|inviting applications|invite[sd]? applications|call for (?:proposals|applications)|funding call|opens? (?:a |new )?(?:funding|grant) scheme|launch(?:es|ed)? (?:a |new |its )?(?:\d+ )?(?:[a-z]+ ){0,2}(?:fund|grant|sponsorship|scheme)|rolling applications|apply at any time)\b",re.I)
 ROLLING=re.compile(r"\b(?:rolling (?:basis|applications|deadline)|apply (?:at any time|throughout the year)|applications (?:accepted|open) year round|no fixed deadline)\b",re.I)
-CLOSED=re.compile(r"\b(?:applications (?:are |have )?(?:now |currently )?closed|no longer accepting applications|call (?:is |has )?closed)\b",re.I)
+CLOSED=re.compile(r"\b(?:applications (?:are |have )?(?:now |currently )?closed|(?:no longer|not|not currently|currently not) accepting applications|call (?:is |has )?closed)\b",re.I)
 AWARDS=re.compile(r"\b(?:list of awards|(?:grant|scheme|funding) recipients|grants paid|funding awarded|awarded to|impact stor(?:y|ies)|funding boost for \d+|announces? (?:\d+ )?community biodiversity grants|grants for \d+ new|funding for \d+ local community projects)\b",re.I)
 NOISE=re.compile(r"\b(?:webinar|slides from|powerpoint|information evenings|funding areas|funding opportunities|online grants system|funding criteria|general criteria|general guidance|guidelines for applicants|funding guidelines|funding report|nature restoration in ireland report|building the capacity to access eu funds|grants and initiatives|grants and subsidies|rural development grants|funding fisheries|european maritime (?:and )?fisheries fund|european maritime fisheries and aquaculture fund|leaders forum)\b",re.I)
 UNFIT=re.compile(r"\b(?:road improvements|architectural heritage|historic towns initiative|fota wildlife park|farm plan scheme|protected raised bog restoration incentive scheme|(?:residents association|tidy towns|equality and social inclusion|recreation and sport|festivals and events) community grant|lgbti)\b",re.I)
@@ -298,7 +298,12 @@ def classify(l,programmes,now,detail=None):
  if AWARDS.search(txt) or re.search(r"/stories/|/tag/",l["url"],re.I):return finish("filtered","Award, recipient list, impact story or tag, not a new call.")
  if NOISE.search(title) or re.search(r"\.(?:pdf|pptx?|docx?)(?:$|\?)",l["url"],re.I):return finish("filtered","Guidance, directory or supporting document; not a separate application.")
  if UNFIT.search(txt) or (detail or {}).get("restricted"):return finish("filtered","Scope or applicant wording points outside NDRT's remit; retained for audit.")
- if (dates and not future_dates and not (detail or {}).get("rolling")) or ((detail or {}).get("closed") and not future_dates):return finish("filtered","Published deadline signal has passed or page says applications closed.")
+ # A future date on an explicitly closed page may be the next round, an
+ # historical sidebar or a conflicting signal. Never present it as a new call.
+ if (detail or {}).get("closed"):
+  if future_dates or (detail or {}).get("rolling"):return finish("watch","Official page says applications are not currently accepted; a future or conflicting date needs rechecking.")
+  return finish("filtered","Official page says applications are closed.")
+ if dates and not future_dates and not (detail or {}).get("rolling"):return finish("filtered","Published deadline signal has passed.")
  if review.get("conditional_scope") and future_dates and max(future_dates)<=review.get("round_end",""):return finish("watch",review["scope_note"],25)
  if old_round and not future_dates and not (detail or {}).get("rolling"):return finish("filtered","Past-year round; no current deadline evidence.")
  if matches and l.get("kind")!="page_change" and not future_round:
@@ -330,7 +335,28 @@ def screen_feed(payload,programmes,now=None,previous=None):
   if l["screen"]["bucket"] not in ("shortlist","watch") or l.get("stale"):continue
   # Only merge watches into a shortlisted family when a matching candidate exists.
   groups.setdefault(l["screen"]["group"],[]).append(l)
+ # Do not merge distinct explicit annual rounds or conflicting same-title
+ # deadlines into one alert. A yearless programme landing page is ambiguous
+ # when several rounds are simultaneously present; leave it separately.
+ refined={}
  for group,rows in groups.items():
+  explicit={max(years(label_text(l))) for l in rows if years(label_text(l))}
+  by_round={}
+  for l in rows:
+   ys=years(label_text(l))
+   k=group+ (":"+str(max(ys)) if ys else ":undated") if len(explicit)>1 else group
+   by_round.setdefault(k,[]).append(l)
+  for k,round_rows in by_round.items():
+   # Known family aliases can legitimately show several windows. For unknown
+   # titles, separate links with disjoint explicit date sets rather than
+   # guessing that differently parameterised calls are duplicates.
+   distinct=[set(l["screen"]["deadline_signals"]) for l in round_rows if l["screen"]["bucket"]=="shortlist" and l["screen"]["deadline_signals"]]
+   conflict=not any(family_match(l,programmes)[0] for l in round_rows) and any(a.isdisjoint(b) for i,a in enumerate(distinct) for b in distinct[i+1:])
+   for l in round_rows:
+    refined_key=k+"|"+canonical(l["url"]) if conflict else k
+    l["screen"]["group"]=refined_key
+    refined.setdefault(refined_key,[]).append(l)
+ for group,rows in refined.items():
   candidates=[l for l in rows if l["screen"]["bucket"]=="shortlist"]
   if not candidates:continue
   rep=max(candidates,key=lambda l:(l["screen"]["score"],bool(years(label_text(l))),bool(l.get("detail")),l.get("first_seen",""),l["url"]))
@@ -368,8 +394,8 @@ def enrich_screening(payload,programmes,sources,old,now):
   for l,detail in zip(selected,executor.map(lambda l:check_detail(l,hosts,stamp),selected)):
    l["detail_attempted_at"]=stamp
    if detail:
-    # Retain earlier explicit deadline evidence if a page no longer exposes a parseable date.
-    if not detail["dates"] and l.get("detail",{}).get("dates"):detail["dates"]=l["detail"]["dates"]
+    # A successful recheck supersedes old automatic date signals. The
+    # previous snapshot remains in Git history, but is not current evidence.
     l["detail"]=detail
  return screen_feed(payload,programmes,now,old)
 

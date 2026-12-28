@@ -124,3 +124,36 @@ assert governance_signals("Payments to directors are not eligible.")["director_c
 assert not governance_signals("Eligible staffing and administration costs; board directors are encouraged to register.")
 assert detail_signals("<main>Applicants must have a constitution. The constitution must prohibit director remuneration.</main>",stamp)["preliminary"]["governance_signals"]
 print("PASS governance: explicit wording signals, no inference from silence or ordinary staffing eligibility.")
+
+# A closed or prospective call cannot be promoted just because its page
+# contains a future deadline. Keep contradictory evidence visible for review.
+closed_future=fixture("River conservation funding call","https://a.example/closed-future",
+ detail=detail_signals("<main>We are currently not accepting applications. The next closing date is 5 March 2027.</main>",stamp))
+assert closed_future["detail"]["closed"]
+assert classify(closed_future,[],now,closed_future["detail"])["bucket"]=="watch"
+# Two explicit years under one uncurated funder family are distinct rounds.
+first=fixture("IFI Sponsorship Programme 2027 opens for applications","https://fisheriesireland.ie/news/sponsorship-2027",
+ detail=detail_signals("<main>Closing date: 29 January 2027.</main>",stamp))
+second=fixture("IFI Sponsorship Programme 2028 opens for applications","https://fisheriesireland.ie/news/sponsorship-2028",
+ detail=detail_signals("<main>Closing date: 28 January 2028.</main>",stamp))
+feed=screen_feed({"generated_at":stamp,"leads":[first,second]},[],now)
+assert all(x["screen"]["bucket"]=="shortlist" for x in feed["leads"])
+assert len({x["screen"]["alert_key"] for x in feed["leads"]})==2
+# Generic same-title links with distinct query IDs and deadlines are not merged.
+a1=fixture("River restoration funding call","https://a.example/grants?id=1",detail=detail_signals("<main>Deadline: 20 January 2027.</main>",stamp))
+a2=fixture("River restoration funding call","https://a.example/grants?id=2",detail=detail_signals("<main>Deadline: 20 February 2027.</main>",stamp))
+out=screen_feed({"generated_at":stamp,"leads":[a1,a2]},[],now)
+assert sum(x["screen"]["bucket"]=="shortlist" for x in out["leads"])==2
+assert len({x["screen"]["alert_key"] for x in out["leads"]})==2
+# A fresh successful detail read without a date must not carry a previously
+# extracted date forward as if it were present on the current source.
+from refresh_ndrt_funding import enrich_screening
+previous_lead=fixture("River restoration funding call","https://a.example/grants",
+ detail=detail_signals("<main>Applications open. Deadline: 20 January 2027.</main>",stamp))
+refresh_now=now+dt.timedelta(days=1);refresh_stamp=refresh_now.isoformat()
+new_lead={**previous_lead,"last_seen":refresh_stamp}
+with patch("refresh_ndrt_funding.check_detail",return_value=detail_signals("<main>We are not currently accepting applications.</main>",refresh_stamp)):
+ refreshed=enrich_screening({"generated_at":refresh_stamp,"leads":[new_lead]},[],sources,{"leads":[previous_lead]},refresh_now)
+assert refreshed["leads"][0]["detail"]["dates"]==[]
+assert refreshed["leads"][0]["screen"]["bucket"]!="shortlist"
+print("PASS prospective/closed calls, distinct annual rounds, parameter-specific deadlines, and no stale deadline carry-forward.")
