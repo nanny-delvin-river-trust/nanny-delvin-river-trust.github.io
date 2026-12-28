@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:54:27.837594+00:00",
+  "generated_at": "2026-12-28T14:33:31.068628+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -40,13 +40,12 @@
       "source_name": "Nature-Based Solutions",
       "publisher": "Nature-Based Solutions",
       "section": "research-papers",
-      "theme": "water-quality",
+      "theme": "citizen-science",
       "tags": [
         "research",
         "ireland",
-        "water-quality",
-        "catchment",
-        "agriculture",
+        "citizen-science",
+        "monitoring",
         "open-access",
         "review",
         "ireland-first"
@@ -61,13 +60,12 @@
       "openalex_id": "https://openalex.org/W7252724688",
       "pressure_categories": [
         "water quality",
-        "agricultural runoff",
         "NbS / restoration",
         "citizen science / monitoring",
         "habitat / biodiversity"
       ],
       "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff, NbS / restoration."
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, NbS / restoration, citizen science / monitoring."
     },
     {
       "id": "4a091e9fa684a202",
@@ -88,7 +86,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "33 days old",
+      "freshness_label": "34 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
@@ -127,7 +125,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "38 days old",
+      "freshness_label": "39 days old",
       "pressure_categories": [
         "funding / grant"
       ],
@@ -163,7 +161,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "74 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -198,7 +196,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "75 days old",
+      "freshness_label": "76 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -240,7 +238,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "89 days old",
+      "freshness_label": "90 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -282,7 +280,7 @@
       ],
       "score": 100,
       "freshness_status": "fresh",
-      "freshness_label": "89 days old",
+      "freshness_label": "90 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -318,7 +316,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "104 days old · background",
+      "freshness_label": "105 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -353,7 +351,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "111 days old · background",
+      "freshness_label": "112 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -393,7 +391,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "117 days old · background",
+      "freshness_label": "118 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -434,7 +432,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "131 days old · background",
+      "freshness_label": "132 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -476,7 +474,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "146 days old · background",
+      "freshness_label": "147 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -511,7 +509,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "152 days old · background",
+      "freshness_label": "153 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -553,7 +551,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "192 days old · background",
+      "freshness_label": "193 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -664,7 +662,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "312 days old · background",
+      "freshness_label": "313 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -778,7 +776,7 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "495 days old · background",
+      "freshness_label": "496 days old · background",
       "pressure_categories": [
         "nutrients",
         "habitat / biodiversity",
@@ -917,11 +915,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2025 · 31 citations · open access",
+      "freshness_label": "2025 · 32 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.5334/cstp.754",
-      "cited_by_count": 31,
+      "cited_by_count": 32,
       "openalex_id": "https://openalex.org/W4406181415",
       "pressure_categories": [
         "water quality",
@@ -1232,11 +1230,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2020 · 98 citations · open access",
+      "freshness_label": "2020 · 99 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.1016/j.ecolind.2020.107030",
-      "cited_by_count": 98,
+      "cited_by_count": 99,
       "openalex_id": "https://openalex.org/W3093083521",
       "pressure_categories": [
         "water quality"
@@ -1371,11 +1369,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2020 · 497 citations · open access",
+      "freshness_label": "2020 · 498 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.2166/bgs.2020.932",
-      "cited_by_count": 497,
+      "cited_by_count": 498,
       "openalex_id": "https://openalex.org/W2999551343",
       "pressure_categories": [
         "NbS / restoration",
@@ -1525,43 +1523,6 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around research evidence."
     },
     {
-      "id": "cc31a497bc89eada",
-      "title": "Nitrogen and Phosphorus Removal from Agricultural Runoff in Integrated Buffer Zones",
-      "url": "https://doi.org/10.1021/acs.est.8b01036",
-      "summary": "Integrated buffer zones (IBZs) represent a novel form of edge-of-field technology in Northwest Europe. Contrary to the common riparian buffer strips, IBZs collect tile drainage water from agricultural fields by combining a ditch-like pond (POND), where soil particles can settle, and a flow-through filter bed (FILTERBED) planted with Alnus glutinosa (L.), a European alder (black alder). The first experimental IBZ facility was constructed and thoroughly tested in Denmark for its capability to retain various nitrogen (N) and phosphorus (P) species within the first three years after construction. We calculated the water and nutrient budget for the total IBZ and for the two compartments, POND and FILTERBED, separately. Furthermore, a tracer experiment using sodium bromide was conducted in order to trace the water flow and estimate the hydraulic residence time in the FILTERBEDs. The monthly average removal efficiency amounted to 10-67% for to",
-      "published": "2018-05-07",
-      "source_id": "openalex",
-      "source_name": "Environmental Science & Technology",
-      "publisher": "Environmental Science & Technology",
-      "section": "research-papers",
-      "theme": "wetland-nbs",
-      "tags": [
-        "research",
-        "review",
-        "riparian-buffer",
-        "nutrients",
-        "open-access",
-        "highly-cited",
-        "temperate-transfer"
-      ],
-      "score": 100,
-      "freshness_status": "reference",
-      "freshness_label": "2018 · 136 citations · open access",
-      "practical_fit": "High practical fit · Comparable temperate relevance",
-      "geographic_relevance": "Comparable temperate relevance",
-      "doi": "https://doi.org/10.1021/acs.est.8b01036",
-      "cited_by_count": 136,
-      "openalex_id": "https://openalex.org/W2802755228",
-      "pressure_categories": [
-        "water quality",
-        "agricultural runoff",
-        "NbS / restoration",
-        "habitat / biodiversity"
-      ],
-      "research_use_type": "Review / evidence synthesis",
-      "action_relevance": "Comparable-system evidence: useful where Nanny-Delvin needs transferable practice for water quality, agricultural runoff, NbS / restoration."
-    },
-    {
       "id": "482ae75b02cde4a5",
       "title": "Water matters: An assessment of opinion on water management and community engagement in the Republic of Ireland and the United Kingdom",
       "url": "https://doi.org/10.1371/journal.pone.0174957",
@@ -1616,11 +1577,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2016 · 1777 citations · open access",
+      "freshness_label": "2016 · 1780 citations · open access",
       "practical_fit": "High practical fit · Comparable temperate relevance",
       "geographic_relevance": "Comparable temperate relevance",
       "doi": "https://doi.org/10.1016/j.scitotenv.2016.11.106",
-      "cited_by_count": 1777,
+      "cited_by_count": 1780,
       "openalex_id": "https://openalex.org/W2557411037",
       "pressure_categories": [
         "NbS / restoration"
@@ -1651,11 +1612,11 @@
       ],
       "score": 100,
       "freshness_status": "reference",
-      "freshness_label": "2016 · 306 citations · open access",
+      "freshness_label": "2016 · 307 citations · open access",
       "practical_fit": "High practical fit · Ireland / direct relevance",
       "geographic_relevance": "Ireland / direct relevance",
       "doi": "https://doi.org/10.1186/s13750-016-0060-0",
-      "cited_by_count": 306,
+      "cited_by_count": 307,
       "openalex_id": "https://openalex.org/W2109326402",
       "pressure_categories": [
         "water quality",
@@ -2534,7 +2495,7 @@
       ],
       "score": 99,
       "freshness_status": "reference",
-      "freshness_label": "279 days old · background",
+      "freshness_label": "280 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2594,6 +2555,47 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
     },
     {
+      "id": "c4ededa33daaed89",
+      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
+      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
+      "published": "2026-07-21",
+      "source_id": "google-news-julianstown-traffic-relief",
+      "source_name": "Google News: Julianstown Traffic Relief Scheme",
+      "publisher": "Google News: Julianstown Traffic Relief Scheme",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 98,
+      "freshness_status": "reference",
+      "freshness_label": "160 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "delvin",
+          "julianstown",
+          "julianstown traffic relief scheme",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
+    },
+    {
       "id": "b1a780cd84a20d90",
       "title": "Reflections on the last two months of Mainstreaming Nature-based Solutions in Northern Ireland - The Rivers Trust",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWNFLXFMU2t6LXJJMFlCRERoMTZPcU9nOXZZR2swZm1xY1dzX2VkWFJrR2puaWVmYmZrTXNYejBJUTBLSV9lemN6MnNZdzNwWVMzb3BPRUlOQ1ptVUF4a1RsNnVQOGlZbmR2OGJ2QzhFc21BRUd4QUlUdUFjZVotbXFmNmF2M3ZSRThVQjhkU2w5VjBMV0ZCdXd1VFNCdw?oc=5",
@@ -2609,7 +2611,7 @@
       ],
       "score": 97,
       "freshness_status": "fresh",
-      "freshness_label": "59 days old",
+      "freshness_label": "60 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "NbS / restoration"
@@ -2623,48 +2625,6 @@
       },
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures.",
       "research_use_type": "NbS effectiveness"
-    },
-    {
-      "id": "c4ededa33daaed89",
-      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
-      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
-      "published": "2026-07-21",
-      "source_id": "google-news-east-meath-planning-infrastructure",
-      "source_name": "Google News: East Meath planning and infrastructure",
-      "publisher": "Google News: East Meath planning and infrastructure",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 97,
-      "freshness_status": "reference",
-      "freshness_label": "159 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "east meath",
-          "julianstown",
-          "meath",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
-      }
     },
     {
       "id": "5691d937ae8ea9e6",
@@ -2719,7 +2679,7 @@
       ],
       "score": 96,
       "freshness_status": "reference",
-      "freshness_label": "161 days old · background",
+      "freshness_label": "162 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2794,7 +2754,7 @@
       ],
       "score": 94,
       "freshness_status": "fresh",
-      "freshness_label": "37 days old",
+      "freshness_label": "38 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2832,7 +2792,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "92 days old · background",
+      "freshness_label": "93 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2874,7 +2834,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "381 days old · background",
+      "freshness_label": "382 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -2909,7 +2869,7 @@
       ],
       "score": 93,
       "freshness_status": "reference",
-      "freshness_label": "507 days old · background",
+      "freshness_label": "508 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -2928,6 +2888,40 @@
       "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
     },
     {
+      "id": "8c7e3d8f4bf79d6b",
+      "title": "Water Pollution XII",
+      "url": "https://doi.org/10.2495/wp14",
+      "summary": "Contents Section 1: Water quality Water quality deterioration of the Euphrates River before entering Iraqi lands Pollutants in sewage effluent and sludge and their impact on downstream water quality: a case study of Malamulele sewage plant, South Africa Simulation of water quality for the El-Salam canal in Egypt An evaluation of the environmental state of surface water quality using modified E-screen assay Assessing the influence of Lake Victoria flux on the Inner Murchison Bay water quality Water pollution issues and concerns in the Pacific Northwest, USA A collaborative investigation of health impact and water quality improvement in Oworobong, Ghana Mass flow analysis for anthropogenic micropollutants as performed in the Swist river catchment Statistical analysis correlating changing agronomic practices with nitrate concentrations in a karst aquifer in Ireland The characterisation of natural organic matter in ground water using rapid",
+      "published": "2014-04-14",
+      "source_id": "openalex",
+      "source_name": "WIT transactions on ecology and the environment",
+      "publisher": "WIT transactions on ecology and the environment",
+      "section": "research-papers",
+      "theme": "water-quality",
+      "tags": [
+        "research",
+        "ireland",
+        "water-quality",
+        "catchment",
+        "agriculture",
+        "ireland-first"
+      ],
+      "score": 93,
+      "freshness_status": "reference",
+      "freshness_label": "2014 · 0 citations",
+      "practical_fit": "High practical fit · Ireland / direct relevance",
+      "geographic_relevance": "Ireland / direct relevance",
+      "doi": "https://doi.org/10.2495/wp14",
+      "cited_by_count": 0,
+      "openalex_id": "https://openalex.org/W288093093",
+      "pressure_categories": [
+        "water quality",
+        "agricultural runoff"
+      ],
+      "research_use_type": "Case / field evidence",
+      "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, agricultural runoff."
+    },
+    {
       "id": "ffa79caa7800ec63",
       "title": "Minister O’Sullivan publishes Ireland’s draft Nature Restoration Plan and announces €20m pathfinder fund",
       "url": "https://www.npws.ie/news/minister-o’sullivan-publishes-ireland’s-draft-nature-restoration-plan-and-announces-€20m",
@@ -2944,7 +2938,7 @@
       ],
       "score": 92,
       "freshness_status": "fresh",
-      "freshness_label": "33 days old",
+      "freshness_label": "34 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3033,75 +3027,6 @@
       "research_use_type": "Policy / governance"
     },
     {
-      "id": "f41921847d1879e6",
-      "title": "Northern Ireland farmer fined after slurry pollution causes fish kill - Water Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSGRTSi1mOTNseVdXMmhOakhwemtMcEhQSm1PRU50MFNOZHAwNlpuY29JX1VtUWotSnFSckx2a0lYelhEbERsNHhwVWtyLWpWQjFWVUtDc1JxU2ZFcjFIUl9YSTVCRFpPaV9rUk1zM1JMMnkzakZiOEN2VDM5RTljY3pNMmliY2lkT01PdkhQNnhaYVdIZUpNazBsamNzSXJvQVV4QjBTdmtkcWx2N3E3TGRUbw?oc=5",
-      "summary": "Northern Ireland farmer fined after slurry pollution causes fish kill Water Magazine",
-      "published": "2026-09-28",
-      "source_id": "google-news-fish-kill-pollution",
-      "source_name": "Google News: fish kills and pollution",
-      "publisher": "Google News: fish kills and pollution",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "incident-alert"
-      ],
-      "score": 90,
-      "freshness_status": "fresh",
-      "freshness_label": "90 days old",
-      "pressure_categories": [
-        "agricultural runoff",
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
-      "id": "a38c861f5124c0a5",
-      "title": "New citizen science app launched to help communities monitor Ireland’s rivers - Farming Life",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRm05Q2dfQUlxZ0t0R1V4WXpmV3Fza2JaRHJrSTNIMTF5OGtvODlldjR2djRQeEhXUER6MWY5SDB3UGE4Z1ZVZUE2ZGlGODN3VHdKei1HNnNpdUw2S2dmWjg4VmZzLWNUT21GWmNKMEF5emFRLVZEUHBlbG5lN1NZeXNqb3hyc2FQanRiNWgwRGRYY2d1VlBOMWN2QWFISmEzbHJFT1BsM1YxZS1QTTh3N09kYnpKcHNDZ0Q3U01xeUxWZFVBNDdYZ1Q5RUc?oc=5",
-      "summary": "New citizen science app launched to help communities monitor Ireland’s rivers Farming Life",
-      "published": "2026-09-28",
-      "source_id": "google-news-community-water-grants",
-      "source_name": "Google News: water and biodiversity grants Ireland",
-      "publisher": "Google News: water and biodiversity grants Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "citizen-science",
-      "tags": [
-        "citizen-science"
-      ],
-      "score": 90,
-      "freshness_status": "fresh",
-      "freshness_label": "90 days old",
-      "pressure_categories": [
-        "habitat / biodiversity",
-        "citizen science / monitoring",
-        "funding / grant"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Funding signal for the Trust: check whether this can support habitat / biodiversity, citizen science / monitoring, funding / grant, citizen science, engagement, or small catchment actions.",
-      "opportunity_fit": {
-        "fit": "High",
-        "score": 89,
-        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
-        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
-      },
-      "research_use_type": "Monitoring method"
-    },
-    {
       "id": "5821ef6dd0c20b6f",
       "title": "Agri jobs: Meath water quality EIP seeks community animator - Irish Farmers Journal",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZON2w4WXFFUUZYNmpwaXNEdkNFN3l5cldIajhBWXo0aDBPd0g3elFESFFoeW51bkRUaFZ1UHptVUVnaXVwcF9WVnRMbGIwODVKR1hPTlRRcUNsMkdOWlVuUXFUWk02SDhtYWFiTU5KMTBoRmZlRlRhYW9OSjJEOHE2VUthOHdHSGhrajk0X1VpVnBZQjN2cDkxVmgwR0N6UE5HLVViQ2M?oc=5",
@@ -3117,7 +3042,7 @@
       ],
       "score": 89,
       "freshness_status": "fresh",
-      "freshness_label": "85 days old",
+      "freshness_label": "86 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3150,7 +3075,7 @@
       ],
       "score": 89,
       "freshness_status": "reference",
-      "freshness_label": "102 days old · background",
+      "freshness_label": "103 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3220,7 +3145,7 @@
       ],
       "score": 88,
       "freshness_status": "fresh",
-      "freshness_label": "20 days old",
+      "freshness_label": "21 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -3254,7 +3179,7 @@
       ],
       "score": 88,
       "freshness_status": "reference",
-      "freshness_label": "150 days old · background",
+      "freshness_label": "151 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3294,7 +3219,7 @@
       ],
       "score": 88,
       "freshness_status": "reference",
-      "freshness_label": "2168 days old · background",
+      "freshness_label": "2169 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3352,6 +3277,35 @@
       }
     },
     {
+      "id": "9b02e175701ef9c4",
+      "title": "Restoring the Double Buffer: Six Months of Peatland Restoration at the BUFFER + Donegal Pilot Site - The Rivers Trust",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jZkRGbEk1a0hrZXU2TlF1c1huakFWV0tZZ3lEOWwtNm5UbjA3elhmbVRQYmE3Uy1QQm5CZXdZMEREQUVsWWs5YjVTcE9PTXRmVmx6LTl6WVVOeTBneFZGV3k0R3Q2UW9wcENoaGRMRnlwVHlRUUg4?oc=5",
+      "summary": "Restoring the Double Buffer: Six Months of Peatland Restoration at the BUFFER + Donegal Pilot Site The Rivers Trust",
+      "published": "2026-10-27",
+      "source_id": "google-news-nbs-water-ireland",
+      "source_name": "Google News: Ireland water NbS",
+      "publisher": "Google News: Ireland water NbS",
+      "section": "ireland-catchment-practice",
+      "theme": "river-restoration",
+      "tags": [
+        "river-restoration"
+      ],
+      "score": 87,
+      "freshness_status": "fresh",
+      "freshness_label": "62 days old",
+      "pressure_categories": [
+        "general catchment signal"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "General practical signal: may help the Trust track general catchment signal, policy, funding, monitoring, or community action."
+    },
+    {
       "id": "c61c76feb7abb9fa",
       "title": "Packed Julianstown meeting calls for fair and transparent traffic relief process - Drogheda Life",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0NWZmhGX3k1NjgzRnVma2kwc29LTGMtdkpVa0p3aGxGQVRtbXdNSEc4ZXV4MndvT3lUU1RyUjdwcUZLWDNOS2dFak53MEI0NHZkZXZMei1BRlIweElCV2VKUHVPTkUtNGJyOVk0WDlwakRnSjJfMGh3emNaNkxQaV9oUVRxQ1g3V1lETDItWlNOVWRaQ1kyVDY2LUdTbDdHVkpicjBWMi1lQQ?oc=5",
@@ -3368,7 +3322,7 @@
       ],
       "score": 87,
       "freshness_status": "reference",
-      "freshness_label": "158 days old · background",
+      "freshness_label": "159 days old · background",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -3432,7 +3386,7 @@
       ],
       "score": 85,
       "freshness_status": "fresh",
-      "freshness_label": "32 days old",
+      "freshness_label": "33 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -3621,7 +3575,7 @@
       ],
       "score": 84,
       "freshness_status": "fresh",
-      "freshness_label": "39 days old",
+      "freshness_label": "40 days old",
       "pressure_categories": [
         "funding / grant",
         "policy / governance",
@@ -3689,7 +3643,7 @@
       ],
       "score": 83,
       "freshness_status": "reference",
-      "freshness_label": "220 days old · background",
+      "freshness_label": "221 days old · background",
       "pressure_categories": [
         "agricultural runoff",
         "funding / grant",
@@ -3787,7 +3741,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "192 days old · background",
+      "freshness_label": "193 days old · background",
       "pressure_categories": [
         "incident / alert",
         "citizen science / monitoring"
@@ -3816,7 +3770,7 @@
       ],
       "score": 80,
       "freshness_status": "reference",
-      "freshness_label": "193 days old · background",
+      "freshness_label": "194 days old · background",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -3881,7 +3835,7 @@
       ],
       "score": 79,
       "freshness_status": "fresh",
-      "freshness_label": "75 days old",
+      "freshness_label": "76 days old",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant"
@@ -3917,7 +3871,7 @@
       ],
       "score": 79,
       "freshness_status": "reference",
-      "freshness_label": "205 days old · background",
+      "freshness_label": "206 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -3946,7 +3900,7 @@
       ],
       "score": 79,
       "freshness_status": "reference",
-      "freshness_label": "205 days old · background",
+      "freshness_label": "206 days old · background",
       "pressure_categories": [
         "incident / alert"
       ],
@@ -3976,7 +3930,7 @@
       ],
       "score": 78,
       "freshness_status": "reference",
-      "freshness_label": "206 days old · background",
+      "freshness_label": "207 days old · background",
       "pressure_categories": [
         "river ecology",
         "funding / grant",
@@ -4013,7 +3967,7 @@
       ],
       "score": 77,
       "freshness_status": "fresh",
-      "freshness_label": "65 days old",
+      "freshness_label": "66 days old",
       "pressure_categories": [
         "septic / domestic wastewater"
       ],
@@ -4042,7 +3996,7 @@
       ],
       "score": 77,
       "freshness_status": "fresh",
-      "freshness_label": "74 days old",
+      "freshness_label": "75 days old",
       "pressure_categories": [
         "general catchment signal"
       ],
@@ -4071,7 +4025,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "222 days old · background",
+      "freshness_label": "223 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "policy / governance"
@@ -4102,7 +4056,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "407 days old · background",
+      "freshness_label": "408 days old · background",
       "pressure_categories": [
         "birds / wetland ecology",
         "habitat / biodiversity"
@@ -4134,7 +4088,7 @@
       ],
       "score": 77,
       "freshness_status": "reference",
-      "freshness_label": "968 days old · background",
+      "freshness_label": "969 days old · background",
       "pressure_categories": [
         "septic / domestic wastewater",
         "funding / grant",
@@ -4148,6 +4102,43 @@
         ]
       },
       "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, planning / infrastructure, citizen science, engagement, or small catchment actions.",
+      "opportunity_fit": {
+        "fit": "Medium",
+        "score": 63,
+        "eligible_hint": "Likely worth checking for community, biodiversity, water-quality, education, or citizen-science eligibility.",
+        "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
+      }
+    },
+    {
+      "id": "665de7cabb914cee",
+      "title": "Homeowner grants more than doubled to tackle failing septic tanks - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQlIyVmxwUUt2YU90M1A0Nm9aSGVmWk0tbkVVc1JWU3UzUGlkeEVxTzFiTFZSd3N4a3ZfSFVSYVUzYmdBd2E2WUdKb0lZS2ZvNHN2RjRQSm0xRHpuVFdmZHo3XzBjSU9aZVRQNkNncVVzaFdBMHktQnczYlFzN0ZHekFWRnNuZERxQXdsUDhRRTdpQkVlYVd5aE0ya2xzck44X3N2X2lyRXZrZVRUR0ZhQkZDanpaaGR1VnBTZg?oc=5",
+      "summary": "Homeowner grants more than doubled to tackle failing septic tanks Irish Independent",
+      "published": "2023-11-04",
+      "source_id": "google-news-septic-tank-grants-ireland",
+      "source_name": "Google News: septic tanks and domestic wastewater Ireland",
+      "publisher": "Google News: septic tanks and domestic wastewater Ireland",
+      "section": "grants-opportunities",
+      "theme": "septic-wastewater",
+      "tags": [
+        "septic-wastewater",
+        "grant"
+      ],
+      "score": 77,
+      "freshness_status": "reference",
+      "freshness_label": "1150 days old · background",
+      "pressure_categories": [
+        "septic / domestic wastewater",
+        "funding / grant"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Funding signal for the Trust: check whether this can support septic / domestic wastewater, funding / grant, citizen science, engagement, or small catchment actions.",
       "opportunity_fit": {
         "fit": "Medium",
         "score": 63,
