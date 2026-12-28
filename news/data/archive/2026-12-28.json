@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:45:38.421670+00:00",
+  "generated_at": "2026-12-28T15:57:59.735530+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -2555,47 +2555,6 @@
       "action_relevance": "Ireland-first evidence: use this to support Trust decisions, engagement, or methods around water quality, habitat / biodiversity."
     },
     {
-      "id": "c4ededa33daaed89",
-      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
-      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
-      "published": "2026-07-21",
-      "source_id": "google-news-julianstown-traffic-relief",
-      "source_name": "Google News: Julianstown Traffic Relief Scheme",
-      "publisher": "Google News: Julianstown Traffic Relief Scheme",
-      "section": "planning-infrastructure",
-      "theme": "nanny-delvin-local",
-      "tags": [
-        "nanny-delvin-local",
-        "planning-infrastructure"
-      ],
-      "score": 98,
-      "freshness_status": "reference",
-      "freshness_label": "160 days old · background",
-      "pressure_categories": [
-        "planning / infrastructure"
-      ],
-      "local_relevance": {
-        "score": 100,
-        "label": "High local relevance",
-        "matched_terms": [
-          "Ireland",
-          "delvin",
-          "julianstown",
-          "julianstown traffic relief scheme",
-          "nanny",
-          "nanny-delvin"
-        ]
-      },
-      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
-      "linkedin_story_candidate": true,
-      "cross_pollination": {
-        "target": "water-nbs-story-radar",
-        "status": "candidate",
-        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
-      }
-    },
-    {
       "id": "b1a780cd84a20d90",
       "title": "Reflections on the last two months of Mainstreaming Nature-based Solutions in Northern Ireland - The Rivers Trust",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeWNFLXFMU2t6LXJJMFlCRERoMTZPcU9nOXZZR2swZm1xY1dzX2VkWFJrR2puaWVmYmZrTXNYejBJUTBLSV9lemN6MnNZdzNwWVMzb3BPRUlOQ1ptVUF4a1RsNnVQOGlZbmR2OGJ2QzhFc21BRUd4QUlUdUFjZVotbXFmNmF2M3ZSRThVQjhkU2w5VjBMV0ZCdXd1VFNCdw?oc=5",
@@ -2654,6 +2613,48 @@
         ]
       },
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+    },
+    {
+      "id": "c4ededa33daaed89",
+      "title": "Stephen McKee calls for rethink on Julianstown bypass options - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZVJHWDF5dHh0MkRpRVRGX0NFZ0pvdUpIcXMydDFxZTFrUHZnZ1V0dWFlTzNNVGhSMEh4dHlEbUhJWXF4c3FjYUhtdnFMVk5XMjdHYTk5T1M1MWpmM0dSbExFdkpkQ3NZNkNmWlBtUUhjQTlpLTNXc0g0QTRIUWRJUzA4a204MGJWYkd2VmpCYk50TDhqUm1MY19ZeDRwZHJ0NGRrNUJPZlpTQjRTa0c3NXgtc0NabklrX3c?oc=5",
+      "summary": "Stephen McKee calls for rethink on Julianstown bypass options Irish Independent",
+      "published": "2026-07-21",
+      "source_id": "google-news-east-meath-planning-infrastructure",
+      "source_name": "Google News: East Meath planning and infrastructure",
+      "publisher": "Google News: East Meath planning and infrastructure",
+      "section": "planning-infrastructure",
+      "theme": "nanny-delvin-local",
+      "tags": [
+        "nanny-delvin-local",
+        "planning-infrastructure"
+      ],
+      "score": 97,
+      "freshness_status": "reference",
+      "freshness_label": "160 days old · background",
+      "pressure_categories": [
+        "planning / infrastructure"
+      ],
+      "local_relevance": {
+        "score": 100,
+        "label": "High local relevance",
+        "matched_terms": [
+          "Ireland",
+          "delvin",
+          "east meath",
+          "julianstown",
+          "meath",
+          "nanny",
+          "nanny-delvin"
+        ]
+      },
+      "action_relevance": "Planning/infrastructure watch: assess whether route selection, crossings, drainage, culverts, floodplain or riparian changes intersect the Nanny-Delvin catchment. This is a screening signal, not evidence that ecological harm has occurred.",
+      "linkedin_story_candidate": true,
+      "cross_pollination": {
+        "target": "water-nbs-story-radar",
+        "status": "candidate",
+        "reason": "Local planning or infrastructure signal with catchment relevance. Verify the river-corridor, riparian, drainage or crossing implications in the primary source before posting."
+      }
     },
     {
       "id": "5691d937ae8ea9e6",
@@ -3785,36 +3786,6 @@
       "action_relevance": "Restoration signal: potentially useful for riparian, wetland, floodplain, habitat, or runoff-interception measures."
     },
     {
-      "id": "c09da5c3c4db3a18",
-      "title": "Pollution monitoring first for River Test chalk stream - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DdkZsUzg2alBHZjlyVjF1clFmNUZHSXFjck11dDlSZEJwYnZQdXhOVlRNWGpaVVM0SWcwY1pvUXlvUFdGNVdEUjh5T1ZMSElNUEtxQWlucDVJQQ?oc=5",
-      "summary": "Pollution monitoring first for River Test chalk stream BBC",
-      "published": "2026-06-18",
-      "source_id": "google-news-fish-kill-pollution",
-      "source_name": "Google News: fish kills and pollution",
-      "publisher": "Google News: fish kills and pollution",
-      "section": "waterbody-evidence-alerts",
-      "theme": "water-quality",
-      "tags": [
-        "water-quality",
-        "citizen-science"
-      ],
-      "score": 80,
-      "freshness_status": "reference",
-      "freshness_label": "193 days old · background",
-      "pressure_categories": [
-        "incident / alert",
-        "citizen science / monitoring"
-      ],
-      "local_relevance": {
-        "score": 0,
-        "label": "Transferable relevance",
-        "matched_terms": []
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity.",
-      "research_use_type": "Monitoring method"
-    },
-    {
       "id": "54ce0e64714ac964",
       "title": "Ireland’s ‘best rivers’ continue to deteriorate in water quality - The Irish Times",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWVZSDRWUUlFcTBzTlJwX2dwa3htV0l4RHFkYVlNeU1BcFB2U3ZzakFaeDVNZW9KVVBBbjlvVmlFTGcxSmd1Q3ZWS1B0ZzdsVjVsdEt0MVpoQm1sVWdtZXFuU3hBaERkVmsxUjJJbm1YekkxcE1leUMwWnkydjNncFhoRkZ1ODVrY1pKWmpMZ3RDS3ZEZmJ6THJOeGNvSWJQY0p5cFozRlBuNjNQVjEtdVNPeU9RRk1sZjNVXzFJX3ZFSHBGV0R3ZW5HTQ?oc=5",
@@ -4069,6 +4040,37 @@
         ]
       },
       "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
+    },
+    {
+      "id": "115628dbe70505ad",
+      "title": "Nature Trail: Ireland strategically important for wintering wetland birds - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY29za2Y1WXpGTGV6LVFncGpXV0pNNEpwYnIwTjF0U0pmTzFIWWV4NUVNMXVwMjNMSk1PMDRseFJvbjRKTHFUMFRmY2o4eTBucUtvSl9RZ01MLXdIRHVJekN5N3gzMTlyaWVmWDV5dWU4RXZXSVBNaVdZTTIySmJkT0l0N0lQcjhWMUpiTUZHc3pRVXNpV2ttZDdZazh0OUc4cGw1aTgtLW50cFduRjNlWFZWRUFMbGdHQkNVTVpHT1NDSUZNMVBscWVBeDY3ZXFDVVk5aTR5dlNRX0pvRzRnVURn?oc=5",
+      "summary": "Nature Trail: Ireland strategically important for wintering wetland birds Irish Independent",
+      "published": "2025-11-15",
+      "source_id": "google-news-wetland-birds-ireland",
+      "source_name": "Google News: wetland and estuary birds Ireland",
+      "publisher": "Google News: wetland and estuary birds Ireland",
+      "section": "waterbody-evidence-alerts",
+      "theme": "wetland-nbs",
+      "tags": [
+        "wetland-nbs",
+        "birds-wetlands"
+      ],
+      "score": 77,
+      "freshness_status": "reference",
+      "freshness_label": "408 days old · background",
+      "pressure_categories": [
+        "birds / wetland ecology",
+        "habitat / biodiversity"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Ecology signal: bird and wetland indicators can help connect river, estuary, lagoon, saltmarsh, and habitat condition to visible biodiversity outcomes."
     },
     {
       "id": "238561121bcf4e2a",

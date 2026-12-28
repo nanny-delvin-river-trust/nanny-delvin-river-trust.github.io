@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:45:49.560514+00:00",
-  "latest_generated_at": "2026-12-28T15:45:38.421670+00:00",
+  "generated_at": "2026-12-28T15:58:12.938223+00:00",
+  "latest_generated_at": "2026-12-28T15:57:59.735530+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
@@ -17,7 +17,7 @@
     },
     {
       "pressure": "habitat / biodiversity",
-      "count": 32
+      "count": 33
     },
     {
       "pressure": "policy / governance",
@@ -25,7 +25,7 @@
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 28
+      "count": 27
     },
     {
       "pressure": "water quality",
@@ -53,7 +53,7 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 9
+      "count": 8
     },
     {
       "pressure": "septic / domestic wastewater",
