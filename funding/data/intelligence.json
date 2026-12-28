@@ -32,6 +32,14 @@
       "reason": "Relaunched 1 Nov 2026 rolling grant for small volunteer-led grassroots organisations; non-charities expressly eligible in principle, environmental campaigning targeting causes of harm relevant to river protection. Salary-primary application ruled out; income and ethical conditions apply.",
       "checked": "2026-12-28",
       "added_at": "2026-12-28T08:58:07Z"
+    },
+    "auto-eip-agriculture": {
+      "name": "European Innovation Partnership Scheme · agricultural collaboration",
+      "url": "https://www.neh.gov.ie/business-supports/european-innovation-partnership-scheme-",
+      "evidence_url": "https://assets.gov.ie/static/documents/water-action-plan-appendix-1-2024.pdf",
+      "reason": "Maigue Trust's Farming for Water engagement points to collaborative agricultural-water EIP funding. Monitor official future calls and partnership eligibility; not a current direct grant invitation.",
+      "checked": "2026-12-28",
+      "added_at": "2026-12-28T15:55:58.761867+00:00"
     }
   },
   "programmes": {
@@ -366,5 +374,33 @@
         "finding": "Current 2027 CWDF page confirms small-grant route but no current-specific governance provisions or live 2027 form. Prior 2026 guide excludes salaries/overheads for any applicant; not evidence of constitutional prohibition or separate paid-director restriction for 2027. Ask CWO for current terms."
       }
     }
+  },
+  "coverage_audit": {
+    "schema": 1,
+    "peer_checked": "2026-12-28",
+    "peer_findings": [
+      {
+        "peer": "Maigue Rivers Trust",
+        "route": "LEADER invasive species / Farming for Water EIP",
+        "source_url": "https://www.maigueriverstrust.ie/projects/",
+        "official_url": "https://www.neh.gov.ie/business-supports/european-innovation-partnership-scheme-",
+        "finding": "LEADER already monitored; agricultural EIP official support page added for future partnership calls. No current NDRT deadline established."
+      },
+      {
+        "peer": "Inishowen Rivers Trust",
+        "route": "Natural flood management partnership",
+        "source_url": "https://inishowenriverstrust.com/projects/flood-management/",
+        "official_url": "https://assets.gov.ie/static/documents/a7b649d4/FRM_SAP_FINAL_251103.pdf",
+        "finding": "Historical LEADER/LAWPRO/OPW/council collaboration. OPW minor works route funds local authorities; not a confirmed direct NDRT application."
+      },
+      {
+        "peer": "Maigue Rivers Trust",
+        "route": "FutureLakes associated regions",
+        "source_url": "https://www.maigueriverstrust.ie/projects/",
+        "official_url": "https://futurelakes.eu/calls",
+        "finding": "Historical 2025 call targeted local/regional authorities and partners; closed 7 April 2025, no current opportunity or established missed NDRT call."
+      }
+    ],
+    "retrospective": null
   }
 }

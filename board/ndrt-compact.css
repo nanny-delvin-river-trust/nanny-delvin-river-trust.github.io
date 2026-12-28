@@ -207,3 +207,6 @@
 .governance-panel td small { display:block; margin-top:5px; }
 .governance-details { margin:10px 0; padding:10px; border:1px solid #d8e2de; border-radius:6px; background:#f6faf8; }
 .governance-details h4 { margin:0 0 6px; }
+
+/* Discovery health stays in the existing collapsed audit summary. */
+.discovery-health{font-size:.86rem;color:var(--muted);font-weight:550;line-height:1.55}.discovery-health-detail{border-bottom:1px solid var(--line);margin:10px 0 14px;padding-bottom:10px}.discovery-health-detail p,.discovery-health-detail li{font-size:.9rem;line-height:1.5}.discovery-health-detail details{margin:8px 0}.discovery-health-detail summary{cursor:pointer;overflow-wrap:anywhere}

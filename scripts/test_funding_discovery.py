@@ -157,3 +157,23 @@ with patch("refresh_ndrt_funding.check_detail",return_value=detail_signals("<mai
 assert refreshed["leads"][0]["detail"]["dates"]==[]
 assert refreshed["leads"][0]["screen"]["bucket"]!="shortlist"
 print("PASS prospective/closed calls, distinct annual rounds, parameter-specific deadlines, and no stale deadline carry-forward.")
+
+# Rolling success is distinct from attempts and remains dated after an outage.
+from refresh_ndrt_funding import scan_coverage, peer_register_audit
+roster=[{"id":"a"},{"id":"b"},{"id":"new"}]
+old={"generated_at":(now-dt.timedelta(days=2)).isoformat(),"sources":[{"id":"a","status":"Scanned: 0 candidate links"},{"id":"b","status":"Source unavailable: HTTPError"}],"source_scan_history":{"a":(now-dt.timedelta(days=2)).isoformat(),"b":(now-dt.timedelta(days=2)).isoformat()}}
+snapshot={"sources":[{"id":"a","status":"Source unavailable: HTTPError"},{"id":"b","status":"Scanned: 0 candidate links"}]}
+source_scan_metadata(snapshot,roster,roster[:2],old,now)
+assert snapshot["coverage"]["successful"]==2 and snapshot["coverage"]["monitored"]==3
+assert snapshot["source_last_success"]["a"]==old["generated_at"]
+assert snapshot["source_last_success"]["b"]==now.isoformat()
+assert "new" not in snapshot["source_last_success"]
+assert scan_coverage(roster,snapshot["source_last_success"],now+dt.timedelta(days=6))["successful"]==1
+assert scan_coverage(roster,snapshot["source_last_success"],now+dt.timedelta(days=8))["successful"]==0
+assert scan_coverage([{"id":"a"}],{"a":(now+dt.timedelta(days=1)).isoformat()},now)["successful"]==0
+peer_fixture={"checked":"2026-12-23","awards":[{"trust":"Other Rivers Trust","programme":"known","source":"https://example.org/award"},{"trust":"Other Rivers Trust","programme":"unknown","source":"https://example.org/award2"},{"trust":"Nanny-Delvin Rivers Trust","programme":"known","source":"https://example.org/award3"}]}
+audit=peer_register_audit(peer_fixture,[{"id":"known-2027","peer_group":"known"}],now)
+assert audit["peers"]==1 and audit["awards"]==2 and audit["matched_awards"]==1 and audit["unmatched_families"]==["unknown"]
+print("PASS rolling coverage: successes survive outage, queued sources count, old/future scans excluded, peer families compared without assuming eligibility.")
+from refresh_ndrt_funding import rotation_budget
+assert rotation_budget(4)==12 and rotation_budget(90)==15 and rotation_budget(192)==32 and rotation_budget(240)==32

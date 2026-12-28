@@ -259,6 +259,16 @@
       "id": "npws-peatlands",
       "name": "NPWS peatlands and Natura programme index (ongoing)",
       "url": "https://www.npws.ie/peatlands"
+    },
+    {
+      "id": "peer-maigue-projects",
+      "name": "Maigue Rivers Trust project and funder evidence",
+      "url": "https://www.maigueriverstrust.ie/projects/"
+    },
+    {
+      "id": "peer-inishowen-nfm",
+      "name": "Inishowen Rivers Trust natural flood management funding evidence",
+      "url": "https://inishowenriverstrust.com/projects/flood-management/"
     }
   ]
 }

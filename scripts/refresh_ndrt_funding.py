@@ -413,6 +413,10 @@ def validate_sources(sources):
   ids.add(sid);urls.add(key)
  return sources
 AUTO_SOURCE_BUDGET=12
+def rotation_budget(extensions):
+ # Expand the batch as the network grows: aim to attempt each provider
+ # within six daily runs, leaving one day of margin in a seven-day window.
+ return min(32,max(AUTO_SOURCE_BUDGET,(extensions+5)//6))
 def read_extensions(data,base,now):
  if not isinstance(data,dict) or data.get("schema")!=1 or not isinstance(data.get("sources"),dict):return []
  ids={s["id"] for s in base};urls={canonical(s["url"]) for s in base};out=[]
@@ -433,17 +437,49 @@ def read_extensions(data,base,now):
 def rotate_sources(base,extensions,old):
  history=old.get("source_scan_history",{})
  if not isinstance(history,dict):history={}
- selected=sorted(extensions,key=lambda s:(str(history.get(s["id"],"")),s["id"]))[:AUTO_SOURCE_BUDGET]
+ selected=sorted(extensions,key=lambda s:(str(history.get(s["id"],"")),s["id"]))[:rotation_budget(len(extensions))]
  return base+selected
+def parsed_stamp(value):
+ try:
+  stamp=dt.datetime.fromisoformat(str(value).replace("Z","+00:00"))
+  return stamp if stamp.tzinfo is not None else None
+ except (TypeError,ValueError):return None
+def scan_coverage(sources,successes,now):
+ ids={s["id"] for s in sources}
+ recent={sid for sid in ids if (stamp:=parsed_stamp(successes.get(sid))) and now-dt.timedelta(days=7)<=stamp<=now}
+ return {"window_days":7,"target_percent":95,"monitored":len(ids),"successful":len(recent),"percent":round(100*len(recent)/len(ids),1) if ids else None}
 def source_scan_metadata(payload,all_sources,selected,old,now):
  stamp=now.isoformat();history=old.get("source_scan_history",{})
  history=dict(history) if isinstance(history,dict) else {}
- for s in selected:history[s["id"]]=stamp
- payload["source_scan_history"]={s["id"]:history[s["id"]] for s in all_sources if s["id"] in history}
+ successes=old.get("source_last_success",{})
+ successes=dict(successes) if isinstance(successes,dict) else {}
+ # Migrate only explicit successful results from the preceding snapshot.
+ # A failed/queued attempt must not turn into evidence of a successful scan.
+ previous_time=parsed_stamp(old.get("generated_at"))
+ if previous_time and previous_time<=now:
+  for row in old.get("sources",[]):
+   if str(row.get("status","")).startswith("Scanned:") and row["id"] not in successes:
+    successes[row["id"]]=previous_time.isoformat()
  selected_ids={s["id"] for s in selected}
+ for s in selected:history[s["id"]]=stamp
+ for row in payload["sources"]:
+  if row["id"] in selected_ids and str(row.get("status","")).startswith("Scanned:"):
+   successes[row["id"]]=stamp
+ ids={s["id"] for s in all_sources}
+ payload["source_scan_history"]={sid:v for sid,v in history.items() if sid in ids}
+ payload["source_last_success"]={sid:v for sid,v in successes.items() if sid in ids and (t:=parsed_stamp(v)) and t<=now}
  for s in all_sources:
   if s["id"] not in selected_ids:payload["sources"].append({"id":s["id"],"status":"Queued for rotating scan","last_attempt":history.get(s["id"])})
- payload["source_network"]={"curated":sum(not s.get("automatic") for s in all_sources),"automatic":sum(bool(s.get("automatic")) for s in all_sources),"scanned":len(selected),"rotation_budget":AUTO_SOURCE_BUDGET}
+ payload["source_network"]={"curated":sum(not s.get("automatic") for s in all_sources),"automatic":sum(bool(s.get("automatic")) for s in all_sources),"scanned":len(selected),"rotation_budget":rotation_budget(sum(bool(s.get("automatic")) for s in all_sources))}
+ payload["coverage"]=scan_coverage(all_sources,payload["source_last_success"],now)
+def peer_register_audit(peer_data,programmes,now):
+ # An award in a peer's published history is evidence of a route, not
+ # evidence of present eligibility. Match precise curated programme families.
+ families={p.get("peer_group") for p in programmes if p.get("peer_group")}
+ families.update(p["id"] for p in programmes)
+ rows=[r for r in peer_data.get("awards",[]) if r.get("trust") and "nanny-delvin" not in r["trust"].lower() and r.get("programme") and public_url(r.get("source",""))]
+ unmatched=sorted({r["programme"] for r in rows if r["programme"] not in families})
+ return {"checked":now.date().isoformat(),"evidence_checked":peer_data.get("checked"),"peers":len({r["trust"] for r in rows}),"awards":len(rows),"matched_awards":sum(r["programme"] in families for r in rows),"unmatched_families":unmatched}
 def main():
  base=validate_sources(json.loads((DATA/"sources.json").read_text())["sources"])
  programmes=json.loads((DATA/"programmes.json").read_text())["programmes"]
@@ -457,6 +493,8 @@ def main():
  try:
   now=utc_now();payload=merge(sources,programmes,old,results,now);payload=enrich_screening(payload,programmes,all_sources,old,now);source_scan_metadata(payload,all_sources,sources,old,now)
  except ValueError as exc:raise SystemExit(str(exc))
+ try:payload["peer_register_audit"]=peer_register_audit(json.loads((DATA/"peer-awards.json").read_text()),programmes,now)
+ except (OSError,ValueError,TypeError,KeyError):print("Peer register comparison unavailable.")
  tmp=DATA/"discovery.tmp";tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n");tmp.replace(DATA/"discovery.json")
  print(f"Scanned {len(sources)} of {len(all_sources)} sources; {len(payload['leads'])} raw leads; screening: {payload['screening']['counts']}; {payload['omitted_count']} omitted by cap.")
 if __name__=="__main__":main()

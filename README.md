@@ -394,3 +394,30 @@ European Open Rivers Programme announces 1 February–5 March 2027, but is not
 currently accepting applications. Dates and eligibility must be rechecked
 before an application is submitted. The scanner coverage is limited to
 accessible providers; absence of a lead is not evidence that no funding exists.
+
+### v7.5.11: discovery coverage and reverse funding intelligence
+
+The existing collapsed Funding discovery & review section shows the number
+and percentage of monitored source pages successfully retrieved in the prior
+seven days, aiming for at least 95%. This is coverage of the known network,
+not a guarantee of all grant calls. Newly discovered, failed and queued
+pages remain in the denominator; the expanded view separates latest
+failures, queued sources, stale snapshots and dated last successes.
+The scanner records successful retrievals independently of attempts, and
+preserves the last dated success through failures. An all-source outage
+preserves the prior dated snapshot, which subsequently ages out.
+
+The scanner compares the published peer-award dataset with precise
+programme families on each refresh; this is a historical cross-check, not
+an eligibility determination. The existing official-source research task
+maintains the evidence-only intelligence.coverage_audit object: schema 1,
+peer_checked, peer_findings (peer, route, source_url, official_url, finding)
+and retrospective (null until investigated, or checked, period_start,
+limitations, calls [{title,source_url,outcome,finding}]). Outcomes are
+caught, missed, ineligible or uncertain; a missed call requires confirmed
+eligible call evidence and reliable dated discovery history. A sampled
+retrospective cannot establish that no opportunities were missed outside
+its evidence. Two additional peer funding evidence pages and an official
+agricultural EIP support page were added from initial peer research.
+Only an assessed eligible/conditional call enters the main register;
+human planning and printing are unchanged.

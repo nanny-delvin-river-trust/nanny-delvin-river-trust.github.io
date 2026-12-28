@@ -225,6 +225,21 @@
     {
       "id": "auto-rethink-ireland-funds",
       "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "peer-maigue-projects",
+      "status": "Queued for rotating scan",
+      "last_attempt": null
+    },
+    {
+      "id": "peer-inishowen-nfm",
+      "status": "Queued for rotating scan",
+      "last_attempt": null
+    },
+    {
+      "id": "auto-eip-agriculture",
+      "status": "Queued for rotating scan",
+      "last_attempt": null
     }
   ],
   "page_checks": {
@@ -3583,9 +3598,74 @@
     "auto-rethink-ireland-funds": "2026-12-28T15:46:11.068947+00:00"
   },
   "source_network": {
-    "curated": 52,
-    "automatic": 4,
+    "curated": 54,
+    "automatic": 5,
     "scanned": 56,
     "rotation_budget": 12
+  },
+  "source_last_success": {
+    "rbms": "2026-12-28T15:46:11.068947+00:00",
+    "rbms-news": "2026-12-28T15:46:11.068947+00:00",
+    "meath": "2026-12-28T15:46:11.068947+00:00",
+    "fingal": "2026-12-28T15:46:11.068947+00:00",
+    "npws": "2026-12-28T15:46:11.068947+00:00",
+    "ifi": "2026-12-28T15:46:11.068947+00:00",
+    "heritage": "2026-12-28T15:46:11.068947+00:00",
+    "cfi": "2026-12-28T15:46:11.068947+00:00",
+    "leader": "2026-12-28T15:46:11.068947+00:00",
+    "ireland-funds": "2026-12-28T15:46:11.068947+00:00",
+    "patagonia": "2026-12-28T15:46:11.068947+00:00",
+    "meath-leaf": "2026-12-28T15:46:11.068947+00:00",
+    "fingal-leaf": "2026-12-28T15:46:11.068947+00:00",
+    "meath-climate": "2026-12-28T15:46:11.068947+00:00",
+    "fingal-climate": "2026-12-28T15:46:11.068947+00:00",
+    "heritage-core": "2026-12-28T15:46:11.068947+00:00",
+    "rivers-trust": "2026-12-28T15:46:11.068947+00:00",
+    "life": "2026-12-28T15:46:11.068947+00:00",
+    "bim-flag-ne-2027": "2026-12-28T15:46:11.068947+00:00",
+    "npws-natura-2026": "2026-12-28T15:46:11.068947+00:00",
+    "changex-servicenow-2026": "2026-12-28T15:46:11.068947+00:00",
+    "leader-dublin": "2026-12-28T15:46:11.068947+00:00",
+    "ri-discover-2026": "2026-12-28T15:46:11.068947+00:00",
+    "ri-science-week-2026": "2026-12-28T15:46:11.068947+00:00",
+    "epa-sponsorship-2027": "2026-12-28T15:46:11.068947+00:00",
+    "clean-coasts-2026": "2026-12-28T15:46:11.068947+00:00",
+    "rbms-water-heritage-2026": "2026-12-28T15:46:11.068947+00:00",
+    "meath-community-2026": "2026-12-28T15:46:11.068947+00:00",
+    "life-nature-2026": "2026-12-28T15:46:11.068947+00:00",
+    "npws-lbaf": "2026-12-28T15:46:11.068947+00:00",
+    "erasmus-ka210-2027": "2026-12-28T15:46:11.068947+00:00",
+    "ien-core": "2026-12-28T15:46:11.068947+00:00",
+    "epa-research-2026": "2026-12-28T15:46:11.068947+00:00",
+    "fingal-ppn": "2026-12-28T15:46:11.068947+00:00",
+    "wheel-funding": "2026-12-28T15:46:11.068947+00:00",
+    "wheel-access-europe": "2026-12-28T15:46:11.068947+00:00",
+    "eirgrid-emnd": "2026-12-28T15:46:11.068947+00:00",
+    "esb-cbf": "2026-12-28T15:46:11.068947+00:00",
+    "heritage-steward": "2026-12-28T15:46:11.068947+00:00",
+    "boyne-trust": "2026-12-28T15:46:11.068947+00:00",
+    "uk-accounts": "2026-12-28T15:46:11.068947+00:00",
+    "uk-all-ireland": "2026-12-28T15:46:11.068947+00:00",
+    "rbms-awards-26": "2026-12-28T15:46:11.068947+00:00",
+    "rbms-awards-25": "2026-12-28T15:46:11.068947+00:00",
+    "boyne-water-stewardship": "2026-12-28T15:46:11.068947+00:00",
+    "ifi-news": "2026-12-28T15:46:11.068947+00:00",
+    "npws-peatlands": "2026-12-28T15:46:11.068947+00:00",
+    "auto-rethink-ireland-funds": "2026-12-28T15:46:11.068947+00:00"
+  },
+  "coverage": {
+    "window_days": 7,
+    "target_percent": 95,
+    "monitored": 59,
+    "successful": 48,
+    "percent": 81.4
+  },
+  "peer_register_audit": {
+    "checked": "2026-12-28",
+    "evidence_checked": "2026-12-23",
+    "peers": 11,
+    "awards": 29,
+    "matched_awards": 29,
+    "unmatched_families": []
   }
 }
