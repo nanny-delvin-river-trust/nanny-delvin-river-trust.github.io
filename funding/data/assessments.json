@@ -260,6 +260,124 @@
         "checked": "2026-12-27",
         "finding": "Information Guide sections 3.1–3.3 and FAQ state nonprofit eligibility and project staff cost scope, but no express director remuneration or separate director employment rule located. Ask funder; NDRT constitution and remuneration arrangements unverified."
       }
+    },
+    "1c154039eaaa68acaa5d6e666": {
+      "title": "Lush Charity Pot · UK and Ireland",
+      "lead_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "checked": "2026-12-28",
+      "added_at": "2026-12-28T08:57:08Z",
+      "assessed_at": "2026-12-28T08:57:08Z",
+      "programme_id": "",
+      "call_status": "rolling",
+      "funder": "Lush Charity Pot",
+      "decision": "conditional",
+      "eligibility": "Irish nonprofit grassroots groups do not need registered charity status; NDRT could fit an underfunded lawful river-protection campaign, subject to income under £350,000, predominantly volunteer operation, ethical screening, independent references and a credible campaigning objective. NDRT's finances, staffing and compliance not verified.",
+      "criteria": [
+        {
+          "label": "Applicant / charity",
+          "status": "yes",
+          "finding": "Nonprofit organisations and groups are expressly eligible without registered charity status; verify NDRT's nonprofit constitution.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "Geography",
+          "status": "yes",
+          "finding": "UK and Ireland fund relaunched for applications from 1 November 2026; locally directed projects eligible.",
+          "source_url": "https://www.lush.com/ie/en/a/you-and-lush-have-donated-100m"
+        },
+        {
+          "label": "Income and staffing",
+          "status": "conditional",
+          "finding": "Annual income below £350,000 and all or predominantly volunteer-run. Current application requires affirmative income declaration; NDRT finances and staffing not verified.",
+          "source_url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
+        },
+        {
+          "label": "Project fit",
+          "status": "conditional",
+          "finding": "Priority to grassroots campaigning addressing underlying environmental harm and long-term change; routine planting, general conservation activity or passive awareness less competitive unless part of a defined campaign.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "Ethical conditions",
+          "status": "conditional",
+          "finding": "Must meet environmental and animal welfare criteria; no law-breaking, academic studies, event sponsorship, fundraising, animal harm or market-based climate solutions. Clarify any relevant fisheries activities.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "References",
+          "status": "conditional",
+          "finding": "Two independent organisational-email referees required; for applicant outside UK, at least one must be an international NGO. No referee presumed.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "Bank account",
+          "status": "conditional",
+          "finding": "Organisation bank account required in form; fiscal sponsor exception may be available only by agreement. No personal account.",
+          "source_url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
+        },
+        {
+          "label": "Salary restriction",
+          "status": "yes",
+          "finding": "Application gate expressly excludes proposals primarily for salaries. Core costs occasionally considered if detailed and justified; salary eligibility otherwise not established.",
+          "source_url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
+        },
+        {
+          "label": "Match funding",
+          "status": "conditional",
+          "finding": "Partial grants possible; where project costs exceed the award, show how balance will be raised; no fixed match rate stated.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "Process and payment",
+          "status": "yes",
+          "finding": "Rolling appraisal; typically 8–12 weeks decision, allow at least 3 months before funds needed. Successful grants usually paid within 7–10 days after confirmation; feedback within one year.",
+          "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines"
+        },
+        {
+          "label": "Application",
+          "status": "yes",
+          "finding": "Online form requires completion in one sitting; prepare organisation details, project plan, itemised GBP budget and references beforehand.",
+          "source_url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
+        }
+      ],
+      "amount": "£100–£10,000 per project/application; typical £2,000–£4,000. One award per organisation per 12 months; multiple projects must fit single £10,000 total. No UK/Ireland programme pot published in criteria.",
+      "deadline": "",
+      "deadline_time": "",
+      "scope": "Grassroots environmental campaigns focused on causes and enduring outcomes, not primarily salary or a general event, academic study, sponsorship or fundraising; core costs occasionally considered. Recycled print materials and no flights under normal rules.",
+      "coverage": {
+        "admin": {
+          "status": "conditional",
+          "finding": "Core costs occasionally considered with detailed justification, but the form explicitly disallows salary-led applications; not dependable administrator funding."
+        },
+        "project_staff": {
+          "status": "unknown",
+          "finding": "Applications primarily for salary costs are ineligible; incidental project staffing may be discussed, no explicit general entitlement."
+        },
+        "project_admin": {
+          "status": "conditional",
+          "finding": "The guidance requests itemised campaigning costs including specific administrative expenses such as printing and postage. All relevant costs must be justified."
+        },
+        "running": {
+          "status": "conditional",
+          "finding": "Core costs occasionally considered with detailed budget and explanation, not a recurrent unrestricted operating grant."
+        }
+      },
+      "objective": "community",
+      "priority": "Medium",
+      "effort": "Moderate: one-session form, detailed GBP budget, two independent referees, one international NGO, financial and ethical evidence. Allow at least 3 months.",
+      "project_idea": "A proposed lawful, volunteer-led Nanny–Delvin river pollution-prevention campaign: citizen participation, evidence-informed educational materials and stakeholder engagement targeting underlying water-quality pressures and riparian buffer protection. Focus on measurable prevention or policy/practice improvement, not academic research or litigation. No project, partner or referee presumed.",
+      "action": "First confirm annual income/volunteer-run status and identify two eligible independent referees (including international NGO); ask funder if a river pollution-prevention campaign and limited incidental project costs fit before applying.",
+      "contact": "",
+      "evidence_note": "Checked official Irish relaunch announcement, rolling criteria, FAQs and linked current Jotform application on 28 Dec 2026. UK/Ireland fund reopened 1 Nov 2026; no fixed deadline. Form includes salary-primary exclusion, income and bank-account declarations. No application made; no individual eligibility, charity, permissions, capacity, grant award or salary approval assumed.",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "checked": "2026-12-28",
+        "finding": "Who can apply, Charity Pot Grants and online eligibility statements require predominantly volunteers, income below £350,000 and a proposal not primarily for salary. No explicit constitutional director-remuneration ban, unpaid-director condition or permission for separate director operational work identified. Ask funder; NDRT constitution/remuneration unverified."
+      }
     }
   }
 }
