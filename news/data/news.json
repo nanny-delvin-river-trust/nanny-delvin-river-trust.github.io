@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:33:31.068628+00:00",
+  "generated_at": "2026-12-28T15:45:38.421670+00:00",
   "note": "Source-led daily radar for Nanny-Delvin: practical Irish catchment signals, waterbody evidence/alerts, grants/opportunities, and research ranked by Trust usefulness.",
   "sections": [
     {
@@ -2627,6 +2627,35 @@
       "research_use_type": "NbS effectiveness"
     },
     {
+      "id": "f4af8caa70a4f6f6",
+      "title": "Inland Fisheries Ireland investigate fish kill across 1km of Offaly river - Irish Independent",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSDdaY29XSlJYUFlyOTd0MGNJbWxnMHZiUTFuUEwwTzFxbUlmUEFhUkwxZkNCSjJsS1FGUklWRGtBNjNZVGtTczNsNC10SEQ1M0wyMUdPS2ZSU2xIRTNod0hESFdYMHM3RXMtWHRYRzgxTmtURHNpSHZHUXNuU29KdWFremdvaDlwa2ZWckNLcHZaYUUyZy10RmxkZ0tmcGZwN3RZaHdUclFEcWNtM0JpUnRxYm4wLWFyWEFfaHpRM290ZXNQTGJ4blhrOA?oc=5",
+      "summary": "Inland Fisheries Ireland investigate fish kill across 1km of Offaly river Irish Independent",
+      "published": "2026-09-24",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
+      "section": "ireland-catchment-practice",
+      "theme": "incident-alert",
+      "tags": [
+        "incident-alert"
+      ],
+      "score": 97,
+      "freshness_status": "reference",
+      "freshness_label": "95 days old · background",
+      "pressure_categories": [
+        "incident / alert"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
+    },
+    {
       "id": "5691d937ae8ea9e6",
       "title": "The impact of cattle access on ecological water quality in streams: Examples from agricultural catchments within Ireland",
       "url": "https://doi.org/10.1016/j.scitotenv.2015.12.120",
@@ -3025,6 +3054,37 @@
         "action_needed": "Check deadline, applicant eligibility, match-funding needs, and whether NDRT or a partner body should lead."
       },
       "research_use_type": "Policy / governance"
+    },
+    {
+      "id": "88eec6a51d42b9de",
+      "title": "New River Derg monitoring project launched to strengthen protection of water quality - omaghnow.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3d6OThNNDJGNTVHeUNKX2QxdGV4U3l1aTlqZzdacWxOcGVZZHllLUcwVlpZSDdmUG9GY1ZtanotRjZDSklzWmpmMmM0WmxaaHcxYVFuMmZ4VnJ4UDUzd0E3bTZWdUQzY2I3Y1hObnZJYk1JOVpmcnpGWi04UFhadUpRUlUzUDZqZ3JwczRxQjIzOXNjbmdWQlBSSHU2TVl5U1l2MlVVVVFOUlVfbXRPcWo4bkJpd2tfN0hfNlF2TWZTdw?oc=5",
+      "summary": "New River Derg monitoring project launched to strengthen protection of water quality omaghnow.co.uk",
+      "published": "2026-10-29",
+      "source_id": "google-news-ireland-river-water-quality",
+      "source_name": "Google News: Ireland river water quality",
+      "publisher": "Google News: Ireland river water quality",
+      "section": "ireland-catchment-practice",
+      "theme": "water-quality",
+      "tags": [
+        "water-quality",
+        "citizen-science"
+      ],
+      "score": 90,
+      "freshness_status": "fresh",
+      "freshness_label": "60 days old",
+      "pressure_categories": [
+        "citizen science / monitoring"
+      ],
+      "local_relevance": {
+        "score": 10,
+        "label": "Ireland-wide relevance",
+        "matched_terms": [
+          "Ireland"
+        ]
+      },
+      "action_relevance": "Monitoring signal: useful for shaping Nanny Watch methods, volunteer training, repeat observations, or field evidence protocols.",
+      "research_use_type": "Monitoring method"
     },
     {
       "id": "5821ef6dd0c20b6f",
@@ -3885,35 +3945,6 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
-      "id": "2513eeeb2ba21aee",
-      "title": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways - Irish Wildlife Trust",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kbDRuZFVCakxtc2s3X2N2R0ZleTF0R1draV91QXROY3ZjWUhtZUY1bjRDYmVJRzdhdi1qOEtHU1JndlNqd2FmZzRsQjh5QWFoWmEyZmo5TTFndkVnNU9lNw?oc=5",
-      "summary": "Press Release: River Glyde Fish Kill Exposes Ongoing Failure to Protect Ireland's Waterways Irish Wildlife Trust",
-      "published": "2026-06-05",
-      "source_id": "google-news-ireland-river-water-quality",
-      "source_name": "Google News: Ireland river water quality",
-      "publisher": "Google News: Ireland river water quality",
-      "section": "ireland-catchment-practice",
-      "theme": "incident-alert",
-      "tags": [
-        "incident-alert"
-      ],
-      "score": 79,
-      "freshness_status": "reference",
-      "freshness_label": "206 days old · background",
-      "pressure_categories": [
-        "incident / alert"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
-    },
-    {
       "id": "38ead0bdd3ed16af",
       "title": "Funding Available for Small Dam Removal and River Restoration - fundsforNGOs",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeGkyWWU2a0lRbGsyMU1PNGItUC13elJDdm95VU9LZnNFbXdVYUFPdHg3Z2JKMWh1QTFUNzRRMlY4NUIwa2JkRGNpcm5HbjR1aEhQbXFGMmprNGgtMDZWRFc4b0NUZG1lYlNaa2Fqekc3RDh0UVB5dEllNldnSjVOVC1adUpzbmY2MzIwQUY3aldYdFlHYkdWMnhQaUhwMUctbkR2QTYxLUlEZ9IBrwFBVV95cUxQSVktMUx2T0dCVXhEaG9sNEdJMmdSMXdxSncyYUdGQ2JQU0RhODV0TTlXNFNxcmZUM2k0UFZOTkkxdmtYcUhYZmxSeGNVRlBiajVhejlmOUNnOGc1WDI0UmlqSlYtWldzTHhUWVd1bEowWjVxY29CaEZxakg1QnhiekZST1NPLXRCRDF5QUV2VkxBSzZGRnVELW5nWVAyTmp0SlppT1R1Q0ZuUS1SSXRz?oc=5",
@@ -4038,37 +4069,6 @@
         ]
       },
       "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
-    },
-    {
-      "id": "115628dbe70505ad",
-      "title": "Nature Trail: Ireland strategically important for wintering wetland birds - Irish Independent",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY29za2Y1WXpGTGV6LVFncGpXV0pNNEpwYnIwTjF0U0pmTzFIWWV4NUVNMXVwMjNMSk1PMDRseFJvbjRKTHFUMFRmY2o4eTBucUtvSl9RZ01MLXdIRHVJekN5N3gzMTlyaWVmWDV5dWU4RXZXSVBNaVdZTTIySmJkT0l0N0lQcjhWMUpiTUZHc3pRVXNpV2ttZDdZazh0OUc4cGw1aTgtLW50cFduRjNlWFZWRUFMbGdHQkNVTVpHT1NDSUZNMVBscWVBeDY3ZXFDVVk5aTR5dlNRX0pvRzRnVURn?oc=5",
-      "summary": "Nature Trail: Ireland strategically important for wintering wetland birds Irish Independent",
-      "published": "2025-11-15",
-      "source_id": "google-news-wetland-birds-ireland",
-      "source_name": "Google News: wetland and estuary birds Ireland",
-      "publisher": "Google News: wetland and estuary birds Ireland",
-      "section": "waterbody-evidence-alerts",
-      "theme": "wetland-nbs",
-      "tags": [
-        "wetland-nbs",
-        "birds-wetlands"
-      ],
-      "score": 77,
-      "freshness_status": "reference",
-      "freshness_label": "408 days old · background",
-      "pressure_categories": [
-        "birds / wetland ecology",
-        "habitat / biodiversity"
-      ],
-      "local_relevance": {
-        "score": 10,
-        "label": "Ireland-wide relevance",
-        "matched_terms": [
-          "Ireland"
-        ]
-      },
-      "action_relevance": "Ecology signal: bird and wetland indicators can help connect river, estuary, lagoon, saltmarsh, and habitat condition to visible biodiversity outcomes."
     },
     {
       "id": "238561121bcf4e2a",

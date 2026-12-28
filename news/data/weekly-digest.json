@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T14:33:43.043050+00:00",
-  "latest_generated_at": "2026-12-28T14:33:31.068628+00:00",
+  "generated_at": "2026-12-28T15:45:49.560514+00:00",
+  "latest_generated_at": "2026-12-28T15:45:38.421670+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
     "research-papers": 36,
     "grants-opportunities": 17,
     "planning-infrastructure": 22,
-    "ireland-catchment-practice": 13,
-    "waterbody-evidence-alerts": 27
+    "ireland-catchment-practice": 14,
+    "waterbody-evidence-alerts": 26
   },
   "top_pressure_categories": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "pressure": "habitat / biodiversity",
-      "count": 33
+      "count": 32
     },
     {
       "pressure": "policy / governance",
@@ -25,7 +25,7 @@
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 27
+      "count": 28
     },
     {
       "pressure": "water quality",
