@@ -379,6 +379,125 @@
         "checked": "2026-12-28",
         "finding": "Who can apply, Charity Pot Grants and online eligibility statements require predominantly volunteers, income below £350,000 and a proposal not primarily for salary. No explicit constitutional director-remuneration ban, unpaid-director condition or permission for separate director operational work identified. Ask funder; NDRT constitution/remuneration unverified."
       }
+    },
+    "3d4933bb44d0b884270e3c0489": {
+      "title": "The Pollination Project · Daily Grants Program 2027",
+      "lead_url": "https://thepollinationproject.org/apply/",
+      "source_url": "https://thepollinationproject.org/apply/",
+      "checked": "2026-12-29",
+      "added_at": "2026-12-29T08:55:40Z",
+      "assessed_at": "2026-12-29T08:55:40Z",
+      "programme_id": "",
+      "call_status": "watch",
+      "funder": "The Pollination Project Foundation",
+      "decision": "conditional",
+      "eligibility": "The published worldwide seed-grant rules accept incorporated nonprofits without specifying registered charity status, but NDRT must be early-stage, volunteer-led with no paid staff, under the budget ceilings, first-time and able to receive USD. Actual staffing, constitution, budget, past awards and banking are unverified.",
+      "criteria": [
+        {
+          "label": "Applicant / charity",
+          "status": "conditional",
+          "finding": "Incorporated not-for-profit organisations may apply worldwide; charitable purpose, not registered charity status, is specified. Confirm NDRT's nonprofit governing documents.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Geography",
+          "status": "yes",
+          "finding": "Worldwide, including Ireland; environmental regeneration and community conservation are supported.",
+          "source_url": "https://thepollinationproject.org/our-work/environmental-regeneration/"
+        },
+        {
+          "label": "Staffing",
+          "status": "conditional",
+          "finding": "Volunteer-led organisations only, no paid staff; occasional professional services are permitted. Current NDRT staffing unknown.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Budget ceiling",
+          "status": "conditional",
+          "finding": "Organisation budget below US$50,000; proposed project budget below US$10,000. NDRT's figures unverified.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Prior award",
+          "status": "conditional",
+          "finding": "First-time seed grant only: no prior grant to applicant, group or organisation; no duplicate project bid.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Activity",
+          "status": "conditional",
+          "finding": "Early planning/work must already be underway, demonstrable community benefit, inclusion and practical change; not purely academic research.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Exclusions",
+          "status": "yes",
+          "finding": "No applicant/family compensation, animal-agriculture advocacy, pesticide/synthetic fertiliser purchase, single-use plastics or non-recycled paper, or events serving animal products.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Grant cap",
+          "status": "yes",
+          "finding": "General seed grant up to US$500; other grant category for farmed-animal protection not applicable.",
+          "source_url": "https://thepollinationproject.org/impact/"
+        },
+        {
+          "label": "Funding / match",
+          "status": "unknown",
+          "finding": "No mandatory cash match stated in public guidelines; realistic resource plan and ability to receive USD by wire or PayPal required.",
+          "source_url": "https://thepollinationproject.org/apply/"
+        },
+        {
+          "label": "Application / reporting",
+          "status": "conditional",
+          "finding": "English online application, international referee, project budget, receipts, output report and photos; award terms require compliance. Portal account/form unavailable before reopening.",
+          "source_url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
+        },
+        {
+          "label": "Window",
+          "status": "yes",
+          "finding": "Portal opens 1 January 2027 00:01 PST; closes 30 June 2027 23:59 PDT (1 July 07:59 Irish time). Monthly rolling review; not yet open.",
+          "source_url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
+        }
+      ],
+      "amount": "Up to US$500 per first-time General Seed Grant, not a programme pot. Other animal-protection grants have different caps and are not assumed relevant. Total round pot not published.",
+      "deadline": "2027-07-01",
+      "deadline_time": "07:59",
+      "opens": "2027-01-01",
+      "scope": "Early-stage grassroots conservation/community action. Suitable for a small tangible intervention; not a general staff grant, stand-alone academic research or animal agriculture advocacy.",
+      "coverage": {
+        "admin": {
+          "status": "no",
+          "finding": "No paid staff permitted and grant may not pay grantee or family for time/services. Not an administrator salary route."
+        },
+        "project_staff": {
+          "status": "no",
+          "finding": "No paid staff; occasional professional services may be allowed, but not payment to grantee or family."
+        },
+        "project_admin": {
+          "status": "unknown",
+          "finding": "Project-specific approved expenditures must be documented. Separate project administration charges not expressly addressed; do not budget paid grantee time."
+        },
+        "running": {
+          "status": "unknown",
+          "finding": "Seed funds must be used for approved project purposes; unrestricted recurring Trust running costs not expressly eligible."
+        }
+      },
+      "objective": "community",
+      "priority": "Medium",
+      "effort": "Low to moderate; short English online application, budget, referee, reporting, receipts and photos; small award and restrictive organisation conditions.",
+      "project_idea": "Possible volunteer-led pilot: riverbank biodiversity mapping with a practical community conservation action, using eligible reusable supplies and no paid Trust staff. Confirm early-stage work, permissions and costs first.",
+      "action": "On reopening, check staffing, budget, prior seed grants and permissible expenses with the programme before applying.",
+      "contact": "applications@thepollinationproject.org",
+      "evidence_note": "Checked official eligibility and FAQ, environmental regeneration examples, grant-size page and current application portal on 29 December 2026. Portal has a verified 1 January opening and 30 June PDT cutoff; monthly rolling decisions rather than an annual guarantee. Reporting guidance linked; detailed form and award contract not available publicly before reopening. No NDRT financial, governance, staffing or project permissions assumed.",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://thepollinationproject.org/apply/",
+        "checked": "2026-12-29",
+        "finding": "Who Can Apply requires volunteer-led work and no paid staff; exclusions forbid payment to grantee or family for time or services. Occasional professional services are allowed. Not an explicit director-remuneration clause or director-specific professional services permission; ask whether a director may undertake a separate paid service."
+      }
     }
   }
 }
