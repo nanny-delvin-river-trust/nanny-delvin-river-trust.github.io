@@ -40,6 +40,30 @@
       "reason": "Maigue Trust's Farming for Water engagement points to collaborative agricultural-water EIP funding. Monitor official future calls and partnership eligibility; not a current direct grant invitation.",
       "checked": "2026-12-28",
       "added_at": "2026-12-28T15:55:58.761867+00:00"
+    },
+    "auto-pollination-project": {
+      "name": "The Pollination Project · Daily Grants",
+      "url": "https://thepollinationproject.org/apply/",
+      "evidence_url": "https://thepollinationproject.org/our-work/environmental-regeneration/",
+      "reason": "Global conservation and environmental regeneration seed grants; incorporated nonprofit volunteer-led organisations may qualify. January 2027 restart confirmed; no staff funding, strict size and prior-grant conditions.",
+      "checked": "2026-12-29",
+      "added_at": "2026-12-29T08:59:15Z"
+    },
+    "auto-cfi-newsroom": {
+      "name": "Community Foundation Ireland · newsroom",
+      "url": "https://www.communityfoundation.ie/newsroom/",
+      "evidence_url": "https://www.communityfoundation.ie/newsroom/communities-invited-to-protect-nature/",
+      "reason": "Alternate official channel for biodiversity and community grant announcements, including 2026 CFI/NPWS river and habitat funding; direct biodiversity call page inaccessible in scanner. Original provider retained.",
+      "checked": "2026-12-29",
+      "added_at": "2026-12-29T08:59:15Z"
+    },
+    "auto-fingal-town-village-renewal": {
+      "name": "Fingal County Council · Town and Village Renewal Scheme",
+      "url": "https://www.fingal.ie/town-and-village-renewal-scheme",
+      "evidence_url": "https://www.fingal.ie/town-and-village-renewal-scheme",
+      "reason": "Council-led town/village regeneration call invites community proposals including green spaces and climate action; potential Delvin-area town-centre partnership only, not NDRT salary or confirmed direct grant. 2026 EOI closed 11 December; future round not announced.",
+      "checked": "2026-12-29",
+      "added_at": "2026-12-29T08:59:15Z"
     }
   },
   "programmes": {
@@ -373,6 +397,155 @@
         "checked": "2026-12-28",
         "finding": "Current 2027 CWDF page confirms small-grant route but no current-specific governance provisions or live 2027 form. Prior 2026 guide excludes salaries/overheads for any applicant; not evidence of constitutional prohibition or separate paid-director restriction for 2027. Ask CWO for current terms."
       }
+    },
+    "ifi-habitats-2027": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-29",
+      "next_review": "2027-01-28",
+      "programme_url": "https://www.fisheriesireland.ie/news/media-releases/ifi-to-provide-over-eur1m-for-transformative-river-restoration-projects-in-2027",
+      "source_url": "https://www.fisheriesireland.ie/our-services/funding/habitats-conservation-funding-call-2027",
+      "reason": "Annual programme; 2027 EOI closed 10 December (website 20:00 versus guide p.3 16:00; time unresolved), full form only for successful EOI by 4 February 17:30. Guide pp.4,7 requires evidence of valid relevant salmon/sea trout licence or Midland permit and permit-area project for respective streams. NDRT licence/permit unverified: first confirm eligible contributor or IFI partnership. Funds of €1m and €90k are pots, not general applicant caps; external design/delivery contracts eligible, volunteer time/insurance excluded; no Trust salary entitlement.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-12-10",
+          "time": ""
+        },
+        {
+          "date": "2027-02-04",
+          "time": "17:30"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.fisheriesireland.ie/sites/default/files/2026-11/Habitats%20and%20Conservation%20Funding%20Call%20guide%202027.pdf",
+        "checked": "2026-12-29",
+        "finding": "Guide pp.4,7 eligibility and p.21 grant conditions require licence/permit evidence and proof of organisation structure; p.10 permits quoted external contractors; p.21 excludes volunteer-related time/insurance costs; Appendix 5 requires conflict declarations for procurement. No affirmative director-pay constitution clause or permission for separate director employment or consultancy; ask IFI."
+      }
+    },
+    "heritage-2027": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-29",
+      "next_review": "2027-01-18",
+      "programme_url": "https://www.heritagecouncil.ie/funding/community-heritage-grant-scheme-2",
+      "source_url": "https://www.heritagecouncil.ie/funding/community-heritage-grant-scheme-2",
+      "reason": "Annual scheme. Public EOI closed 16 Oct 2026 17:00; only shortlisted applicants may submit full form, official current page says 25 Jan 2027 17:00 (older general guide p.5 says 15 Jan). No new EOI. Nonprofit groups with own bank account; €800–€25,000, up to 100%; project-specific staff listed but payments to organisation or members and general running costs excluded; Stage 2 detailed cost list not public. One Heritage Council grant per organisation in 2027 unless stated otherwise.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-10-16",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-01-25",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.heritagecouncil.ie/content/files/CHG27-General-Guidance.pdf",
+        "checked": "2026-12-29",
+        "finding": "General guidance pp.3–4 lists project-specific staffing but excludes payments to applicant organisation or members and general running costs. Nonprofit and bank account conditions; no express constitutional prohibition or unpaid-director eligibility clause. Director who is a member cannot assume separate paid role is eligible; Stage 2 cost list not available; ask the funder."
+      }
+    },
+    "cfi-biodiversity-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-29",
+      "next_review": "2027-01-28",
+      "programme_url": "https://www.communityfoundation.ie/grants/biodiversity-fund-2026/",
+      "source_url": "https://www.communityfoundation.ie/wp-content/uploads/Biodiversity-Fund-2026-Developing-a-CBAP-Criteria.pdf",
+      "reason": "2026 criteria for both strands confirm 24 Aug–2 Oct 2026 16:00; decisions January 2027; annual competitive scheme, next round not announced. Development €6k/€8k/€10k depending on land-manager involvement; implementation €12k cap subject to 50% income rule, with up to €5k for any size. Nonprofit community organisations with accounts, permissions, plan/ecologist as appropriate; awards upfront in full; ongoing core costs excluded. No future terms assumed.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-10-02",
+          "time": "16:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.communityfoundation.ie/wp-content/uploads/Biodiversity-Fund-2026-Developing-a-CBAP-Criteria.pdf",
+        "checked": "2026-12-29",
+        "finding": "Both official 2026 criteria PDFs (development pp.3,5; implementation pp.3–4) require nonprofit status, signed governing document showing use of funds and winding-up terms, board list, accounts and bank evidence. No explicit director remuneration clause or unpaid-director requirement located; ecologist/specialist costs permitted but director-specific pay unconfirmed. The call page failed; both PDFs retrieved."
+      }
+    },
+    "patagonia": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-29",
+      "next_review": "2027-02-12",
+      "programme_url": "https://eu.patagonia.com/ie/en/how-we-fund/international-grant/",
+      "source_url": "https://eu.patagonia.com/ie/en/how-we-fund/",
+      "reason": "International rules expressly include Ireland and grassroots environmental action; nonprofit or fiscal sponsor, organisational bank account, measurable campaign. General guidelines say registrations closed; two annual invitation rounds shown without explicit year and region processes altered. No verified current Irish window. No capital, lobbying, standalone research or solely educational projects.",
+      "call_status": "closed",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://eu.patagonia.com/ie/en/how-we-fund/",
+        "checked": "2026-12-29",
+        "finding": "International eligibility and general guidelines require nonprofit/comparable fiscal sponsor and public/environmental good. Neither states director-remuneration constitutional clause, unpaid director condition or separate operational remuneration permission. Linked grant FAQ unavailable; ask before proposing paid role."
+      }
+    },
+    "ireland-funds": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-29",
+      "next_review": "2027-01-28",
+      "programme_url": "https://irelandfunds.org/impact/heart-of-the-community/",
+      "source_url": "https://irelandfunds.org/impact/heart-of-the-community/",
+      "reason": "Flagship flexible grants page states applications currently closed; no 2027 call, criteria or dates announced. Earlier 2026 education/innovation round was restricted to recognised charity or excluded body, with a governing-document director remuneration exclusion; do not infer identical future eligibility. NDRT is not currently a registered charity, and excluded-body status unverified.",
+      "call_status": "watch",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://irelandfunds.org/impact/heart-of-the-community/",
+        "checked": "2026-12-29",
+        "finding": "Future round criteria absent. Historical 2026 first-call official application guidelines p.3 expressly required a governing-document clause excluding director salary/fees, but this is not evidence for a future round or permission for separate operational employment. Await new criteria; NDRT constitution unverified."
+      }
+    },
+    "rivers-trust-development": {
+      "state": "uncertain",
+      "basis": "historic_route_no_current_call",
+      "checked": "2026-12-29",
+      "next_review": "2027-01-12",
+      "programme_url": "https://theriverstrust.org/about-us/news/2025-what-a-year-a-message-from-the-rivers-trust-all-ireland-director-mark-horton",
+      "source_url": "https://theriverstrust.org/about-us/news/2025-what-a-year-a-message-from-the-rivers-trust-all-ireland-director-mark-horton",
+      "reason": "Official 16 Dec 2025 review identifies €115,000 aggregate development funding and first staff members for some trusts, not individual entitlements. Official searches found no direct 2026/27 application, confirmed cessation, replacement or new criteria. Ask All-Ireland team about future route.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://theriverstrust.org/about-us/news/2025-what-a-year-a-message-from-the-rivers-trust-all-ireland-director-mark-horton",
+        "checked": "2026-12-29",
+        "finding": "Official historical review confirms development/first-staff support only; no current public grant rules, constitution director-pay clause, unpaid-director requirement or separate operational employment terms located. No inference of cessation or eligibility."
+      }
     }
   },
   "coverage_audit": {
@@ -401,6 +574,48 @@
         "finding": "Historical 2025 call targeted local/regional authorities and partners; closed 7 April 2025, no current opportunity or established missed NDRT call."
       }
     ],
-    "retrospective": null
+    "retrospective": {
+      "checked": "2026-12-29",
+      "period_start": "2026-09-30",
+      "limitations": "Initial 90-day sample of six distinct official programme rounds whose initial submission windows closed during the period. Current discovery generated 28 Dec 2026, earliest stored lead first_seen 24 Dec; repository release b83b11fb57c6af9a0e756a15632d54ee7073748a dated 26 Dec contains register checked 23 Dec, but historic discovery fetch at that ref failed. These records are after the sampled EOI/application closures; earlier capture or true absence cannot reliably be demonstrated. Not exhaustive; no claim about total missed funding. GSI overview and alternate page checked but official current 2027 full criteria/deadline inaccessible; not counted as a verified sample. Seven-day scanner 49/59 pages (83.1%) at baseline; ten not retrieved, including CFI and GSI. CFI alternate official newsroom added, GSI alternate retrieved but carries old 2025/26 call and no replacement established; neither removed.",
+      "calls": [
+        {
+          "title": "Community Foundation Ireland Biodiversity Fund 2026",
+          "source_url": "https://www.communityfoundation.ie/wp-content/uploads/Biodiversity-Fund-2026-Developing-a-CBAP-Criteria.pdf",
+          "outcome": "uncertain",
+          "finding": "Both official 2026 criteria documents: 24 Aug–2 Oct 16:00, nonprofit community organisations; conditional potential NDRT plan/ecologist and landowner route. cfi-biodiversity-2026 already in programme snapshot checked 23 Dec, first scanner baseline 24 Dec. No reliable pre-deadline repository or assessment evidence; capture timing unknown."
+        },
+        {
+          "title": "Community Heritage Grant Scheme 2027",
+          "source_url": "https://www.heritagecouncil.ie/funding/community-heritage-grant-scheme-2",
+          "outcome": "uncertain",
+          "finding": "EOI 18 Sep–16 Oct 2026 17:00; current full application only for shortlisted projects by 25 Jan 2027. Nonprofit natural heritage route conditional. heritage-2027 in 23 Dec register; CHG27-General-Guidance.pdf first_seen 24 Dec, after required EOI. No evidence of capture before EOI closure."
+        },
+        {
+          "title": "Catchment Support Fund 2027 (both streams)",
+          "source_url": "https://riverbasin.ie/river-basin-management-service-launches-catchment-support-fund-2027/",
+          "outcome": "uncertain",
+          "finding": "Official 12 Oct launch, 16 Nov 2026 closure. Stream 1 organisational costs and Stream 2 CLG capacity with track record and constitutional criteria; conditional route, NDRT facts unverified. rbms-csf-stream1 / rbms-csf-2027 in 23 Dec register; official portal first_seen 24 Dec. No earlier capture or absence proof."
+        },
+        {
+          "title": "IFI Habitats and Conservation Funding Call 2027",
+          "source_url": "https://www.fisheriesireland.ie/sites/default/files/2026-11/Habitats%20and%20Conservation%20Funding%20Call%20guide%202027.pdf",
+          "outcome": "uncertain",
+          "finding": "Guide launch 1 Nov, public announcement 9 Nov, required EOI closed 10 Dec 2026; final form 4 Feb 2027 only after EOI. Licence/permit and geography restrictive; NDRT licence/partner not verified. ifi-habitats-2027 in 23 Dec register and exact call first_seen 24 Dec, after EOI. No pre-EOI capture proof."
+        },
+        {
+          "title": "LAWPRO Small Grants and Events Scheme 2026",
+          "source_url": "https://consult.riverbasin.ie/en/content/lawpro-small-grants-and-events-scheme-2026",
+          "outcome": "uncertain",
+          "finding": "Portal confirms 27 Jul–2 Nov 2026 15:00, community water quality/citizen science/events with CWO contact. rbms-small is family match in 23 Dec register, not a dated exact round capture. No corresponding pre-closure scanner or assessment evidence."
+        },
+        {
+          "title": "Town and Village Renewal Scheme 2026 (Meath/Fingal community EOI)",
+          "source_url": "https://www.meath.ie/council/council-services/rural-regeneration/rural-development-grants/town-and-village-renewal-scheme-2026",
+          "outcome": "uncertain",
+          "finding": "Ministerial announcement 16 Sep per Fingal; Meath EOI closed 13 Nov, Fingal 11 Dec 16:00. Council-led regeneration, town-centre green spaces and climate projects; 90% cap and tenure/consents conditions. Meath page lists prior Duleek linear river walk. Partnership only, no qualifying site/authority agreement assumed; no matching 23 Dec curated ID or current dated lead. Earlier history insufficient for missed classification."
+        }
+      ]
+    }
   }
 }
