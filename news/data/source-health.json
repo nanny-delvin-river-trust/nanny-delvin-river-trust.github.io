@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T13:43:25.078859+00:00",
-  "latest_generated_at": "2026-12-29T13:43:12.226883+00:00",
+  "generated_at": "2026-12-30T12:58:05.333376+00:00",
+  "latest_generated_at": "2026-12-30T12:57:51.480405+00:00",
   "total_items": 115,
   "total_sources": 33,
-  "sources_active": 21,
-  "sources_checked_no_current_items": 10,
+  "sources_active": 20,
+  "sources_checked_no_current_items": 11,
   "sources_failed": 2,
   "items_by_section": {
     "research-papers": 36,
-    "grants-opportunities": 17,
+    "grants-opportunities": 18,
+    "ireland-catchment-practice": 15,
     "planning-infrastructure": 21,
-    "ireland-catchment-practice": 14,
-    "waterbody-evidence-alerts": 27
+    "waterbody-evidence-alerts": 25
   },
   "annotation_coverage": {
     "action_relevance": 115,
     "pressure_categories": 115,
     "local_relevance": 79,
-    "opportunity_fit": 17,
-    "research_use_type": 57
+    "opportunity_fit": 18,
+    "research_use_type": 58
   },
-  "archive_snapshots": 147,
+  "archive_snapshots": 148,
   "sources": [
     {
       "id": "google-news-nanny-delvin-local",
@@ -33,8 +33,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 11,
-      "elapsed_ms": 48,
+      "discovered_hint_count": 10,
+      "elapsed_ms": 57,
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 60,
-      "elapsed_ms": 73,
+      "elapsed_ms": 83,
       "error": null
     },
     {
@@ -62,9 +62,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 9,
-      "discovered_hint_count": 14,
-      "elapsed_ms": 39,
+      "current_item_count": 8,
+      "discovered_hint_count": 13,
+      "elapsed_ms": 65,
       "error": null
     },
     {
@@ -77,9 +77,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 12,
+      "current_item_count": 13,
       "discovered_hint_count": 74,
-      "elapsed_ms": 76,
+      "elapsed_ms": 79,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 11,
-      "elapsed_ms": 38,
+      "elapsed_ms": 49,
       "error": null
     },
     {
@@ -109,7 +109,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 75,
-      "elapsed_ms": 76,
+      "elapsed_ms": 75,
       "error": null
     },
     {
@@ -123,8 +123,8 @@
       "status": "active",
       "http_status": 200,
       "current_item_count": 1,
-      "discovered_hint_count": 73,
-      "elapsed_ms": 72,
+      "discovered_hint_count": 74,
+      "elapsed_ms": 77,
       "error": null
     },
     {
@@ -137,9 +137,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 6,
+      "current_item_count": 7,
       "discovered_hint_count": 100,
-      "elapsed_ms": 89,
+      "elapsed_ms": 91,
       "error": null
     },
     {
@@ -152,7 +152,7 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 5,
+      "current_item_count": 6,
       "discovered_hint_count": 77,
       "elapsed_ms": 77,
       "error": null
@@ -168,8 +168,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 77,
-      "elapsed_ms": 73,
+      "discovered_hint_count": 76,
+      "elapsed_ms": 79,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 50,
-      "elapsed_ms": 57,
+      "elapsed_ms": 65,
       "error": null
     },
     {
@@ -198,8 +198,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 78,
-      "elapsed_ms": 76,
+      "discovered_hint_count": 77,
+      "elapsed_ms": 85,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 94,
-      "elapsed_ms": 865,
+      "elapsed_ms": 958,
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 352,
-      "elapsed_ms": 1734,
+      "elapsed_ms": 1357,
       "error": null
     },
     {
@@ -244,7 +244,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 48,
-      "elapsed_ms": 59,
+      "elapsed_ms": 62,
       "error": null
     },
     {
@@ -255,11 +255,11 @@
       "scope": "ireland birds ecology",
       "url": "https://news.google.com/rss/search?q=%28wetland%20birds%20OR%20waterbirds%20OR%20waders%20OR%20shorebirds%20OR%20estuary%20birds%20OR%20wintering%20birds%29%20%28Ireland%20OR%20Irish%29%20%28estuary%20OR%20river%20OR%20lagoon%20OR%20wetland%20OR%20saltmarsh%29&hl=en-IE&gl=IE&ceid=IE:en",
       "host": "news.google.com",
-      "status": "active",
+      "status": "checked-no-current-items",
       "http_status": 200,
-      "current_item_count": 1,
+      "current_item_count": 0,
       "discovered_hint_count": 76,
-      "elapsed_ms": 81,
+      "elapsed_ms": 77,
       "error": null
     },
     {
@@ -274,7 +274,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 50,
-      "elapsed_ms": 64,
+      "elapsed_ms": 388,
       "error": null
     },
     {
@@ -288,8 +288,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 9,
-      "elapsed_ms": 42,
+      "discovered_hint_count": 10,
+      "elapsed_ms": 51,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "http_status": 200,
       "current_item_count": 0,
       "discovered_hint_count": 24,
-      "elapsed_ms": 49,
+      "elapsed_ms": 58,
       "error": null
     },
     {
@@ -318,8 +318,8 @@
       "status": "checked-no-current-items",
       "http_status": 200,
       "current_item_count": 0,
-      "discovered_hint_count": 51,
-      "elapsed_ms": 68,
+      "discovered_hint_count": 50,
+      "elapsed_ms": 70,
       "error": null
     },
     {
@@ -332,9 +332,9 @@
       "host": "news.google.com",
       "status": "active",
       "http_status": 200,
-      "current_item_count": 4,
+      "current_item_count": 3,
       "discovered_hint_count": 48,
-      "elapsed_ms": 59,
+      "elapsed_ms": 69,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 44,
-      "elapsed_ms": 59,
+      "elapsed_ms": 74,
       "error": null
     },
     {
@@ -364,7 +364,7 @@
       "http_status": 403,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 174,
+      "elapsed_ms": 426,
       "error": null
     },
     {
@@ -379,7 +379,7 @@
       "http_status": 200,
       "current_item_count": 2,
       "discovered_hint_count": 117,
-      "elapsed_ms": 1077,
+      "elapsed_ms": 1070,
       "error": null
     },
     {
@@ -394,7 +394,7 @@
       "http_status": 200,
       "current_item_count": 6,
       "discovered_hint_count": 223,
-      "elapsed_ms": 509,
+      "elapsed_ms": 437,
       "error": null
     },
     {
@@ -409,7 +409,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 181,
-      "elapsed_ms": 1050,
+      "elapsed_ms": 1148,
       "error": null
     },
     {
@@ -424,7 +424,7 @@
       "http_status": 200,
       "current_item_count": 3,
       "discovered_hint_count": 426,
-      "elapsed_ms": 1078,
+      "elapsed_ms": 991,
       "error": null
     },
     {
@@ -439,7 +439,7 @@
       "http_status": 200,
       "current_item_count": 4,
       "discovered_hint_count": 84,
-      "elapsed_ms": 713,
+      "elapsed_ms": 866,
       "error": null
     },
     {
@@ -454,7 +454,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 38,
-      "elapsed_ms": 2369,
+      "elapsed_ms": 2621,
       "error": null
     },
     {
@@ -469,7 +469,7 @@
       "http_status": 404,
       "current_item_count": 0,
       "discovered_hint_count": 0,
-      "elapsed_ms": 88,
+      "elapsed_ms": 115,
       "error": null
     },
     {
@@ -484,7 +484,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 107,
-      "elapsed_ms": 97,
+      "elapsed_ms": 88,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "http_status": 200,
       "current_item_count": 15,
       "discovered_hint_count": 207,
-      "elapsed_ms": 616,
+      "elapsed_ms": 779,
       "error": null
     },
     {
@@ -514,7 +514,7 @@
       "http_status": 200,
       "current_item_count": 1,
       "discovered_hint_count": 109,
-      "elapsed_ms": 970,
+      "elapsed_ms": 1121,
       "error": null
     }
   ]
