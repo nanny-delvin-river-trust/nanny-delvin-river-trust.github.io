@@ -498,6 +498,176 @@
         "checked": "2026-12-29",
         "finding": "Who Can Apply requires volunteer-led work and no paid staff; exclusions forbid payment to grantee or family for time or services. Occasional professional services are allowed. Not an explicit director-remuneration clause or director-specific professional services permission; ask whether a director may undertake a separate paid service."
       }
+    },
+    "2a8c3d357208c4c32ce38df2": {
+      "title": "European Solidarity Corps 2027 · Solidarity Projects (ESC30), Round 1",
+      "lead_url": "https://www.leargas.ie/news/the-2027-european-solidarity-corps-call-for-proposals-is-open/",
+      "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf",
+      "checked": "2026-12-30",
+      "added_at": "2026-12-30T08:58:18Z",
+      "assessed_at": "2026-12-30T08:58:18Z",
+      "programme_id": "",
+      "call_status": "open",
+      "funder": "European Commission / Léargas (Irish national agency)",
+      "decision": "conditional",
+      "eligibility": "Irish CLG may apply on behalf of an autonomous group of at least five eligible 18–30-year-olds, not as the author/leader of its own project. No registered-charity-only criterion in guide. Group, proposed activity, registration, capacity, consent and finances not established.",
+      "criteria": [
+        {
+          "label": "Applicant",
+          "status": "yes",
+          "finding": "Any legally established public or private body may apply on behalf of the group; an Irish CLG is a permitted form in principle.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        },
+        {
+          "label": "Youth-led",
+          "status": "conditional",
+          "finding": "At least five 18–30-year-olds at project start, legally resident in same participating country and registered in ESC Portal; they independently initiate, plan and deliver.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        },
+        {
+          "label": "Role and purpose",
+          "status": "conditional",
+          "finding": "NDRT's role is primarily financial and administrative support to the group; environmental sustainability is a programme priority; demonstrate European added value, inclusion, community benefit and learning.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        },
+        {
+          "label": "Area",
+          "status": "yes",
+          "finding": "Project normally in applicant country; Irish local catchment action is within country scope.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        },
+        {
+          "label": "Duration",
+          "status": "yes",
+          "finding": "2–12 months; Round 1 projects start 1 June–31 December 2027.",
+          "source_url": "https://www.leargas.ie/application-process/deadlines/"
+        },
+        {
+          "label": "Match and cash",
+          "status": "conditional",
+          "finding": "Unit-cost rates incorporate co-financing principle; no fixed applicant cash match rate in Solidarity Projects table. Actual resource shortfall, agreement/payments and staff costs must be checked.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        },
+        {
+          "label": "Application",
+          "status": "conditional",
+          "finding": "EU Login and OID, participant PRNs, signed declaration, project plan and budget. Submit ESC30 form; scoring minimum 60 and half each criterion. Portal inaccessible through 5 Jan; deadline unchanged.",
+          "source_url": "https://www.leargas.ie/application-process/projects/applying-for-european-solidarity-corps-solidarity-projects/"
+        },
+        {
+          "label": "Coach",
+          "status": "conditional",
+          "finding": "Justified external coach can come from applicant organisation, but cannot be member of youth group. Up to 12 days; director-specific permission not established.",
+          "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf"
+        }
+      ],
+      "amount": "€630/month project management, maximum €7,560 over 12 months; justified coaching €255/day in Ireland × up to 12 days (€3,060); combined ordinary unit-cost maximum €10,620. Approved inclusion exceptional costs in addition (target-group limit €7,000; separate participant costs on justification). Overall 2027 ESC budget €194m, not applicant cap.",
+      "deadline": "2027-02-18",
+      "deadline_time": "11:00",
+      "scope": "Autonomous youth-led community solidarity projects, including accessible local environmental activity, skills development and digital engagement; not NDRT-led routine operations or conventional paid staff recruitment. Separate Irish October deadline exists for Round 2; not substituted for this round.",
+      "coverage": {
+        "admin": {
+          "status": "no",
+          "finding": "No unrestricted organisational administration category; project unit cost relates only to the youth-led project."
+        },
+        "project_staff": {
+          "status": "conditional",
+          "finding": "Coaching unit cost expressly supports justified external coach including someone from the applicant organisation, up to 12 days; ordinary coordinator salary not expressly eligible."
+        },
+        "project_admin": {
+          "status": "yes",
+          "finding": "€630/month unit contribution includes project management and implementation; applicant may help with financial/administrative duties."
+        },
+        "running": {
+          "status": "no",
+          "finding": "No general running-cost entitlement. Project costs only; do not treat as unrestricted support."
+        }
+      },
+      "objective": "community",
+      "priority": "Medium",
+      "effort": "Moderate: youth group and registration, OID, project plan, budget, learning/evaluation and reporting; confirm prefinancing and any shortfall.",
+      "project_idea": "If a genuine group of five or more local young adults wishes to lead it, support a youth-designed river citizen-science, litter-prevention or habitat awareness project in the Nanny/Delvin catchments.",
+      "action": "Ask Léargas whether NDRT can be applicant/administrative host for a self-organised local youth group, and clarify coaching and project management cost treatment before proceeding.",
+      "contact": "info@leargas.ie",
+      "evidence_note": "30 Dec: official 2027 call marked open by Léargas (9 Dec); national deadlines page, 2027 guide v2 Part B pp.63–69/Part E, corrigendum, ESC30 Round 1 sample and application instructions checked. Live portal under officially announced maintenance 23 Dec–5 Jan inclusive; no application submitted. NDRT group/permissions, cash flow, insurance/financial capacity, and operational pay unverified. https://www.leargas.ie/news/unavailability-of-it-tools-supporting-erasmus-and-esc/",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf",
+        "checked": "2026-12-30",
+        "finding": "2027 Guide v2 Part B pp.64–69 permits any legal public/private organisation applying for a youth group and an external coach from the applicant organisation. Neither establishes a director remuneration prohibition, unpaid-director condition or expressly authorises a director as paid coach. Ask Léargas; constitution and arrangements unverified."
+      }
+    },
+    "5da33c0b81a9bc11e6819f91": {
+      "title": "Community Climate Action Programme · Phase 3 (2027)",
+      "lead_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme",
+      "source_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme",
+      "checked": "2026-12-30",
+      "added_at": "",
+      "assessed_at": "2026-12-30T08:58:18Z",
+      "programme_id": "",
+      "call_status": "watch",
+      "funder": "Department of Climate, Energy and the Environment / local authorities",
+      "decision": "unknown",
+      "eligibility": "Nationwide third phase for community groups; March 2027 expected. No full Phase 3 eligibility rules or Meath/Fingal application window located. NDRT CLG and non-charity status must be assessed against new criteria, not Phase 2 rules.",
+      "criteria": [
+        {
+          "label": "Purpose",
+          "status": "yes",
+          "finding": "Official council announcement describes further community-led climate action; five themes include local climate/environmental action.",
+          "source_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme"
+        },
+        {
+          "label": "Geography and applicant",
+          "status": "unknown",
+          "finding": "National allocation announced; specific Meath/Fingal Phase 3 location, membership, legal status and applicant criteria not yet confirmed.",
+          "source_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme"
+        },
+        {
+          "label": "Dates and grant terms",
+          "status": "unknown",
+          "finding": "Expected March 2027 opening; exact dates, applicant categories, award caps, match, cash and administrative conditions unpublished in reviewed announcement.",
+          "source_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme"
+        }
+      ],
+      "amount": "€30m additional national allocation announced; applicant cap and local allocation unknown.",
+      "deadline": "",
+      "deadline_time": "",
+      "scope": "Prospective local climate action projects; current-round eligible cost rules and exclusions not yet published.",
+      "coverage": {
+        "admin": {
+          "status": "unknown",
+          "finding": "No Phase 3 administrator costs published."
+        },
+        "project_staff": {
+          "status": "unknown",
+          "finding": "No Phase 3 personnel rules published."
+        },
+        "project_admin": {
+          "status": "unknown",
+          "finding": "No Phase 3 project administration rules published."
+        },
+        "running": {
+          "status": "unknown",
+          "finding": "No Phase 3 running-cost rules published."
+        }
+      },
+      "objective": "sustainable",
+      "priority": "Medium",
+      "effort": "Unknown pending local guidance; expect project planning, eligibility, approvals and budget but do not assume past rules.",
+      "project_idea": "Potential community-led climate resilience or biodiversity intervention with measurable climate rationale, subject to local criteria and permissions.",
+      "action": "Monitor official Meath and Fingal Phase 3 application guidance and assess once dates and criteria publish.",
+      "contact": "",
+      "evidence_note": "Carlow County Council announcement dated 15 Dec 2026 confirms additional national funding and expected March 2027 launch. It is not the NDRT application page and does not establish local eligibility. Existing Phase 2 records kept intact; no exact opening/deadline or formal Phase 3 application found.",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://carlow.ie/news/2026/carlow-county-council-welcomes-third-phase-community-climate-action-programme",
+        "checked": "2026-12-30",
+        "finding": "Phase 3 announcement has no eligibility handbook or director remuneration clauses. All three governance questions unknown; do not carry Phase 2 criteria forward. NDRT constitution and remuneration unverified."
+      }
     }
   }
 }
