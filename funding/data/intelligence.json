@@ -64,6 +64,30 @@
       "reason": "Council-led town/village regeneration call invites community proposals including green spaces and climate action; potential Delvin-area town-centre partnership only, not NDRT salary or confirmed direct grant. 2026 EOI closed 11 December; future round not announced.",
       "checked": "2026-12-29",
       "added_at": "2026-12-29T08:59:15Z"
+    },
+    "auto-meta-community-action-grants": {
+      "name": "Meta · Data Centre Community Action Grants",
+      "url": "https://datacenters.atmeta.com/community-action-grants/",
+      "evidence_url": "https://www.changex.org/funds/Meta-CloneeDataCenter",
+      "reason": "Annual County Meath grant programme supports registered nonprofits/CLGs, community tech, sustainable communities and STEAM; 2027 round closed 19 Oct 2026, future rounds worth monitoring for NDRT water education or digital engagement. No future dates or salary entitlement.",
+      "checked": "2026-12-30",
+      "added_at": "2026-12-30T08:58:54Z"
+    },
+    "auto-fingal-leader-implementing-partner": {
+      "name": "Fingal LEADER Partnership · Dublin Rural LEADER",
+      "url": "https://www.fingalleaderpartnership.ie/dublin-rural-leader",
+      "evidence_url": "https://www.fingalleaderpartnership.ie/dublin-rural-leader/funding-pathways",
+      "reason": "Official implementing partner has current environmental / water quality funding pathways, eligibility and news on project awards; complements curated Fingal Council page. Actual rural location, match, costs and live windows require specific verification.",
+      "checked": "2026-12-30",
+      "added_at": "2026-12-30T08:58:54Z"
+    },
+    "auto-open-rivers-home": {
+      "name": "European Open Rivers Programme · official announcements",
+      "url": "https://openrivers.eu/",
+      "evidence_url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "reason": "Alternative verified current official call announcement for overdue monitored grant page (next 1 Feb–5 Mar 2027). Same provider, not a separate grant; original call page retained. Direct source recheck confirmed window unchanged.",
+      "checked": "2026-12-30",
+      "added_at": "2026-12-30T08:58:54Z"
     }
   },
   "programmes": {
@@ -545,6 +569,147 @@
         "source_url": "https://theriverstrust.org/about-us/news/2025-what-a-year-a-message-from-the-rivers-trust-all-ireland-director-mark-horton",
         "checked": "2026-12-29",
         "finding": "Official historical review confirms development/first-staff support only; no current public grant rules, constitution director-pay clause, unpaid-director requirement or separate operational employment terms located. No inference of cessation or eligibility."
+      }
+    },
+    "heritage-stewardship-2027": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2026-12-30",
+      "next_review": "2027-01-22",
+      "programme_url": "https://www.heritagecouncil.ie/funding/heritage-funding-opportunities/heritage-stewardship-fund",
+      "source_url": "https://www.heritagecouncil.ie/content/files/HSF-Guide-2027_2026-11-24-145748_xpqd.pdf",
+      "reason": "2027 guidelines and scheme page confirm 20 Nov opening, 29 Jan 2027 at 17:00 close. €5,000–€30,000 applicant grant; €400,000 scheme total. Public-sector staff only, excluding Ceangal-supported roles. NDRT not direct applicant; eligible public-sector lead only. Minimum 10% cash match, payroll/overheads excluded; project completion 14 Nov 2027.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-01-29",
+          "time": "17:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.heritagecouncil.ie/content/files/HSF-Guide-2027_2026-11-24-145748_xpqd.pdf",
+        "checked": "2026-12-30",
+        "finding": "2027 guide pp.1–3 limits applicants to staff in public-sector organisations, excludes payroll and administrative overheads; no express grant-specific director remuneration clause or separate director employment permission located. NDRT not eligible directly; cost exclusion does not establish director-governance rules."
+      }
+    },
+    "gsi-geoheritage-2027": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-30",
+      "next_review": "2027-02-15",
+      "programme_url": "https://gsi.ie/programmes-projects/geoheritage/geoheritage-projects/annual-geoheritage-grant-funding/",
+      "source_url": "https://gsi.geodata.gov.ie/downloads/Geoheritage/Other/Geoheritage_Programme_small_grants_2027.pdf",
+      "reason": "Actual 2027 GSI call guidance located: closing 9 Dec 2026 at 12:00; annual scheme up to €10,000 per project; geoheritage outreach and education, not generic water research. 80% upfront, final 20% after reporting; successful applicant must have €12.7m employer and €6.5m public liability insurance in place, VAT not paid; one application. No new round announced.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-12-09",
+          "time": "12:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://gsi.geodata.gov.ie/downloads/Geoheritage/Other/Geoheritage_Programme_small_grants_2027.pdf",
+        "checked": "2026-12-30",
+        "finding": "2027 guidance Application Process and award criteria (pp.2–3), specimen grant agreement and insurance requirements reviewed; no explicit director pay clause or paid-director operational provision located. Salary/admin cost entitlement not established. NDRT insurance and constitution unverified."
+      }
+    },
+    "leader-dublin": {
+      "state": "current",
+      "basis": "official_active_programme",
+      "checked": "2026-12-30",
+      "next_review": "2027-01-29",
+      "programme_url": "https://www.fingal.ie/index.php/council/service/rural-development-leader-programme",
+      "source_url": "https://www.fingalleaderpartnership.ie/dublin-rural-leader/am-i-eligible",
+      "reason": "Official implementing partner continues 2023–27 programme and invites project ideas; Green Future theme expressly includes biodiversity, habitat and water quality. Eligible Fingal electoral districts include Balscadden, Balbriggan Rural, Garristown, Hollywood; actual NDRT site and applicant location unverified. Evidence of matching funds and delivery capacity required; no fixed current closing dates found. Ask provider for grant route, cap and terms.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.fingalleaderpartnership.ie/dublin-rural-leader/am-i-eligible",
+        "checked": "2026-12-30",
+        "finding": "Implementing partner's eligibility page (location, LDS, match, capacity) and Green Future funding pathway checked; no current project-specific funding agreement or director-remuneration provisions published on reviewed pages. Constitutional prohibition, unpaid director eligibility and separate operational pay unknown; confirm with provider."
+      }
+    },
+    "eirgrid-east-meath-north-dublin": {
+      "state": "uncertain",
+      "basis": "official_prospective_fund",
+      "checked": "2026-12-30",
+      "next_review": "2027-01-13",
+      "programme_url": "https://www.eirgrid.ie/eastmeathnorthdublin",
+      "source_url": "https://www.eirgrid.ie/eastmeathnorthdublin",
+      "reason": "Official project page and Oct 2025 announcement confirm €3,478,300 total over three phases linked to construction, midpoint and energisation; M-CO appointed. Biodiversity/community/sustainability scope and host communities only. No individual applicant cap, open window or geographic overlap established; do not assume NDRT eligibility.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.eirgrid.ie/eastmeathnorthdublin",
+        "checked": "2026-12-30",
+        "finding": "Official project and fund announcement provide purpose, phased fund value and administrator only; no scheme applicant terms or director-pay provisions located. Constitution/remuneration, staff costs and applicant conditions unknown."
+      }
+    },
+    "ri-discover-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-30",
+      "next_review": "2027-02-15",
+      "programme_url": "https://www.researchireland.ie/funding/discover/",
+      "source_url": "https://media.researchireland.ie/wp-content/uploads/2026/04/2026-Discover-Programme-Call.pdf",
+      "reason": "2026 public engagement round closed 11 June 13:00; Other Body route expressly includes CLGs with strategic eligibility and supporting records. Project cap €75k plus eligible project admin to 15%; existing salaries funded elsewhere excluded; no direct research costs for citizen science. Sustaining initiative separately restricted to established track record. No 2027 call confirmed; historic round kept closed.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-06-11",
+          "time": "13:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://media.researchireland.ie/wp-content/uploads/2026/04/2026-Discover-Programme-Call.pdf",
+        "checked": "2026-12-30",
+        "finding": "2026 guide Sections 3–4 and Appendix B plus Other Body eligibility checklist require organisational status, financial evidence and appropriate salary figures, prohibit double funding, permit justified project management. No express constitution prohibition, unpaid director criterion or director-specific employment permission located. No inference for future call; ask Research Ireland."
+      }
+    },
+    "npws-pathfinder-2027": {
+      "state": "uncertain",
+      "basis": "official_prospective_fund",
+      "checked": "2026-12-30",
+      "next_review": "2027-01-13",
+      "programme_url": "https://www.npws.ie/news/minister-o%E2%80%99sullivan-publishes-ireland%E2%80%99s-draft-nature-restoration-plan-and-announces-%E2%82%AC20m",
+      "source_url": "https://www.npws.ie/news/minister-o%E2%80%99sullivan-publishes-ireland%E2%80%99s-draft-nature-restoration-plan-and-announces-%E2%82%AC20m",
+      "reason": "NPWS announcement of 24 Nov 2026 confirms €20m national 2027 pathfinder fund for scalable pilot restoration on public and private land. No application rules, applicant limits, local geography, window or delivery route established. No withdrawal or replacement evidence.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.npws.ie/news/minister-o%E2%80%99sullivan-publishes-ireland%E2%80%99s-draft-nature-restoration-plan-and-announces-%E2%82%AC20m",
+        "checked": "2026-12-30",
+        "finding": "Official announcement only; separate future call guidelines absent. No director remuneration, unpaid director or operational employment rules available; neither eligibility nor disqualification inferred."
       }
     }
   },
