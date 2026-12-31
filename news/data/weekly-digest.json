@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-30T12:58:05.334325+00:00",
-  "latest_generated_at": "2026-12-30T12:57:51.480405+00:00",
+  "generated_at": "2026-12-31T13:16:28.628313+00:00",
+  "latest_generated_at": "2026-12-31T13:16:18.942945+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
+    "grants-opportunities": 17,
     "research-papers": 36,
-    "grants-opportunities": 18,
-    "ireland-catchment-practice": 15,
-    "planning-infrastructure": 21,
-    "waterbody-evidence-alerts": 25
+    "ireland-catchment-practice": 14,
+    "planning-infrastructure": 22,
+    "waterbody-evidence-alerts": 26
   },
   "top_pressure_categories": [
     {
       "pressure": "planning / infrastructure",
-      "count": 34
+      "count": 35
     },
     {
       "pressure": "habitat / biodiversity",
@@ -21,11 +21,11 @@
     },
     {
       "pressure": "policy / governance",
-      "count": 29
+      "count": 28
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 28
+      "count": 27
     },
     {
       "pressure": "water quality",
@@ -53,7 +53,7 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 8
+      "count": 9
     },
     {
       "pressure": "general catchment signal",
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "23 days old",
+      "freshness_label": "24 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -98,7 +98,7 @@
       "published": "2026-10-03",
       "score": 89,
       "practical_score": 129.0,
-      "freshness_label": "88 days old",
+      "freshness_label": "89 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -125,7 +125,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "77 days old",
+      "freshness_label": "78 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -151,10 +151,10 @@
       "url": "https://www.npws.ie/news",
       "section": "grants-opportunities",
       "source_name": "NPWS",
-      "published": "2026-11-24",
+      "published": "2027-01-01",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "36 days old",
+      "freshness_label": "-1 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
