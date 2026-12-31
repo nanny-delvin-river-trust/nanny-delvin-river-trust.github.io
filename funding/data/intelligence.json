@@ -88,6 +88,22 @@
       "reason": "Alternative verified current official call announcement for overdue monitored grant page (next 1 Feb–5 Mar 2027). Same provider, not a separate grant; original call page retained. Direct source recheck confirmed window unchanged.",
       "checked": "2026-12-30",
       "added_at": "2026-12-30T08:58:54Z"
+    },
+    "auto-vantage-gillinstown-solar": {
+      "name": "Vantage Renewables / SECAD · Gillinstown Solar Farm Community Benefit Fund",
+      "url": "https://solarcommunityfunds.ie/vantage-re/",
+      "evidence_url": "https://www.secad.ie/managing-community-benefit-funds/",
+      "reason": "Official administrator portal lists Gillinstown Solar Farm (Duleek, Meath) and 2026 opening; community and nonprofit local environmental projects plausible in the Nanny catchment. Meath PPN reported 22 June 2026 closure; no 2027 dates or current terms confirmed. Separate nominated-household stream is not applicable. Check current governance and area rules before any application.",
+      "checked": "2026-12-31",
+      "added_at": "2026-12-31T08:57:53Z"
+    },
+    "auto-ssgt-grant-programmes": {
+      "name": "St Stephen’s Green Trust · Grant Programmes 2027",
+      "url": "https://www.ssgt.ie/grant-programmes-2027/",
+      "evidence_url": "https://www.ssgt.ie/grant-programmes-2027/",
+      "reason": "All-island social justice capacity/advocacy funding includes climate justice, principally charities but other nonprofits may be considered. Only a narrow lived-experience climate justice plus related social disadvantage project/partnership could be plausible for NDRT; routine river restoration not established. Full criteria due 11 Jan 2027; no application open yet, eligibility and costs unverified.",
+      "checked": "2026-12-31",
+      "added_at": "2026-12-31T08:57:53Z"
     }
   },
   "programmes": {
@@ -710,6 +726,142 @@
         "source_url": "https://www.npws.ie/news/minister-o%E2%80%99sullivan-publishes-ireland%E2%80%99s-draft-nature-restoration-plan-and-announces-%E2%82%AC20m",
         "checked": "2026-12-30",
         "finding": "Official announcement only; separate future call guidelines absent. No director remuneration, unpaid director or operational employment rules available; neither eligibility nor disqualification inferred."
+      }
+    },
+    "rbms-csf-next": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-31",
+      "next_review": "2027-01-30",
+      "programme_url": "https://riverbasin.ie/funding/",
+      "source_url": "https://riverbasin.ie/catchment-support-fund/",
+      "reason": "Official scheme identifies recurring core-capacity funding (awards in 2024–26, 2027 applications closed 16 Nov 2026). Next distinct round not announced; no application dates, rates or rules for that round. Monitor publication and discuss a costed coordinator work plan with the CWO.",
+      "call_status": "watch",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://riverbasin.ie/catchment-support-fund/",
+        "checked": "2026-12-31",
+        "finding": "Scheme page and 2027 launch/application portal checked. 2027 guidance is not evidence for the next round; constitution prohibition, unpaid director criterion and separate director operational remuneration all unverified for the next call."
+      }
+    },
+    "leader-meath": {
+      "state": "current",
+      "basis": "official_active_programme",
+      "checked": "2026-12-31",
+      "next_review": "2027-01-30",
+      "programme_url": "https://www.meath.ie/council/council-services/community/local-community-development/leader",
+      "source_url": "https://assets.gov.ie/static/documents/09fe3ad4/23-27_LEADER_Operating_Rules_v9.pdf",
+      "reason": "Council confirms 2023–27 LEADER and Meath Partnership as implementing partner; rural environment and climate themes include capacity building. National rules v9 (6 Nov 2026), Appendix 9 application form identifies CLGs, governing documents and higher community rate conditions. Local window/cap, project site, match, tax, insurance and cost eligibility not confirmed; enquire with leader@meathpartnership.ie.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://assets.gov.ie/static/documents/09fe3ad4/23-27_LEADER_Operating_Rules_v9.pdf",
+        "checked": "2026-12-31",
+        "finding": "V9 application form (PDF pp.169–170) requires governing documents and non-distribution/community benefit for higher community rate; LAG conflict rules address decision-makers, not applicant directors. No affirmative director-pay constitution clause or director employment rule located. Ask Meath Partnership about project-specific terms."
+      }
+    },
+    "fingal-community": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-31",
+      "next_review": "2027-01-07",
+      "programme_url": "https://www.fingal.ie/council/service/community-grants-and-funding",
+      "source_url": "https://www.fingal.ie/sites/default/files/2026-05/funding-criteria-2026-final.pdf",
+      "reason": "Council page and 2026 general criteria (pp.1–6) specify Community Activities annual Jan 1–June 30, €3,000 max, 100% eligible cost, environmental enhancement/equipment, insurance up to €500; salaries and ongoing admin/running costs excluded. Significant Fingal operation, ≥80% Fingal residents, ≥12 months established and ≥6 months Fingal PPN, tax registration and indemnity required. Two 50% instalments; no advance spending. Online application currently unavailable; no separate 2027 criteria confirmed; verify reopening and eligibility.",
+      "call_status": "watch",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.fingal.ie/sites/default/files/2026-05/funding-criteria-2026-final.pdf",
+        "checked": "2026-12-31",
+        "finding": "General criteria pp.1–2 and 4–6 require financial policy/treasurer, tax registration and group insurance; all salaries excluded from grant costs, but no express restriction on organisational director pay or separate director employment elsewhere. Separate project professional fees are limited; ask council about director-related supplier costs and 2027 rules."
+      }
+    },
+    "seai-ress-community-benefit": {
+      "state": "current",
+      "basis": "official_active_programme",
+      "checked": "2026-12-31",
+      "next_review": "2027-01-14",
+      "programme_url": "https://www.seai.ie/grants/community-grants/community-benefit-funds",
+      "source_url": "https://assets.gov.ie/static/documents/Rulebook_for_CBFs_under_RESS_branded.pdf",
+      "reason": "May 2025 RESS rulebook §§4.4.1–4.4.3 confirms local annual applications (exceptions for small funds), nonprofit SDG projects, local benefit and fund-specific weighted criteria, not a central grant. SEAI index reachable; Gaskinstown current detailed call unverified. SECAD Vantage Gillinstown (Duleek) local route identified, previous round only. Check individual administrator, area, applicant cap, costs and dates; SEAI register remains a monitoring route.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "required",
+        "director_operational_pay": "unknown",
+        "source_url": "https://assets.gov.ie/static/documents/Rulebook_for_CBFs_under_RESS_branded.pdf",
+        "checked": "2026-12-31",
+        "finding": "§4.4.2(9)(a) requires supporting documentation including constitution confirming nonprofit status and a statement that directors/trustees are not remunerated. Explicit unpaid-director condition; whether prohibition must be written into constitution and whether separate operational employment/consultancy is permitted are not expressly resolved. §2.4 fund committee rules are not applicant board rules. Confirm for the actual local call; no conclusion about NDRT's arrangements."
+      }
+    },
+    "npws-natura-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-31",
+      "next_review": "2027-01-30",
+      "programme_url": "https://www.npws.ie/peatlands-and-turf-cutting/peatlands-and-natura-community-engagement-scheme-2026",
+      "source_url": "https://www.npws.ie/sites/default/files/files/pces-2026-terms-and-conditions-english.pdf",
+      "reason": "2026 round closed 9 Jan 2026; official terms §2 explicitly annual subject to budget. Historic maximum €40,000 Natura/€20,000 other peatland, 80% project costs; §4.1 allowed identified overhead up to 10% of allocation, §3.6 necessary professional oversight up to 5%, not a salary entitlement. Legal entity proof, conservation objectives, permissions and match required. Nanny Estuary SPA plausible site, but no 2027 call or rules found; do not carry historic terms forward.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-01-09",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.npws.ie/sites/default/files/files/pces-2026-terms-and-conditions-english.pdf",
+        "checked": "2026-12-31",
+        "finding": "2026 terms §§3, 3.5–3.6, 4.1, 5.1 and 10.4 require formal status, sound governance, project records and legal status proof; charity is given as an example. Voluntary in-kind project admin excluded. No express director-pay prohibition, unpaid-director eligibility or operational pay confirmation located. No 2027 governance criteria yet."
+      }
+    },
+    "epa-research-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2026-12-31",
+      "next_review": "2027-02-14",
+      "programme_url": "https://www.epa.ie/our-services/research/epa--research-funding/epa-research-call/",
+      "source_url": "https://www.epa.ie/publications/research/current-call-documents/EPA_Research_Call_2026_Guidelines_and_Terms_and_Conditions.pdf",
+      "reason": "Official 2026 call closed 28 May 16:00 (lead organisation authorisation 4 Jun 16:00); annual programme has multiple historic rounds. 2026 topic caps €330k/€660k, guidelines pp.13–14 specify NGO/PBE/registered charity rate max 95%, verified payroll/project costs; p.23 overhead max 30% of modified costs. NDRT NGO classification, research capability, partner, cash and match not verified; no 2027 call confirmed. Retain historic round.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-05-28",
+          "time": "16:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.epa.ie/publications/research/current-call-documents/EPA_Research_Call_2026_Guidelines_and_Terms_and_Conditions.pdf",
+        "checked": "2026-12-31",
+        "finding": "2026 guidelines Part 1 Section D (pp.13–14, 23) address funding category, payroll, time records and overhead; applicant staff salary eligibility is not express permission for paid directors. No express constitutional ban, unpaid-director criterion or director-specific employment provision located. Seek EPA clarification for a future project."
       }
     }
   },
