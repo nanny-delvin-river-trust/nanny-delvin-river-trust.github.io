@@ -104,6 +104,30 @@
       "reason": "All-island social justice capacity/advocacy funding includes climate justice, principally charities but other nonprofits may be considered. Only a narrow lived-experience climate justice plus related social disadvantage project/partnership could be plausible for NDRT; routine river restoration not established. Full criteria due 11 Jan 2027; no application open yet, eligibility and costs unverified.",
       "checked": "2026-12-31",
       "added_at": "2026-12-31T08:57:53Z"
+    },
+    "auto-secad-community-benefit-funds": {
+      "name": "SECAD Partnership – Community Benefit Funds",
+      "url": "https://www.secad.ie/managing-community-benefit-funds/",
+      "evidence_url": "https://solarcommunityfunds.ie/vantage-re/",
+      "reason": "Official administrator lists actual renewable-energy community benefit funds, including Vantage; Gillinstown solar scheme near Duleek may be relevant to NDRT catchments. 2026 Vantage round closed; no 2027 dates verified. Alternate provider page improves monitoring while original remains queued/failed; exact eligibility and geography call-specific.",
+      "checked": "2027-01-01",
+      "added_at": "2027-01-01T08:57:46Z"
+    },
+    "auto-pobal-community-services-programme": {
+      "name": "Pobal – Community Services Programme",
+      "url": "https://www.pobal.ie/programmes/community-services-programme-csp/",
+      "evidence_url": "https://www.pobal.ie/programmes/community-services-programme-csp/information-on-the-programme/",
+      "reason": "Potential manager and employment co-funding for qualifying community/social enterprises delivering local services; requires trading/fundraising revenue and targeted employment conditions. 2026 intake ended; no new window established. NDRT service model, finances, staffing and conditions unverified; not direct core-grant entitlement.",
+      "checked": "2027-01-01",
+      "added_at": "2027-01-01T08:57:46Z"
+    },
+    "auto-rea-horizon-cluster6": {
+      "name": "European Research Executive Agency – Horizon Europe Cluster 6",
+      "url": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-cluster-6-food-bioeconomy-natural-resources-agriculture-and-environment_en",
+      "evidence_url": "https://rea.ec.europa.eu/horizon-europe-who-should-apply_en?prefLang=it",
+      "reason": "Official 2027 calls on biodiversity, water, restoration and environmental monitoring, with February/April openings. Legal organisations may participate subject to capacity and topic criteria; most calls require multinational consortia. NDRT may be a catchment stakeholder/partner, not assumed lead applicant or direct salary recipient.",
+      "checked": "2027-01-01",
+      "added_at": "2027-01-01T08:57:46Z"
     }
   },
   "programmes": {
@@ -862,6 +886,147 @@
         "source_url": "https://www.epa.ie/publications/research/current-call-documents/EPA_Research_Call_2026_Guidelines_and_Terms_and_Conditions.pdf",
         "checked": "2026-12-31",
         "finding": "2026 guidelines Part 1 Section D (pp.13–14, 23) address funding category, payroll, time records and overhead; applicant staff salary eligibility is not express permission for paid directors. No express constitutional ban, unpaid-director criterion or director-specific employment provision located. Seek EPA clarification for a future project."
+      }
+    },
+    "board-ea429a4f": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2027-01-01",
+      "next_review": "2027-01-31",
+      "programme_url": "https://thepollinationproject.org/apply/",
+      "source_url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+      "reason": "Current 2027 portal opened 1 Jan at 08:01 Ireland; official cutoff 1 July at 07:59 Ireland, rolling monthly decisions. Up to US$500 for first-time volunteer-led early-stage nonprofits with no paid staff; eligible budget ceilings and NDRT arrangements unverified. Apply link reaches sign-in; internal form not inspected.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-07-01",
+          "time": "07:59"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://thepollinationproject.org/apply/",
+        "checked": "2027-01-01",
+        "finding": "Who Can Apply and exclusions: volunteer-led without paid staff; grantee/family payments excluded; occasional professional services allowed. No express constitution or unpaid-director condition or director-specific permission for separate operational pay. Ask funder; actual NDRT arrangements unknown."
+      }
+    },
+    "board-974cc303": {
+      "state": "current",
+      "basis": "official_rolling",
+      "checked": "2027-01-01",
+      "next_review": "2027-01-31",
+      "programme_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "reason": "UK/Ireland Charity Pot guidelines expressly accept applications year-round, no cutoffs, first-come first-served; allow three months. Nonprofit, predominantly volunteer and income below £350,000 requirements; occasional detailed core costs possible. £100–£10,000 per application. Form unavailable on this recheck; retain 28 Dec same-round salary-primary exclusion, not general staff support.",
+      "call_status": "rolling",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "checked": "2027-01-01",
+        "finding": "Who can apply, Charity Pot Grants and When can I apply sections rechecked; no explicit director remuneration constitution clause, unpaid-director condition or permission for separate paid operational work. Earlier same-round online form salary-primary exclusion is retained; form not accessible today. Ask funder."
+      }
+    },
+    "board-0a5029aa": {
+      "state": "current",
+      "basis": "official_prospective_call",
+      "checked": "2027-01-01",
+      "next_review": "2027-02-01",
+      "programme_url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "source_url": "https://openrivers.eu/grants/apply-for-a-grant/",
+      "reason": "Current page says applications not accepted now; 1 Feb 2027 13:00 CET opening and 5 Mar closing date. Exact closing time remains unconfirmed. Linked Oct 2026 Information Guide confirms nonprofit route and Ireland A1 exclusion; recheck 2027 categories/portal when open. Site-specific permissions, eligibility and delivery capacity unverified.",
+      "call_status": "watch",
+      "windows": [
+        {
+          "date": "2027-03-05",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://openrivers.eu/wp-content/uploads/2026/10/Information-Guide-October-2026_v2.pdf",
+        "checked": "2027-01-01",
+        "finding": "Linked Information Guide sections 3.1–3.3 and FAQ: nonprofit eligibility and project-specific staff scope; no express constitutional prohibition, unpaid-director condition or distinct director employment/consultancy permission located. Current prospective round portal not open. Ask funder; no NDRT arrangements assumed."
+      }
+    },
+    "board-f00e3a72": {
+      "state": "current",
+      "basis": "official_current_round",
+      "checked": "2027-01-01",
+      "next_review": "2027-01-06",
+      "programme_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf",
+      "source_url": "https://www.leargas.ie/application-process/deadlines/",
+      "reason": "ESC30 Round 1 Irish deadline 18 Feb 11:00 (12:00 Brussels). Guide v2 Part B: organisation applies on behalf of eligible youth group; €630/month project management and justified coaching unit costs. No ordinary NDRT wage entitlement. Portal officially under maintenance through 5 Jan; recheck after restoration. Round 2 separate.",
+      "call_status": "open",
+      "windows": [
+        {
+          "date": "2027-02-18",
+          "time": "11:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://youth.europa.eu/sites/default/files/inline-files/European_solidarity_corps_guide_2027_EN-v2.pdf",
+        "checked": "2027-01-01",
+        "finding": "Guide v2 Part B pp.64–69 permits legal public/private organisation applying for a youth group and external coach from applicant organisation; no expressly established constitution prohibition, unpaid-director condition or authorisation for director as paid coach. Ask Léargas; NDRT constitution and arrangements unverified."
+      }
+    },
+    "npws-lbaf": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2027-01-01",
+      "next_review": "2027-02-15",
+      "programme_url": "https://www.npws.ie/legislation/national-biodiversity-action-plan/local-biodiversity-action-fund",
+      "source_url": "https://www.npws.ie/legislation/national-biodiversity-action-plan/local-biodiversity-action-fund",
+      "reason": "Official 2026 LBAF €3m total allocation with €96,700 council drawdown cap; local-authority-led biodiversity projects. No verified 2027 round or direct NDRT applicant award. Approach Meath/Fingal biodiversity officers about potential council-led cooperation, not a confirmed grant.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.npws.ie/legislation/national-biodiversity-action-plan/local-biodiversity-action-fund",
+        "checked": "2027-01-01",
+        "finding": "Official programme and 2026 council awards page concern local authorities as recipients. No 2027 NDRT-specific current-round applicant rules or express director remuneration conditions; project partner terms unverified. Do not apply council conditions to the Trust."
+      }
+    },
+    "rivers-trust-tesco-partnership": {
+      "state": "current",
+      "basis": "official_partnership_evidence",
+      "checked": "2027-01-01",
+      "next_review": "2027-02-15",
+      "programme_url": "https://grape-lynx-t89a.squarespace.com/water-friendly-farming-project",
+      "source_url": "https://theriverstrust.org/our-work/working-with-business/our-water-stewardship-partners",
+      "reason": "The Rivers Trust describes its ongoing corporate water stewardship programme; Boyne project page confirms Tesco-funded farm advice delivered with The Rivers Trust Ireland and a farm advisor recruited in 2025. No direct public call, amount, dates or NDRT entitlement. Enquire about catchment partnership only.",
+      "call_status": "enquire",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://theriverstrust.org/our-work/working-with-business/our-water-stewardship-partners",
+        "checked": "2027-01-01",
+        "finding": "Corporate partnership overview and Boyne project evidence do not provide public application or award terms. Director remuneration constitution, unpaid-director requirement and separate director employment/consultancy rules all unverified; any NDRT funding arrangement requires specific agreement."
       }
     }
   },
