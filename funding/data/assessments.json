@@ -384,11 +384,11 @@
       "title": "The Pollination Project · Daily Grants Program 2027",
       "lead_url": "https://thepollinationproject.org/apply/",
       "source_url": "https://thepollinationproject.org/apply/",
-      "checked": "2026-12-29",
+      "checked": "2027-01-01",
       "added_at": "2026-12-29T08:55:40Z",
-      "assessed_at": "2026-12-29T08:55:40Z",
+      "assessed_at": "2027-01-01T08:56:34Z",
       "programme_id": "",
-      "call_status": "watch",
+      "call_status": "open",
       "funder": "The Pollination Project Foundation",
       "decision": "conditional",
       "eligibility": "The published worldwide seed-grant rules accept incorporated nonprofits without specifying registered charity status, but NDRT must be early-stage, volunteer-led with no paid staff, under the budget ceilings, first-time and able to receive USD. Actual staffing, constitution, budget, past awards and banking are unverified.",
@@ -450,13 +450,13 @@
         {
           "label": "Application / reporting",
           "status": "conditional",
-          "finding": "English online application, international referee, project budget, receipts, output report and photos; award terms require compliance. Portal account/form unavailable before reopening.",
+          "finding": "English online application, international referee, project budget, receipts, output report and photos; award terms require compliance. Apply link now leads to account sign-in; internal form not inspected.",
           "source_url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
         },
         {
           "label": "Window",
           "status": "yes",
-          "finding": "Portal opens 1 January 2027 00:01 PST; closes 30 June 2027 23:59 PDT (1 July 07:59 Irish time). Monthly rolling review; not yet open.",
+          "finding": "Official portal opened 1 January 2027 at 00:01 PST (08:01 Ireland); cutoff 30 June 2027 at 23:59 PDT (1 July 07:59 Ireland). Monthly rolling decisions.",
           "source_url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
         }
       ],
@@ -487,16 +487,16 @@
       "priority": "Medium",
       "effort": "Low to moderate; short English online application, budget, referee, reporting, receipts and photos; small award and restrictive organisation conditions.",
       "project_idea": "Possible volunteer-led pilot: riverbank biodiversity mapping with a practical community conservation action, using eligible reusable supplies and no paid Trust staff. Confirm early-stage work, permissions and costs first.",
-      "action": "On reopening, check staffing, budget, prior seed grants and permissible expenses with the programme before applying.",
+      "action": "Confirm staffing, budget, prior seed grants and permissible expenses before applying via the open portal.",
       "contact": "applications@thepollinationproject.org",
-      "evidence_note": "Checked official eligibility and FAQ, environmental regeneration examples, grant-size page and current application portal on 29 December 2026. Portal has a verified 1 January opening and 30 June PDT cutoff; monthly rolling decisions rather than an annual guarantee. Reporting guidance linked; detailed form and award contract not available publicly before reopening. No NDRT financial, governance, staffing or project permissions assumed.",
+      "evidence_note": "Rechecked official current eligibility/FAQ and application portal on 1 January 2027 after the 08:01 Irish opening; Apply now links to sign-in. Published 30 June PDT cutoff and monthly rolling decisions unchanged; detailed internal application and award contract not publicly visible. Prior same-round findings retained; NDRT financial, governance, staffing and project permissions remain unverified.",
       "governance": {
         "constitution_prohibition": "unknown",
         "unpaid_directors": "unknown",
         "director_operational_pay": "unknown",
         "source_url": "https://thepollinationproject.org/apply/",
-        "checked": "2026-12-29",
-        "finding": "Who Can Apply requires volunteer-led work and no paid staff; exclusions forbid payment to grantee or family for time or services. Occasional professional services are allowed. Not an explicit director-remuneration clause or director-specific professional services permission; ask whether a director may undertake a separate paid service."
+        "checked": "2027-01-01",
+        "finding": "Rechecked Who Can Apply and exclusions: volunteer-led and no paid staff; no payments to grantee or family for time/services; occasional professional services allowed. No express constitutional director-remuneration prohibition or separate unpaid-director condition, and no explicit permission for a director’s separate operational/consultancy pay. Ask funder; actual NDRT constitution and arrangements unverified."
       }
     },
     "2a8c3d357208c4c32ce38df2": {
