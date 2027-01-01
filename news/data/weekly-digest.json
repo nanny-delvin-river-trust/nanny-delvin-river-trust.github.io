@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-31T13:16:28.628313+00:00",
-  "latest_generated_at": "2026-12-31T13:16:18.942945+00:00",
+  "generated_at": "2027-01-01T13:48:19.349904+00:00",
+  "latest_generated_at": "2027-01-01T13:48:07.713124+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 17,
+    "grants-opportunities": 18,
     "research-papers": 36,
-    "ireland-catchment-practice": 14,
-    "planning-infrastructure": 22,
-    "waterbody-evidence-alerts": 26
+    "planning-infrastructure": 21,
+    "ireland-catchment-practice": 15,
+    "waterbody-evidence-alerts": 25
   },
   "top_pressure_categories": [
     {
       "pressure": "planning / infrastructure",
-      "count": 35
+      "count": 34
     },
     {
       "pressure": "habitat / biodiversity",
@@ -21,11 +21,11 @@
     },
     {
       "pressure": "policy / governance",
-      "count": 28
+      "count": 29
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 27
+      "count": 28
     },
     {
       "pressure": "water quality",
@@ -36,12 +36,12 @@
       "count": 21
     },
     {
-      "pressure": "agricultural runoff",
-      "count": 20
+      "pressure": "funding / grant",
+      "count": 19
     },
     {
-      "pressure": "funding / grant",
-      "count": 18
+      "pressure": "agricultural runoff",
+      "count": 19
     },
     {
       "pressure": "nutrients",
@@ -57,7 +57,7 @@
     },
     {
       "pressure": "general catchment signal",
-      "count": 4
+      "count": 5
     }
   ],
   "items": [
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "24 days old",
+      "freshness_label": "25 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -98,7 +98,7 @@
       "published": "2026-10-03",
       "score": 89,
       "practical_score": 129.0,
-      "freshness_label": "89 days old",
+      "freshness_label": "90 days old",
       "pressure_categories": [
         "agricultural runoff"
       ],
@@ -125,7 +125,7 @@
       "published": "2026-10-14",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "78 days old",
+      "freshness_label": "79 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -154,7 +154,7 @@
       "published": "2027-01-01",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "-1 days old",
+      "freshness_label": "0 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",
