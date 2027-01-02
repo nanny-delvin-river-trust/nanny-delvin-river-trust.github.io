@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-01T13:48:19.349904+00:00",
-  "latest_generated_at": "2027-01-01T13:48:07.713124+00:00",
+  "generated_at": "2027-01-02T12:24:57.825738+00:00",
+  "latest_generated_at": "2027-01-02T12:24:46.566851+00:00",
   "title": "NDRT weekly practical digest",
   "summary": "One top practical signal from each operational lane, giving the Nanny-Delvin Rivers Trust a balanced digest across practice, evidence, planning, funding, and research.",
   "lane_counts": {
-    "grants-opportunities": 18,
+    "grants-opportunities": 17,
     "research-papers": 36,
-    "planning-infrastructure": 21,
-    "ireland-catchment-practice": 15,
-    "waterbody-evidence-alerts": 25
+    "ireland-catchment-practice": 13,
+    "planning-infrastructure": 22,
+    "waterbody-evidence-alerts": 27
   },
   "top_pressure_categories": [
     {
       "pressure": "planning / infrastructure",
-      "count": 34
+      "count": 35
     },
     {
       "pressure": "habitat / biodiversity",
@@ -21,11 +21,11 @@
     },
     {
       "pressure": "policy / governance",
-      "count": 29
+      "count": 28
     },
     {
       "pressure": "citizen science / monitoring",
-      "count": 28
+      "count": 27
     },
     {
       "pressure": "water quality",
@@ -33,15 +33,15 @@
     },
     {
       "pressure": "NbS / restoration",
-      "count": 21
+      "count": 22
     },
     {
       "pressure": "funding / grant",
-      "count": 19
+      "count": 18
     },
     {
       "pressure": "agricultural runoff",
-      "count": 19
+      "count": 18
     },
     {
       "pressure": "nutrients",
@@ -53,7 +53,7 @@
     },
     {
       "pressure": "incident / alert",
-      "count": 9
+      "count": 10
     },
     {
       "pressure": "general catchment signal",
@@ -70,7 +70,7 @@
       "published": "2026-12-07",
       "score": 88,
       "practical_score": 136.0,
-      "freshness_label": "25 days old",
+      "freshness_label": "26 days old",
       "pressure_categories": [
         "nutrients",
         "incident / alert"
@@ -90,42 +90,39 @@
       "action_relevance": "Operational watch signal: this may indicate a water-quality incident, bathing-water concern, fish kill, pollution pathway, or public-reporting opportunity."
     },
     {
-      "id": "5821ef6dd0c20b6f",
-      "title": "Agri jobs: Meath water quality EIP seeks community animator - Irish Farmers Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXZON2w4WXFFUUZYNmpwaXNEdkNFN3l5cldIajhBWXo0aDBPd0g3elFESFFoeW51bkRUaFZ1UHptVUVnaXVwcF9WVnRMbGIwODVKR1hPTlRRcUNsMkdOWlVuUXFUWk02SDhtYWFiTU5KMTBoRmZlRlRhYW9OSjJEOHE2VUthOHdHSGhrajk0X1VpVnBZQjN2cDkxVmgwR0N6UE5HLVViQ2M?oc=5",
+      "id": "5ce602c79306b460",
+      "title": "Call for Irish government to ‘intervene’ in Lough Neagh crisis - The Journal",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RN3h3YkppRjhsY09tNHg4cXdzdlJ6OFJ3OWduc0pMRmFYMEJrWlAtWHVPU3RfQlFRSmtPQ3l2MG1aUzlzYTFsUTBIN0hTZFFlV056QW5xdXVmUjlLZFlySnZGbTBBdzZDT3JhdFBHT3NiWTljMmE1ejdtNlpXMUk?oc=5",
       "section": "waterbody-evidence-alerts",
-      "source_name": "Google News: Meath Louth Fingal catchment signals",
-      "published": "2026-10-03",
-      "score": 89,
-      "practical_score": 129.0,
-      "freshness_label": "90 days old",
+      "source_name": "Google News: septic tanks Ireland",
+      "published": "2026-10-22",
+      "score": 77,
+      "practical_score": 109.0,
+      "freshness_label": "72 days old",
       "pressure_categories": [
-        "agricultural runoff"
+        "septic / domestic wastewater"
       ],
       "local_relevance": {
-        "score": 72,
-        "label": "High local relevance",
+        "score": 10,
+        "label": "Ireland-wide relevance",
         "matched_terms": [
-          "Ireland",
-          "fingal",
-          "louth",
-          "meath"
+          "Ireland"
         ]
       },
       "opportunity_fit": null,
       "research_use_type": null,
-      "action_relevance": "Local relevance signal: useful because it connects to High local relevance and the Trust's catchment-facing work."
+      "action_relevance": "Potential catchment-pressure signal: septic or domestic wastewater issues can affect groundwater, small streams, bathing waters, and local engagement priorities."
     },
     {
-      "id": "56b9c538d44d60e6",
-      "title": "Road layout and limited land availability may hamper safe pedestrian crossing works at Laytown station, cllrs told - Meath Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbkNSeGNWMW9BdFpvejVtZjd2aGdxMnlndF9Da2ZEYWgxRy11WVAycUJIQk0wRW5aamRrcDJINWdlVXdZdGQxeUZ0bHZsek9GQng0b2JKV0t1dUdYeGUtWjNjNkFOMnNmNEQ1UnBDSlR3MnNic1plVGRCUGwtVDE0cEVpNzVYYXhMR21jcjN0WFFjX1RuVjE2VFhJOVZzSExyZmkyNktLM2xWTF9RVW0tTlpmbF9ySWFvVHZCN2FyaEl3MVBsV1dGZ2M0YVVBTkdKa2lfNkNQekFaN2NLOWlKbkpkQ1hxRDhkU3lV?oc=5",
+      "id": "b87558ef7a1709f1",
+      "title": "Julianstown Traffic Relief Scheme backed after HGV vote, residents say - Drogheda Life",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzNEZjUEJIekhhTWJFUXVQMTRMQ0tFYTgtNXpIUjc1aEJveVUtS3ppeDQzSHpjMHozM2ExTjdPalR5YzhKa3hyY21EQzA4U1Y3NmVBZGFSeXBGLU9MVExwYmM0RzFuX3A2THZqeE50OVV0dl9LeTlj?oc=5",
       "section": "planning-infrastructure",
       "source_name": "Google News: East Meath planning and infrastructure",
-      "published": "2026-10-14",
+      "published": "2026-10-13",
       "score": 100,
       "practical_score": 135.0,
-      "freshness_label": "79 days old",
+      "freshness_label": "81 days old",
       "pressure_categories": [
         "planning / infrastructure"
       ],
@@ -135,7 +132,8 @@
         "matched_terms": [
           "delvin",
           "east meath",
-          "laytown",
+          "julianstown",
+          "julianstown traffic relief scheme",
           "meath",
           "nanny",
           "nanny-delvin"
@@ -154,7 +152,7 @@
       "published": "2027-01-01",
       "score": 100,
       "practical_score": 149.0,
-      "freshness_label": "0 days old",
+      "freshness_label": "1 days old",
       "pressure_categories": [
         "habitat / biodiversity",
         "funding / grant",

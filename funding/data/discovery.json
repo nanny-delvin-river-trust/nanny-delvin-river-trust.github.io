@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "generated_at": "2027-01-01T13:48:58.020520+00:00",
+  "generated_at": "2027-01-02T12:25:21.210542+00:00",
   "sources": [
     {
       "id": "rbms",
@@ -219,20 +219,24 @@
       "status": "Source unavailable: HTTPError"
     },
     {
-      "id": "auto-pobal-community-services-programme",
-      "status": "Source unavailable: URLError"
-    },
-    {
-      "id": "auto-rea-horizon-cluster6",
+      "id": "auto-free-rivers-fund",
       "status": "Scanned: 0 candidate links"
     },
     {
-      "id": "auto-secad-community-benefit-funds",
-      "status": "Scanned: 15 candidate links"
+      "id": "auto-open-rivers-programme",
+      "status": "Source unavailable: HTTPError"
     },
     {
-      "id": "auto-rethink-ireland-funds",
+      "id": "auto-pollination-project",
       "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "auto-ssgt-grant-programmes",
+      "status": "Scanned: 0 candidate links"
+    },
+    {
+      "id": "auto-vantage-gillinstown-solar",
+      "status": "Source unavailable: HTTPError"
     },
     {
       "id": "auto-cfi-newsroom",
@@ -264,27 +268,28 @@
     },
     {
       "id": "auto-open-rivers-home",
-      "status": "Source unavailable: HTTPError"
+      "status": "Queued for rotating scan",
+      "last_attempt": "2027-01-01T13:48:58.020520+00:00"
     },
     {
-      "id": "auto-open-rivers-programme",
+      "id": "auto-pobal-community-services-programme",
       "status": "Queued for rotating scan",
-      "last_attempt": "2026-12-31T13:16:47.258871+00:00"
+      "last_attempt": "2027-01-01T13:48:58.020520+00:00"
     },
     {
-      "id": "auto-pollination-project",
+      "id": "auto-rea-horizon-cluster6",
       "status": "Queued for rotating scan",
-      "last_attempt": "2026-12-31T13:16:47.258871+00:00"
+      "last_attempt": "2027-01-01T13:48:58.020520+00:00"
     },
     {
-      "id": "auto-ssgt-grant-programmes",
+      "id": "auto-rethink-ireland-funds",
       "status": "Queued for rotating scan",
-      "last_attempt": "2026-12-31T13:16:47.258871+00:00"
+      "last_attempt": "2027-01-01T13:48:58.020520+00:00"
     },
     {
-      "id": "auto-vantage-gillinstown-solar",
+      "id": "auto-secad-community-benefit-funds",
       "status": "Queued for rotating scan",
-      "last_attempt": "2026-12-31T13:16:47.258871+00:00"
+      "last_attempt": "2027-01-01T13:48:58.020520+00:00"
     }
   ],
   "page_checks": {
@@ -299,7 +304,7 @@
     "leader": "5d47c116172d14f79ca1f3d86ebfe1e17ee479997e129e8c1028fbda7ba714fa",
     "ireland-funds": "af4562a70b1eccf19cee17deab625ff0d8bdb557cf6f14b72066e002ef556781",
     "meath-leaf": "7ceb1ce7d4328e8ee981b3fed894376b265bf5a44de754fc619c334af84db18e",
-    "fingal-leaf": "dc213d2797e15ebd528d252cf1283693f188a0b3f9d67b0c44eebee1d8c9580f",
+    "fingal-leaf": "3e483caf0cc554f2134e5153ab2eee71c9882eeb8338ac1bb36ae9ef1e3292d6",
     "meath-climate": "8793f16755830f4f13d45753b48d0538c6698d4da981596509d33b13450c29a2",
     "fingal-climate": "4acb534c8db753f795d92f8e5727137f5b5055b912900bfd5ea21f4197c6bccc",
     "heritage-core": "726209bdea6600cefa675ca29aabdaf239c676c389ba845506491a8b1e4c712e",
@@ -344,7 +349,8 @@
     "auto-meta-community-action-grants": "5fbf9f32b4678da8cc0f969fee72b2007b125be0aaa5aabb3809b34f899d65a8",
     "auto-ssgt-grant-programmes": "ebb056e90fa731dfcdd5fb488b42e302604cbd0116695c3fd36aa8802676cf53",
     "auto-rea-horizon-cluster6": "af515f69a894badb5d402bdcbbbc7fb53e00ff2f85c814e60f4c012d7c867919",
-    "auto-secad-community-benefit-funds": "38861cfc1b922ab2a8a1e5a7ebd9fa0ff2c29f9165643be87a75dcc5ef2a47e9"
+    "auto-secad-community-benefit-funds": "38861cfc1b922ab2a8a1e5a7ebd9fa0ff2c29f9165643be87a75dcc5ef2a47e9",
+    "auto-free-rivers-fund": "b3e1fa4b1d1d99e923fa8b45868a6b009ca888238e3b53ffbd83560043433814"
   },
   "lead_count": 124,
   "omitted_count": 0,
@@ -359,11 +365,11 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "a980c3d64432c5a20d73fb4d",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [
           "2027-01-29"
         ],
@@ -390,7 +396,7 @@
         "scope_note": "Fisheries conservation, education and awareness may qualify (up to €1,000/event). Groups and other appropriate bodies can be considered; NDRT direct application and event eligibility require IFI confirmation. No general administrator salary entitlement established.",
         "evidence_url": "https://www.fisheriesireland.ie/our-services/funding/ifi-sponsorship-programme"
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "shortlist",
         "score": 85,
@@ -419,7 +425,7 @@
           "charity_requirement_signal": false,
           "cost_exclusion_signal": false,
           "ireland_mention": true,
-          "detail_checked": "2027-01-01",
+          "detail_checked": "2027-01-02",
           "governance_signals": {}
         }
       }
@@ -435,11 +441,11 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "fe74c284c001761afb3c0186",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [
           "2027-01-29"
         ],
@@ -463,7 +469,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "duplicate",
         "score": 85,
@@ -475,102 +481,10 @@
         ],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": "",
         "duplicate_of": "a980c3d64432c5a20d73fb4d"
-      }
-    },
-    {
-      "title": "Celtic Interconnector Community Benefit Fund",
-      "url": "https://www.eirgrid.ie/community/celtic-interconnector/celtic-interconnector-community-benefit-fund",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "17deed4b3d0a7ee4a915ce4b",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": true,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 30,
-        "reason": "Relevant announcement, but a current deadline or rolling call is not established.",
-        "group": "eirgrid.ie:celtic interconnector community benefit fund",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Amarenco Community Benefit Funds",
-      "url": "https://solarcommunityfunds.ie/amarenco/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "7c5f1885bdef5c8cbd880865",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": true,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": false,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 30,
-        "reason": "Relevant announcement, but a current deadline or rolling call is not established.",
-        "group": "solarcommunityfunds.ie:amarenco community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
       }
     },
     {
@@ -587,11 +501,11 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "9c3cd3e0a994e3cec1d658b7",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -608,7 +522,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -618,7 +532,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -633,11 +547,11 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "b38944a11c6a11f1cc604715",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -654,7 +568,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -664,7 +578,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -679,11 +593,11 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "8afe7797032e744f5bba8860",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": true,
         "rolling": false,
@@ -700,7 +614,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 30,
@@ -710,7 +624,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -725,11 +639,11 @@
         "wheel-funding"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "adb07efc58ddfb641405fc50",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [
           "2027-01-22"
         ],
@@ -759,7 +673,7 @@
         "scope_note": "Minimum annual income €200,000 and regular work on Dormant Accounts Act purposes required of lead applicants. Check only if these criteria are met or a suitable partner leads. Relevant salary costs may be eligible, not general payroll.",
         "evidence_url": "https://www.communityfoundation.ie/wp-content/uploads/Collaborating-For-Impact-Fund-2026-Criteria.pdf"
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 25,
@@ -777,144 +691,6 @@
       }
     },
     {
-      "title": "Celtic Interconnector Community Benefit Fund",
-      "url": "https://www.secad.ie/what-we-do/celtic-interconnector-community-benefit-fund/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "f212fca7df0b5ae290744fff",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 15,
-        "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "secad.ie:celtic interconnector community benefit fund",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Rural Social Scheme",
-      "url": "https://www.secad.ie/what-we-do/rural-social-scheme/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "849766eeaa16bb5464f898bf",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": false,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 15,
-        "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "secad.ie:rural social scheme",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "North Connacht Project Community Benefit Fund",
-      "url": "https://www.eirgrid.ie/northconnacht",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "0a97c9c4337c7d57f182673e",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 15,
-        "reason": "Potentially relevant route; no current application signal yet.",
-        "group": "eirgrid.ie:north connacht project community benefit fund",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
       "title": "Rural Social Scheme (RSS)",
       "url": "https://www.fingalleaderpartnership.ie/rural-social-scheme-rss",
       "source": "Fingal LEADER Partnership · Dublin Rural LEADER",
@@ -924,11 +700,11 @@
         "auto-fingal-leader-implementing-partner"
       ],
       "first_seen": "2026-12-30T12:58:31.104335+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "8ecf820882b0b39491e7b1bb",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -945,7 +721,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -955,7 +731,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -970,11 +746,11 @@
         "auto-fingal-leader-implementing-partner"
       ],
       "first_seen": "2026-12-30T12:58:31.104335+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "c7b75bfe4b5a6f6bcf7c5f01",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -991,7 +767,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1001,7 +777,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1016,11 +792,11 @@
         "auto-fingal-leader-implementing-partner"
       ],
       "first_seen": "2026-12-30T12:58:31.104335+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "52cede074f0109e7aaef43cf",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1037,7 +813,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1047,7 +823,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1066,11 +842,11 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "2d5f0f21ceb95ab8bdcce598",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1087,7 +863,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1097,7 +873,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1112,11 +888,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "78a67d518d6b51696123881c",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1133,7 +909,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1143,7 +919,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1158,11 +934,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "783c581d19c4eeff51bad5f9",
       "stale": false,
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1179,7 +955,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1189,7 +965,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1204,11 +980,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "e1bd5a2fa4be3574f38af52e",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1225,7 +1001,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1235,7 +1011,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1250,10 +1026,10 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ee05ecfe30c37246f4661e10",
       "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1278,11 +1054,11 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "f7bd17217034f4eaac79ee3d",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1301,7 +1077,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1311,7 +1087,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1326,11 +1102,11 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "beda9661b3b9bb64c00a6917",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1347,7 +1123,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1357,7 +1133,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1372,11 +1148,11 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "66c4d7c49e2f1dc4c6f107a9",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1393,7 +1169,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 15,
@@ -1403,7 +1179,62 @@
         "deadline_signals": [],
         "staff_signal": true,
         "eligibility": "Applicant eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "kind": "page_change",
+      "title": "Programme page changed: Fingal LEAF (verify dates and rules)",
+      "url": "https://www.fingal.ie/local-environment-action-fund-leaf",
+      "source": "Fingal LEAF",
+      "source_id": "fingal-leaf",
+      "source_ids": [
+        "fingal-leaf"
+      ],
+      "revision": "3e483caf0cc554f2134e5153ab2eee71c9882eeb8338ac1bb36ae9ef1e3292d6",
+      "first_seen": "2027-01-02T12:25:21.210542+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
+      "lead_id": "375c428dd5cdb08ce244b7e0",
+      "stale": false,
+      "detail": {
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
+        "dates": [
+          "2026-07-17"
+        ],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [
+            "€25,000"
+          ],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
+      "screen": {
+        "bucket": "filtered",
+        "score": 0,
+        "reason": "Published deadline signal has passed.",
+        "group": "fingal-leaf",
+        "matched_programmes": [
+          "fingal-leaf-2026"
+        ],
+        "deadline_signals": [
+          "2026-07-17"
+        ],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1419,12 +1250,12 @@
       ],
       "revision": "df6253c5cb302b8df25076921496b00a894cb8b02eddb0ac4f067a8c8ffac9ea",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "1e25f372cc1f6a72f4e5bfaa",
       "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1452,62 +1283,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "kind": "page_change",
-      "title": "Programme page changed: Fingal LEAF (verify dates and rules)",
-      "url": "https://www.fingal.ie/local-environment-action-fund-leaf",
-      "source": "Fingal LEAF",
-      "source_id": "fingal-leaf",
-      "source_ids": [
-        "fingal-leaf"
-      ],
-      "revision": "dc213d2797e15ebd528d252cf1283693f188a0b3f9d67b0c44eebee1d8c9580f",
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "375c428dd5cdb08ce244b7e0",
-      "stale": false,
-      "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
-        "dates": [
-          "2026-07-17"
-        ],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": true,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [
-            "€25,000"
-          ],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
-      "screen": {
-        "bucket": "filtered",
-        "score": 0,
-        "reason": "Published deadline signal has passed.",
-        "group": "fingal-leaf",
-        "matched_programmes": [
-          "fingal-leaf-2026"
-        ],
-        "deadline_signals": [
-          "2026-07-17"
-        ],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1523,12 +1299,12 @@
       ],
       "revision": "5448f09f87a6c98850c812586cce743594b5bfeac1823e473f56d2172c86990a",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "f60c3acfd7eda38a2714fdf2",
       "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1556,7 +1332,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1572,12 +1348,12 @@
       ],
       "revision": "4b40f1861178e7e049bb1d6a0f305e871b2aa59051b03e0e6e8979cd32b03f63",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "cc39b029dbd2c841716df001",
       "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -1605,7 +1381,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -1621,7 +1397,7 @@
       ],
       "revision": "cf690245400d32e3624b9bcb150af3916a041afbab6db22a5bb5c13247a4b98f",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "2b953212fe5bd8c3d680ef0b",
       "stale": false,
       "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
@@ -1670,7 +1446,7 @@
       ],
       "revision": "82cee6474a1252d8127f31c126a4a5edb0499130ad642330ca1ab0535cc31070",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "979f3c0a15c43b80c11c8942",
       "stale": false,
       "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
@@ -1719,7 +1495,7 @@
       ],
       "revision": "a182327f4017e31435e52f80d377487c0018ab174505e1a0d798a18515101acc",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "496e713cf81ff0b1fc20e683",
       "stale": false,
       "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
@@ -1768,7 +1544,7 @@
       ],
       "revision": "30128d1e98c61f2560cf29b155f145f8cf5fd02a831304e7acbc3133f550adf1",
       "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ac44172a86cc8617ea2f4313",
       "stale": false,
       "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
@@ -1807,358 +1583,6 @@
       }
     },
     {
-      "title": "Community Benefit Funds",
-      "url": "https://www.secad.ie/what-we-do/community-benefit-funds/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "17b70fcb2551bd0e0498af13",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": false,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "secad.ie:community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "ESB Wind and Solar Community Benefit Funds",
-      "url": "https://windfarmcommunityfunds.ie/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "a7118669c649225564b10618",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": false,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": true,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "windfarmcommunityfunds.ie:esb wind and solar community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Windfarm Community Funds in the Republic of Ireland and Northern Ireland",
-      "url": "https://www.communitybenefitfunds.ie/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "523747a598fadd2da4493b16",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:windfarm community funds in the republic of ireland and northern ireland",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "NTR Wind Farm Community Benefit Funds",
-      "url": "https://www.communitybenefitfunds.ie/ntr/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "8d2ce189964b7db611c8db9a",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:ntr wind farm community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "EDF Renewables Community Benefit Funds",
-      "url": "https://solarcommunityfunds.ie/edf-renewables/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "4695d359230f11027dd4dbe7",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": false,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": false,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "solarcommunityfunds.ie:edf renewables community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "RWE Community Benefit Funds",
-      "url": "https://www.communitybenefitfunds.ie/rwe/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "edb603fb89652648775a15e9",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:rwe community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Sliabh Bawn Power Community Benefit Funds",
-      "url": "https://www.communitybenefitfunds.ie/sliabhbawn/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "0b7691d4588f995085c8d5bd",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:sliabh bawn power community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Vantage Renewables Community Benefit Funds",
-      "url": "https://solarcommunityfunds.ie/vantage-re/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "b3a89ea6e8230954cf72d411",
-      "stale": false,
-      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
-      "detail": {
-        "checked_at": "2027-01-01T13:48:58.020520+00:00",
-        "dates": [],
-        "call": false,
-        "rolling": false,
-        "closed": false,
-        "fit": false,
-        "community": true,
-        "staff": false,
-        "preliminary": {
-          "caps": [],
-          "registered_charity_requirement": false,
-          "salary_or_core_exclusion": false,
-          "ireland_mention": false,
-          "governance_signals": {}
-        },
-        "restricted": false
-      },
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "solarcommunityfunds.ie:vantage renewables community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2027-01-01",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Parkwind Oriel Wind Farm Community Benefit Funds",
-      "url": "https://www.communitybenefitfunds.ie/oriel/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "3d1df58f3b251375c7ce87eb",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:parkwind oriel wind farm community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
-      "title": "Statkraft Community Benefit Funds",
-      "url": "https://www.communitybenefitfunds.ie/statkraft/",
-      "source": "SECAD Partnership – Community Benefit Funds",
-      "source_id": "auto-secad-community-benefit-funds",
-      "kind": "link",
-      "source_ids": [
-        "auto-secad-community-benefit-funds"
-      ],
-      "first_seen": "2027-01-01T13:48:58.020520+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
-      "lead_id": "779db44123294e2f57a6faf1",
-      "stale": false,
-      "detail_attempted_at": null,
-      "screen": {
-        "bucket": "watch",
-        "score": 0,
-        "reason": "Environmental fit or organisational-cost support not established.",
-        "group": "communitybenefitfunds.ie:statkraft community benefit funds",
-        "matched_programmes": [],
-        "deadline_signals": [],
-        "staff_signal": false,
-        "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Listing title only; details unverified",
-        "scope_note": "",
-        "evidence_url": ""
-      }
-    },
-    {
       "title": "Community Grants",
       "url": "https://datacenters.atmeta.com/community-grants/",
       "source": "Meta · Data Centre Community Action Grants",
@@ -2168,11 +1592,11 @@
         "auto-meta-community-action-grants"
       ],
       "first_seen": "2026-12-30T12:58:31.104335+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "dc22bec9b04172604d6a6d51",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -2189,7 +1613,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 0,
@@ -2199,7 +1623,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -2214,11 +1638,11 @@
         "fingal-ppn"
       ],
       "first_seen": "2026-12-26T16:35:18.384889+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "8cefae187402b1aeee076aba",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [],
         "call": false,
         "rolling": false,
@@ -2237,7 +1661,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "watch",
         "score": 0,
@@ -2247,7 +1671,7 @@
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -2265,7 +1689,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "9f2dfaab9de732e2b0d5e14e",
       "stale": false,
       "detail_attempted_at": null,
@@ -2297,7 +1721,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "a5962b511c979c522ce1bcba",
       "stale": false,
       "detail_attempted_at": null,
@@ -2329,7 +1753,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "a4522fc7d152074f1255fc1d",
       "stale": false,
       "detail_attempted_at": null,
@@ -2359,7 +1783,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "b9d1e946210f5bf1efadd28a",
       "stale": false,
       "detail_attempted_at": null,
@@ -2391,7 +1815,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "f7b5b9b5890eeed094d1fad6",
       "stale": false,
       "detail_attempted_at": null,
@@ -2421,7 +1845,7 @@
         "rbms-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "50faa299a0dc2e993df3cae1",
       "stale": false,
       "detail_attempted_at": null,
@@ -2455,7 +1879,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "7436e1ce433c715583fe99ee",
       "stale": false,
       "detail_attempted_at": null,
@@ -2487,7 +1911,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "41ceabd0ede0c655aa608602",
       "stale": false,
       "detail_attempted_at": null,
@@ -2519,7 +1943,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "7d6404809e40ce2eb329e23d",
       "stale": false,
       "detail_attempted_at": null,
@@ -2547,11 +1971,11 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "63f6a10a4b2d3d6a13ee6e01",
       "stale": false,
       "detail": {
-        "checked_at": "2026-12-31T13:16:47.258871+00:00",
+        "checked_at": "2027-01-02T12:25:21.210542+00:00",
         "dates": [
           "2022-03-14"
         ],
@@ -2570,7 +1994,7 @@
         },
         "restricted": false
       },
-      "detail_attempted_at": "2026-12-31T13:16:47.258871+00:00",
+      "detail_attempted_at": "2027-01-02T12:25:21.210542+00:00",
       "screen": {
         "bucket": "filtered",
         "score": 0,
@@ -2582,7 +2006,7 @@
         ],
         "staff_signal": true,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
-        "evidence": "Official detail screened 2026-12-31",
+        "evidence": "Official detail screened 2027-01-02",
         "scope_note": "",
         "evidence_url": ""
       }
@@ -2597,7 +2021,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "8e861d028fd830c4ab24ceb5",
       "stale": false,
       "detail_attempted_at": null,
@@ -2625,7 +2049,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "3e53312a3ba3c289d71b617f",
       "stale": false,
       "detail_attempted_at": null,
@@ -2653,7 +2077,7 @@
         "meath"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "c4d1e14d3e86525f6e65138e",
       "stale": false,
       "detail_attempted_at": null,
@@ -2681,7 +2105,7 @@
         "fingal"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "5c6b740b67ec604e48f0a01d",
       "stale": false,
       "detail_attempted_at": null,
@@ -2709,7 +2133,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "5a6477be77bf27f6f03daae1",
       "stale": false,
       "detail_attempted_at": null,
@@ -2739,7 +2163,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "d80240cf36590b79772dab1a",
       "stale": false,
       "detail_attempted_at": null,
@@ -2767,7 +2191,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "821585bcb07f70d0cc040253",
       "stale": false,
       "detail_attempted_at": null,
@@ -2797,7 +2221,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "780090c56cb1abb209805093",
       "stale": false,
       "detail_attempted_at": null,
@@ -2827,7 +2251,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "014151b445cedd59668728fa",
       "stale": false,
       "detail_attempted_at": null,
@@ -2857,7 +2281,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "8b74aeace6c619c7916855c0",
       "stale": false,
       "detail_attempted_at": null,
@@ -2887,7 +2311,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "35493e389ae83d402a3438f5",
       "stale": false,
       "detail_attempted_at": null,
@@ -2915,7 +2339,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ae5ade8daa5b9eb00247907c",
       "stale": false,
       "detail_attempted_at": null,
@@ -2945,7 +2369,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "61602e089c1a736af77534ff",
       "stale": false,
       "detail_attempted_at": null,
@@ -2973,7 +2397,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "4d8aa0208f0178da8eead5cf",
       "stale": false,
       "detail_attempted_at": null,
@@ -3003,7 +2427,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "d94f51375b3ce2687e18030d",
       "stale": false,
       "detail_attempted_at": null,
@@ -3033,7 +2457,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "1dfb764dcbb5f560b85d627a",
       "stale": false,
       "detail_attempted_at": null,
@@ -3061,7 +2485,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "e7b388b690d5e9ce8d41c930",
       "stale": false,
       "detail_attempted_at": null,
@@ -3089,7 +2513,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "346b237a2f88104ac61add6b",
       "stale": false,
       "detail_attempted_at": null,
@@ -3117,7 +2541,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "65e227c147a2f9e3da520def",
       "stale": false,
       "detail_attempted_at": null,
@@ -3145,7 +2569,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "370beb2315ee5939baa139fd",
       "stale": false,
       "detail_attempted_at": null,
@@ -3175,7 +2599,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "b078e3f6baf1242bc4035fde",
       "stale": false,
       "detail_attempted_at": null,
@@ -3203,7 +2627,7 @@
         "npws"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "f41ce6a36f068db17584783a",
       "stale": false,
       "detail_attempted_at": null,
@@ -3232,7 +2656,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "96b55bbae4a3fc8c255b3b05",
       "stale": false,
       "detail_attempted_at": null,
@@ -3263,7 +2687,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "3211ae0c8cac2c91a59e52c9",
       "stale": false,
       "detail_attempted_at": null,
@@ -3294,7 +2718,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "d5770151ef9915801574130b",
       "stale": false,
       "detail_attempted_at": null,
@@ -3325,7 +2749,7 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "48a4324e7aeca7e2526b5ef2",
       "stale": false,
       "detail_attempted_at": null,
@@ -3353,7 +2777,7 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "c016cd8b4d9a3ea7285f015c",
       "stale": false,
       "detail_attempted_at": null,
@@ -3383,7 +2807,7 @@
         "heritage"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "fe801814aa7e0dff6929b838",
       "stale": false,
       "detail_attempted_at": null,
@@ -3414,7 +2838,7 @@
         "meath-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "5be7127d85a988048afe8413",
       "stale": false,
       "detail_attempted_at": null,
@@ -3442,7 +2866,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "32d517256576d085de03482d",
       "stale": false,
       "detail_attempted_at": null,
@@ -3470,7 +2894,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "bc8fa2cd94f44c9ab51ed9af",
       "stale": false,
       "detail_attempted_at": null,
@@ -3498,7 +2922,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "c2c86990b630eb03795df084",
       "stale": false,
       "detail_attempted_at": null,
@@ -3526,7 +2950,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ef189a98d29dce902e1634a7",
       "stale": false,
       "detail_attempted_at": null,
@@ -3554,7 +2978,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "93befc401b155f7fd5e58869",
       "stale": false,
       "detail_attempted_at": null,
@@ -3582,7 +3006,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "1c2bc6a5699fb2f7fb4c55c2",
       "stale": false,
       "detail_attempted_at": null,
@@ -3610,7 +3034,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "11479fd4a8a45c127c04dd83",
       "stale": false,
       "detail_attempted_at": null,
@@ -3638,7 +3062,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "5cd5c7ff3f21e3e13712f861",
       "stale": false,
       "detail_attempted_at": null,
@@ -3666,7 +3090,7 @@
         "ireland-funds"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "6eb600f3acfabeb164cd337e",
       "stale": false,
       "detail_attempted_at": null,
@@ -3694,7 +3118,7 @@
         "fingal-leaf"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "62b5f0ae64a49c6243736725",
       "stale": false,
       "detail_attempted_at": null,
@@ -3724,7 +3148,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "af2650ad4a5d2b839570562c",
       "stale": false,
       "detail_attempted_at": null,
@@ -3754,7 +3178,7 @@
         "meath-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "fedbf199468f64f4488e8742",
       "stale": false,
       "detail_attempted_at": null,
@@ -3784,7 +3208,7 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "804892a11f0670672a0152aa",
       "stale": false,
       "detail_attempted_at": null,
@@ -3814,7 +3238,7 @@
         "fingal-climate"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ee853a0bb06373d7846c420d",
       "stale": false,
       "detail_attempted_at": null,
@@ -3844,7 +3268,7 @@
         "heritage-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "512150b4ccb0041bfc2d0830",
       "stale": false,
       "detail_attempted_at": null,
@@ -3872,7 +3296,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "41d4bd96dec690cc82df2d79",
       "stale": false,
       "detail_attempted_at": null,
@@ -3900,7 +3324,7 @@
         "bim-flag-ne-2027"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "3c3e8c2ae17268906600e319",
       "stale": false,
       "detail_attempted_at": null,
@@ -3929,7 +3353,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "899f5030b5001e9bea043976",
       "stale": false,
       "detail_attempted_at": null,
@@ -3957,7 +3381,7 @@
         "leader-dublin"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "e936fb7a98c05a8a0897f0c4",
       "stale": false,
       "detail_attempted_at": null,
@@ -3985,7 +3409,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "5a47aceda6bb669a8b98787c",
       "stale": false,
       "detail_attempted_at": null,
@@ -4013,7 +3437,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "f0b27d6c52e2be924a0796a6",
       "stale": false,
       "detail_attempted_at": null,
@@ -4041,7 +3465,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "9dc6eb9ca4b386fabd7b7a8b",
       "stale": false,
       "detail_attempted_at": null,
@@ -4069,7 +3493,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "49bfa9f0d4ee2236d37eb953",
       "stale": false,
       "detail_attempted_at": null,
@@ -4097,7 +3521,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "9f6e1c2b9476a32137f51fe7",
       "stale": false,
       "detail_attempted_at": null,
@@ -4125,7 +3549,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ce0d2dbeef82c1904533662e",
       "stale": false,
       "detail_attempted_at": null,
@@ -4155,7 +3579,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "4557174c239a78f1ad9c1d28",
       "stale": false,
       "detail_attempted_at": null,
@@ -4185,7 +3609,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "fcfe93001d1321b9b0e48a1e",
       "stale": false,
       "detail_attempted_at": null,
@@ -4215,7 +3639,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "ed0c042db69cfda4b1ff07c0",
       "stale": false,
       "detail_attempted_at": null,
@@ -4245,7 +3669,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "433b84ddac27e5a4a23bb492",
       "stale": false,
       "detail_attempted_at": null,
@@ -4275,7 +3699,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "aa79f124cb519d732da2a109",
       "stale": false,
       "detail_attempted_at": null,
@@ -4305,7 +3729,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "e8668b018d89ed15a012f496",
       "stale": false,
       "detail_attempted_at": null,
@@ -4335,7 +3759,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "2791423b4bb2039e3860838e",
       "stale": false,
       "detail_attempted_at": null,
@@ -4365,7 +3789,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "0774dbfbf1f68eb28fd8f726",
       "stale": false,
       "detail_attempted_at": null,
@@ -4395,7 +3819,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "91e394501c67018ee1eb4374",
       "stale": false,
       "detail_attempted_at": null,
@@ -4425,7 +3849,7 @@
         "meath-community-2026"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "e76d1e5c9ab1dc815909f538",
       "stale": false,
       "detail_attempted_at": null,
@@ -4455,7 +3879,7 @@
         "ien-core"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "efcd17aa707d33ce14e2f531",
       "stale": false,
       "detail_attempted_at": null,
@@ -4483,7 +3907,7 @@
         "wheel-access-europe"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "b71c6d94ae9d04d2c3906466",
       "stale": false,
       "detail_attempted_at": null,
@@ -4511,7 +3935,7 @@
         "heritage-steward"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "539e1b1aa758bb597f64e3a8",
       "stale": false,
       "detail_attempted_at": null,
@@ -4540,7 +3964,7 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "c56dd083b6d4c67dff9ed6a0",
       "stale": false,
       "detail_attempted_at": null,
@@ -4572,7 +3996,7 @@
         "rbms-awards-26"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "b3ed5d482c04b2d0879e0e6f",
       "stale": false,
       "detail_attempted_at": null,
@@ -4602,7 +4026,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "94092b509f63c6e30c488665",
       "stale": false,
       "screening_note": {
@@ -4640,7 +4064,7 @@
         "ifi-news"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "04cfd72b811c17fdd58d23ce",
       "stale": false,
       "detail_attempted_at": null,
@@ -4668,7 +4092,7 @@
         "npws-peatlands"
       ],
       "first_seen": "2026-12-24T16:28:33.319496+00:00",
-      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-02T12:25:21.210542+00:00",
       "lead_id": "da298862f811bedf75983548",
       "stale": false,
       "detail_attempted_at": null,
@@ -4680,6 +4104,588 @@
         "matched_programmes": [
           "npws-natura-2026"
         ],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Celtic Interconnector Community Benefit Fund",
+      "url": "https://www.eirgrid.ie/community/celtic-interconnector/celtic-interconnector-community-benefit-fund",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "17deed4b3d0a7ee4a915ce4b",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "eirgrid.ie:celtic interconnector community benefit fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Amarenco Community Benefit Funds",
+      "url": "https://solarcommunityfunds.ie/amarenco/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "7c5f1885bdef5c8cbd880865",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": true,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": false,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "solarcommunityfunds.ie:amarenco community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Celtic Interconnector Community Benefit Fund",
+      "url": "https://www.secad.ie/what-we-do/celtic-interconnector-community-benefit-fund/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "f212fca7df0b5ae290744fff",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "secad.ie:celtic interconnector community benefit fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Rural Social Scheme",
+      "url": "https://www.secad.ie/what-we-do/rural-social-scheme/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "849766eeaa16bb5464f898bf",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": false,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "secad.ie:rural social scheme",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "North Connacht Project Community Benefit Fund",
+      "url": "https://www.eirgrid.ie/northconnacht",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "0a97c9c4337c7d57f182673e",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": true,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "eirgrid.ie:north connacht project community benefit fund",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Community Benefit Funds",
+      "url": "https://www.secad.ie/what-we-do/community-benefit-funds/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "17b70fcb2551bd0e0498af13",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "secad.ie:community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "ESB Wind and Solar Community Benefit Funds",
+      "url": "https://windfarmcommunityfunds.ie/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "a7118669c649225564b10618",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": true,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "windfarmcommunityfunds.ie:esb wind and solar community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Windfarm Community Funds in the Republic of Ireland and Northern Ireland",
+      "url": "https://www.communitybenefitfunds.ie/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "523747a598fadd2da4493b16",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:windfarm community funds in the republic of ireland and northern ireland",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "NTR Wind Farm Community Benefit Funds",
+      "url": "https://www.communitybenefitfunds.ie/ntr/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "8d2ce189964b7db611c8db9a",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:ntr wind farm community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "EDF Renewables Community Benefit Funds",
+      "url": "https://solarcommunityfunds.ie/edf-renewables/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "4695d359230f11027dd4dbe7",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": false,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "solarcommunityfunds.ie:edf renewables community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "RWE Community Benefit Funds",
+      "url": "https://www.communitybenefitfunds.ie/rwe/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "edb603fb89652648775a15e9",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:rwe community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Sliabh Bawn Power Community Benefit Funds",
+      "url": "https://www.communitybenefitfunds.ie/sliabhbawn/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "0b7691d4588f995085c8d5bd",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:sliabh bawn power community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Vantage Renewables Community Benefit Funds",
+      "url": "https://solarcommunityfunds.ie/vantage-re/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "b3a89ea6e8230954cf72d411",
+      "stale": true,
+      "detail_attempted_at": "2027-01-01T13:48:58.020520+00:00",
+      "detail": {
+        "checked_at": "2027-01-01T13:48:58.020520+00:00",
+        "dates": [],
+        "call": false,
+        "rolling": false,
+        "closed": false,
+        "fit": false,
+        "community": true,
+        "staff": false,
+        "preliminary": {
+          "caps": [],
+          "registered_charity_requirement": false,
+          "salary_or_core_exclusion": false,
+          "ireland_mention": false,
+          "governance_signals": {}
+        },
+        "restricted": false
+      },
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "solarcommunityfunds.ie:vantage renewables community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Official detail screened 2027-01-01",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Parkwind Oriel Wind Farm Community Benefit Funds",
+      "url": "https://www.communitybenefitfunds.ie/oriel/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "3d1df58f3b251375c7ce87eb",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:parkwind oriel wind farm community benefit funds",
+        "matched_programmes": [],
+        "deadline_signals": [],
+        "staff_signal": false,
+        "eligibility": "Community / nonprofit wording found; eligibility unverified",
+        "evidence": "Listing title only; details unverified",
+        "scope_note": "",
+        "evidence_url": ""
+      }
+    },
+    {
+      "title": "Statkraft Community Benefit Funds",
+      "url": "https://www.communitybenefitfunds.ie/statkraft/",
+      "source": "SECAD Partnership – Community Benefit Funds",
+      "source_id": "auto-secad-community-benefit-funds",
+      "kind": "link",
+      "source_ids": [
+        "auto-secad-community-benefit-funds"
+      ],
+      "first_seen": "2027-01-01T13:48:58.020520+00:00",
+      "last_seen": "2027-01-01T13:48:58.020520+00:00",
+      "lead_id": "779db44123294e2f57a6faf1",
+      "stale": true,
+      "detail_attempted_at": null,
+      "screen": {
+        "bucket": "watch",
+        "score": 0,
+        "reason": "No longer seen in latest scan; retained for audit.",
+        "group": "communitybenefitfunds.ie:statkraft community benefit funds",
+        "matched_programmes": [],
         "deadline_signals": [],
         "staff_signal": false,
         "eligibility": "Community / nonprofit wording found; eligibility unverified",
@@ -4704,153 +4710,155 @@
     "detail_limit": 24
   },
   "source_scan_history": {
-    "rbms": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-news": "2027-01-01T13:48:58.020520+00:00",
-    "meath": "2027-01-01T13:48:58.020520+00:00",
-    "fingal": "2027-01-01T13:48:58.020520+00:00",
-    "npws": "2027-01-01T13:48:58.020520+00:00",
-    "ifi": "2027-01-01T13:48:58.020520+00:00",
-    "heritage": "2027-01-01T13:48:58.020520+00:00",
-    "cfi": "2027-01-01T13:48:58.020520+00:00",
-    "leader": "2027-01-01T13:48:58.020520+00:00",
-    "ireland-funds": "2027-01-01T13:48:58.020520+00:00",
-    "patagonia": "2027-01-01T13:48:58.020520+00:00",
-    "meath-leaf": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-leaf": "2027-01-01T13:48:58.020520+00:00",
-    "meath-climate": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-climate": "2027-01-01T13:48:58.020520+00:00",
-    "cfi-biodiversity": "2027-01-01T13:48:58.020520+00:00",
-    "heritage-core": "2027-01-01T13:48:58.020520+00:00",
-    "rivers-trust": "2027-01-01T13:48:58.020520+00:00",
-    "life": "2027-01-01T13:48:58.020520+00:00",
-    "bim-flag-ne-2027": "2027-01-01T13:48:58.020520+00:00",
-    "npws-natura-2026": "2027-01-01T13:48:58.020520+00:00",
-    "changex-servicenow-2026": "2027-01-01T13:48:58.020520+00:00",
-    "leader-dublin": "2027-01-01T13:48:58.020520+00:00",
-    "ri-discover-2026": "2027-01-01T13:48:58.020520+00:00",
-    "ri-science-week-2026": "2027-01-01T13:48:58.020520+00:00",
-    "epa-sponsorship-2027": "2027-01-01T13:48:58.020520+00:00",
-    "clean-coasts-2026": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-water-heritage-2026": "2027-01-01T13:48:58.020520+00:00",
-    "meath-community-2026": "2027-01-01T13:48:58.020520+00:00",
-    "life-nature-2026": "2027-01-01T13:48:58.020520+00:00",
-    "npws-lbaf": "2027-01-01T13:48:58.020520+00:00",
-    "erasmus-ka210-2027": "2027-01-01T13:48:58.020520+00:00",
-    "ien-core": "2027-01-01T13:48:58.020520+00:00",
-    "epa-research-2026": "2027-01-01T13:48:58.020520+00:00",
-    "meath-ppn": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-ppn": "2027-01-01T13:48:58.020520+00:00",
-    "wheel-funding": "2027-01-01T13:48:58.020520+00:00",
-    "wheel-access-europe": "2027-01-01T13:48:58.020520+00:00",
-    "seai-cbf": "2027-01-01T13:48:58.020520+00:00",
-    "seai-register": "2027-01-01T13:48:58.020520+00:00",
-    "eirgrid-emnd": "2027-01-01T13:48:58.020520+00:00",
-    "esb-cbf": "2027-01-01T13:48:58.020520+00:00",
-    "gsi": "2027-01-01T13:48:58.020520+00:00",
-    "heritage-steward": "2027-01-01T13:48:58.020520+00:00",
-    "boyne-trust": "2027-01-01T13:48:58.020520+00:00",
-    "uk-accounts": "2027-01-01T13:48:58.020520+00:00",
-    "uk-all-ireland": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-awards-26": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-awards-25": "2027-01-01T13:48:58.020520+00:00",
-    "boyne-water-stewardship": "2027-01-01T13:48:58.020520+00:00",
-    "ifi-news": "2027-01-01T13:48:58.020520+00:00",
-    "npws-peatlands": "2027-01-01T13:48:58.020520+00:00",
-    "auto-eoca-grants": "2027-01-01T13:48:58.020520+00:00",
-    "auto-lush-charity-pot": "2027-01-01T13:48:58.020520+00:00",
-    "auto-open-rivers-programme": "2026-12-31T13:16:47.258871+00:00",
+    "rbms": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-news": "2027-01-02T12:25:21.210542+00:00",
+    "meath": "2027-01-02T12:25:21.210542+00:00",
+    "fingal": "2027-01-02T12:25:21.210542+00:00",
+    "npws": "2027-01-02T12:25:21.210542+00:00",
+    "ifi": "2027-01-02T12:25:21.210542+00:00",
+    "heritage": "2027-01-02T12:25:21.210542+00:00",
+    "cfi": "2027-01-02T12:25:21.210542+00:00",
+    "leader": "2027-01-02T12:25:21.210542+00:00",
+    "ireland-funds": "2027-01-02T12:25:21.210542+00:00",
+    "patagonia": "2027-01-02T12:25:21.210542+00:00",
+    "meath-leaf": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-leaf": "2027-01-02T12:25:21.210542+00:00",
+    "meath-climate": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-climate": "2027-01-02T12:25:21.210542+00:00",
+    "cfi-biodiversity": "2027-01-02T12:25:21.210542+00:00",
+    "heritage-core": "2027-01-02T12:25:21.210542+00:00",
+    "rivers-trust": "2027-01-02T12:25:21.210542+00:00",
+    "life": "2027-01-02T12:25:21.210542+00:00",
+    "bim-flag-ne-2027": "2027-01-02T12:25:21.210542+00:00",
+    "npws-natura-2026": "2027-01-02T12:25:21.210542+00:00",
+    "changex-servicenow-2026": "2027-01-02T12:25:21.210542+00:00",
+    "leader-dublin": "2027-01-02T12:25:21.210542+00:00",
+    "ri-discover-2026": "2027-01-02T12:25:21.210542+00:00",
+    "ri-science-week-2026": "2027-01-02T12:25:21.210542+00:00",
+    "epa-sponsorship-2027": "2027-01-02T12:25:21.210542+00:00",
+    "clean-coasts-2026": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-water-heritage-2026": "2027-01-02T12:25:21.210542+00:00",
+    "meath-community-2026": "2027-01-02T12:25:21.210542+00:00",
+    "life-nature-2026": "2027-01-02T12:25:21.210542+00:00",
+    "npws-lbaf": "2027-01-02T12:25:21.210542+00:00",
+    "erasmus-ka210-2027": "2027-01-02T12:25:21.210542+00:00",
+    "ien-core": "2027-01-02T12:25:21.210542+00:00",
+    "epa-research-2026": "2027-01-02T12:25:21.210542+00:00",
+    "meath-ppn": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-ppn": "2027-01-02T12:25:21.210542+00:00",
+    "wheel-funding": "2027-01-02T12:25:21.210542+00:00",
+    "wheel-access-europe": "2027-01-02T12:25:21.210542+00:00",
+    "seai-cbf": "2027-01-02T12:25:21.210542+00:00",
+    "seai-register": "2027-01-02T12:25:21.210542+00:00",
+    "eirgrid-emnd": "2027-01-02T12:25:21.210542+00:00",
+    "esb-cbf": "2027-01-02T12:25:21.210542+00:00",
+    "gsi": "2027-01-02T12:25:21.210542+00:00",
+    "heritage-steward": "2027-01-02T12:25:21.210542+00:00",
+    "boyne-trust": "2027-01-02T12:25:21.210542+00:00",
+    "uk-accounts": "2027-01-02T12:25:21.210542+00:00",
+    "uk-all-ireland": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-awards-26": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-awards-25": "2027-01-02T12:25:21.210542+00:00",
+    "boyne-water-stewardship": "2027-01-02T12:25:21.210542+00:00",
+    "ifi-news": "2027-01-02T12:25:21.210542+00:00",
+    "npws-peatlands": "2027-01-02T12:25:21.210542+00:00",
+    "auto-eoca-grants": "2027-01-02T12:25:21.210542+00:00",
+    "auto-lush-charity-pot": "2027-01-02T12:25:21.210542+00:00",
+    "auto-open-rivers-programme": "2027-01-02T12:25:21.210542+00:00",
     "auto-rethink-ireland-funds": "2027-01-01T13:48:58.020520+00:00",
-    "peer-maigue-projects": "2027-01-01T13:48:58.020520+00:00",
-    "peer-inishowen-nfm": "2027-01-01T13:48:58.020520+00:00",
-    "auto-eip-agriculture": "2027-01-01T13:48:58.020520+00:00",
-    "auto-cfi-newsroom": "2027-01-01T13:48:58.020520+00:00",
-    "auto-fingal-town-village-renewal": "2027-01-01T13:48:58.020520+00:00",
-    "auto-pollination-project": "2026-12-31T13:16:47.258871+00:00",
-    "auto-fingal-leader-implementing-partner": "2027-01-01T13:48:58.020520+00:00",
-    "auto-meta-community-action-grants": "2027-01-01T13:48:58.020520+00:00",
+    "peer-maigue-projects": "2027-01-02T12:25:21.210542+00:00",
+    "peer-inishowen-nfm": "2027-01-02T12:25:21.210542+00:00",
+    "auto-eip-agriculture": "2027-01-02T12:25:21.210542+00:00",
+    "auto-cfi-newsroom": "2027-01-02T12:25:21.210542+00:00",
+    "auto-fingal-town-village-renewal": "2027-01-02T12:25:21.210542+00:00",
+    "auto-pollination-project": "2027-01-02T12:25:21.210542+00:00",
+    "auto-fingal-leader-implementing-partner": "2027-01-02T12:25:21.210542+00:00",
+    "auto-meta-community-action-grants": "2027-01-02T12:25:21.210542+00:00",
     "auto-open-rivers-home": "2027-01-01T13:48:58.020520+00:00",
-    "auto-ssgt-grant-programmes": "2026-12-31T13:16:47.258871+00:00",
-    "auto-vantage-gillinstown-solar": "2026-12-31T13:16:47.258871+00:00",
+    "auto-ssgt-grant-programmes": "2027-01-02T12:25:21.210542+00:00",
+    "auto-vantage-gillinstown-solar": "2027-01-02T12:25:21.210542+00:00",
     "auto-pobal-community-services-programme": "2027-01-01T13:48:58.020520+00:00",
     "auto-rea-horizon-cluster6": "2027-01-01T13:48:58.020520+00:00",
-    "auto-secad-community-benefit-funds": "2027-01-01T13:48:58.020520+00:00"
+    "auto-secad-community-benefit-funds": "2027-01-01T13:48:58.020520+00:00",
+    "auto-free-rivers-fund": "2027-01-02T12:25:21.210542+00:00"
   },
   "source_last_success": {
-    "rbms": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-news": "2027-01-01T13:48:58.020520+00:00",
-    "meath": "2027-01-01T13:48:58.020520+00:00",
-    "fingal": "2027-01-01T13:48:58.020520+00:00",
-    "npws": "2027-01-01T13:48:58.020520+00:00",
-    "ifi": "2027-01-01T13:48:58.020520+00:00",
-    "heritage": "2027-01-01T13:48:58.020520+00:00",
-    "cfi": "2027-01-01T13:48:58.020520+00:00",
-    "leader": "2027-01-01T13:48:58.020520+00:00",
-    "ireland-funds": "2027-01-01T13:48:58.020520+00:00",
-    "patagonia": "2027-01-01T13:48:58.020520+00:00",
-    "meath-leaf": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-leaf": "2027-01-01T13:48:58.020520+00:00",
-    "meath-climate": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-climate": "2027-01-01T13:48:58.020520+00:00",
-    "heritage-core": "2027-01-01T13:48:58.020520+00:00",
-    "rivers-trust": "2027-01-01T13:48:58.020520+00:00",
-    "life": "2027-01-01T13:48:58.020520+00:00",
-    "bim-flag-ne-2027": "2027-01-01T13:48:58.020520+00:00",
-    "npws-natura-2026": "2027-01-01T13:48:58.020520+00:00",
-    "changex-servicenow-2026": "2027-01-01T13:48:58.020520+00:00",
-    "leader-dublin": "2027-01-01T13:48:58.020520+00:00",
-    "ri-discover-2026": "2027-01-01T13:48:58.020520+00:00",
-    "ri-science-week-2026": "2027-01-01T13:48:58.020520+00:00",
-    "epa-sponsorship-2027": "2027-01-01T13:48:58.020520+00:00",
-    "clean-coasts-2026": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-water-heritage-2026": "2027-01-01T13:48:58.020520+00:00",
-    "meath-community-2026": "2027-01-01T13:48:58.020520+00:00",
-    "life-nature-2026": "2027-01-01T13:48:58.020520+00:00",
-    "npws-lbaf": "2027-01-01T13:48:58.020520+00:00",
-    "erasmus-ka210-2027": "2027-01-01T13:48:58.020520+00:00",
-    "ien-core": "2027-01-01T13:48:58.020520+00:00",
-    "epa-research-2026": "2027-01-01T13:48:58.020520+00:00",
-    "fingal-ppn": "2027-01-01T13:48:58.020520+00:00",
-    "wheel-funding": "2027-01-01T13:48:58.020520+00:00",
-    "wheel-access-europe": "2027-01-01T13:48:58.020520+00:00",
-    "eirgrid-emnd": "2027-01-01T13:48:58.020520+00:00",
-    "esb-cbf": "2027-01-01T13:48:58.020520+00:00",
-    "heritage-steward": "2027-01-01T13:48:58.020520+00:00",
-    "boyne-trust": "2027-01-01T13:48:58.020520+00:00",
-    "uk-accounts": "2027-01-01T13:48:58.020520+00:00",
-    "uk-all-ireland": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-awards-26": "2027-01-01T13:48:58.020520+00:00",
-    "rbms-awards-25": "2027-01-01T13:48:58.020520+00:00",
-    "boyne-water-stewardship": "2027-01-01T13:48:58.020520+00:00",
-    "ifi-news": "2027-01-01T13:48:58.020520+00:00",
-    "npws-peatlands": "2027-01-01T13:48:58.020520+00:00",
+    "rbms": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-news": "2027-01-02T12:25:21.210542+00:00",
+    "meath": "2027-01-02T12:25:21.210542+00:00",
+    "fingal": "2027-01-02T12:25:21.210542+00:00",
+    "npws": "2027-01-02T12:25:21.210542+00:00",
+    "ifi": "2027-01-02T12:25:21.210542+00:00",
+    "heritage": "2027-01-02T12:25:21.210542+00:00",
+    "cfi": "2027-01-02T12:25:21.210542+00:00",
+    "leader": "2027-01-02T12:25:21.210542+00:00",
+    "ireland-funds": "2027-01-02T12:25:21.210542+00:00",
+    "patagonia": "2027-01-02T12:25:21.210542+00:00",
+    "meath-leaf": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-leaf": "2027-01-02T12:25:21.210542+00:00",
+    "meath-climate": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-climate": "2027-01-02T12:25:21.210542+00:00",
+    "heritage-core": "2027-01-02T12:25:21.210542+00:00",
+    "rivers-trust": "2027-01-02T12:25:21.210542+00:00",
+    "life": "2027-01-02T12:25:21.210542+00:00",
+    "bim-flag-ne-2027": "2027-01-02T12:25:21.210542+00:00",
+    "npws-natura-2026": "2027-01-02T12:25:21.210542+00:00",
+    "changex-servicenow-2026": "2027-01-02T12:25:21.210542+00:00",
+    "leader-dublin": "2027-01-02T12:25:21.210542+00:00",
+    "ri-discover-2026": "2027-01-02T12:25:21.210542+00:00",
+    "ri-science-week-2026": "2027-01-02T12:25:21.210542+00:00",
+    "epa-sponsorship-2027": "2027-01-02T12:25:21.210542+00:00",
+    "clean-coasts-2026": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-water-heritage-2026": "2027-01-02T12:25:21.210542+00:00",
+    "meath-community-2026": "2027-01-02T12:25:21.210542+00:00",
+    "life-nature-2026": "2027-01-02T12:25:21.210542+00:00",
+    "npws-lbaf": "2027-01-02T12:25:21.210542+00:00",
+    "erasmus-ka210-2027": "2027-01-02T12:25:21.210542+00:00",
+    "ien-core": "2027-01-02T12:25:21.210542+00:00",
+    "epa-research-2026": "2027-01-02T12:25:21.210542+00:00",
+    "fingal-ppn": "2027-01-02T12:25:21.210542+00:00",
+    "wheel-funding": "2027-01-02T12:25:21.210542+00:00",
+    "wheel-access-europe": "2027-01-02T12:25:21.210542+00:00",
+    "eirgrid-emnd": "2027-01-02T12:25:21.210542+00:00",
+    "esb-cbf": "2027-01-02T12:25:21.210542+00:00",
+    "heritage-steward": "2027-01-02T12:25:21.210542+00:00",
+    "boyne-trust": "2027-01-02T12:25:21.210542+00:00",
+    "uk-accounts": "2027-01-02T12:25:21.210542+00:00",
+    "uk-all-ireland": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-awards-26": "2027-01-02T12:25:21.210542+00:00",
+    "rbms-awards-25": "2027-01-02T12:25:21.210542+00:00",
+    "boyne-water-stewardship": "2027-01-02T12:25:21.210542+00:00",
+    "ifi-news": "2027-01-02T12:25:21.210542+00:00",
+    "npws-peatlands": "2027-01-02T12:25:21.210542+00:00",
     "auto-rethink-ireland-funds": "2027-01-01T13:48:58.020520+00:00",
-    "auto-eip-agriculture": "2027-01-01T13:48:58.020520+00:00",
+    "auto-eip-agriculture": "2027-01-02T12:25:21.210542+00:00",
     "gsi": "2026-12-31T13:16:47.258871+00:00",
-    "auto-cfi-newsroom": "2027-01-01T13:48:58.020520+00:00",
-    "auto-fingal-town-village-renewal": "2027-01-01T13:48:58.020520+00:00",
-    "auto-pollination-project": "2026-12-31T13:16:47.258871+00:00",
-    "auto-eoca-grants": "2027-01-01T13:48:58.020520+00:00",
-    "auto-fingal-leader-implementing-partner": "2027-01-01T13:48:58.020520+00:00",
-    "auto-meta-community-action-grants": "2027-01-01T13:48:58.020520+00:00",
-    "auto-ssgt-grant-programmes": "2026-12-31T13:16:47.258871+00:00",
+    "auto-cfi-newsroom": "2027-01-02T12:25:21.210542+00:00",
+    "auto-fingal-town-village-renewal": "2027-01-02T12:25:21.210542+00:00",
+    "auto-pollination-project": "2027-01-02T12:25:21.210542+00:00",
+    "auto-eoca-grants": "2027-01-02T12:25:21.210542+00:00",
+    "auto-fingal-leader-implementing-partner": "2027-01-02T12:25:21.210542+00:00",
+    "auto-meta-community-action-grants": "2027-01-02T12:25:21.210542+00:00",
+    "auto-ssgt-grant-programmes": "2027-01-02T12:25:21.210542+00:00",
     "auto-rea-horizon-cluster6": "2027-01-01T13:48:58.020520+00:00",
-    "auto-secad-community-benefit-funds": "2027-01-01T13:48:58.020520+00:00"
+    "auto-secad-community-benefit-funds": "2027-01-01T13:48:58.020520+00:00",
+    "auto-free-rivers-fund": "2027-01-02T12:25:21.210542+00:00"
   },
   "source_network": {
     "curated": 54,
-    "automatic": 16,
+    "automatic": 17,
     "scanned": 66,
     "rotation_budget": 12
   },
   "coverage": {
     "window_days": 7,
     "target_percent": 95,
-    "monitored": 70,
-    "successful": 59,
-    "percent": 84.3
+    "monitored": 71,
+    "successful": 60,
+    "percent": 84.5
   },
   "peer_register_audit": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "evidence_checked": "2026-12-23",
     "peers": 11,
     "awards": 29,
