@@ -128,6 +128,14 @@
       "reason": "Official 2027 calls on biodiversity, water, restoration and environmental monitoring, with February/April openings. Legal organisations may participate subject to capacity and topic criteria; most calls require multinational consortia. NDRT may be a catchment stakeholder/partner, not assumed lead applicant or direct salary recipient.",
       "checked": "2027-01-01",
       "added_at": "2027-01-01T08:57:46Z"
+    },
+    "auto-free-rivers-fund": {
+      "name": "Free Rivers Fund",
+      "url": "https://freerivers.org/apply/regular-grant/",
+      "evidence_url": "https://freerivers.org/apply/regular-grant/application-form/",
+      "reason": "Live official regular annual competitive grant for free-flowing river protection and barrier removal; registered/unregistered groups or individuals eligible. Indicative €1–2k project expense support; 2027 form closes 10 Jan. NDRT specific barrier or free-flow campaign needed; not general staffing or routine clean-ups.",
+      "checked": "2027-01-02",
+      "added_at": "2027-01-02T08:56:50Z"
     }
   },
   "programmes": {
@@ -1027,6 +1035,147 @@
         "source_url": "https://theriverstrust.org/our-work/working-with-business/our-water-stewardship-partners",
         "checked": "2027-01-01",
         "finding": "Corporate partnership overview and Boyne project evidence do not provide public application or award terms. Director remuneration constitution, unpaid-director requirement and separate director employment/consultancy rules all unverified; any NDRT funding arrangement requires specific agreement."
+      }
+    },
+    "cfi-biodiversity": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2027-01-02",
+      "next_review": "2027-02-15",
+      "programme_url": "https://www.communityfoundation.ie/apply-for-funding/",
+      "source_url": "https://www.communityfoundation.ie/apply-for-funding/",
+      "reason": "Current CFI open-grants page has no new Biodiversity Fund round; 2026 CBAP guidelines explicitly describe annual competition with decisions January 2027 for 2026 submissions. Keep next-round entry on watch; 2026 separate record retained. No future cap, terms or deadline announced.",
+      "call_status": "watch",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.communityfoundation.ie/apply-for-funding/",
+        "checked": "2027-01-02",
+        "finding": "The next-round criteria are not published on CFI's current open-grants page. Historical 2026 criteria at https://www.communityfoundation.ie/wp-content/uploads/Biodiversity-Fund-2026-Developing-a-CBAP-Criteria.pdf concern that round only; no verified constitutional remuneration, unpaid-director or separate operational-pay rules for the next round."
+      }
+    },
+    "meath-leaf": {
+      "state": "uncertain",
+      "basis": "official_round_closed_future_unconfirmed",
+      "checked": "2027-01-02",
+      "next_review": "2027-01-16",
+      "programme_url": "https://www.meath.ie/council/council-services/climate-action/climate-action-programmes-and-initiatives/local-environmental-action-fund-leaf",
+      "source_url": "https://www.meath.ie/council/council-services/climate-action/climate-action-programmes-and-initiatives/local-environmental-action-fund-leaf",
+      "reason": "2026 council call closed 24 July 16:00; project completion 10 Nov and report 20 Nov 2026. Historic €1k–€25k, local PPN and collaboration/exception, verified receipts before payment. Official IPB 28 Apr 2026 launch was a centenary initiative; no Meath next round or definitive termination identified. Council page indexed but direct retrieval and linked Word guidance unavailable; no new window inferred.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.meath.ie/council/council-services/climate-action/climate-action-programmes-and-initiatives/local-environmental-action-fund-leaf",
+        "checked": "2027-01-02",
+        "finding": "2026 council page (indexed official text, direct retrieval failed) states PPN registration and community-based voluntary applicant criteria, not explicit director pay terms. Linked 2026 guidance/application Word files not retrieved; next-round criteria absent. All three governance questions unknown; do not infer from volunteer group wording."
+      }
+    },
+    "fingal-leaf-2026": {
+      "state": "uncertain",
+      "basis": "official_round_closed_future_unconfirmed",
+      "checked": "2027-01-02",
+      "next_review": "2027-01-16",
+      "programme_url": "https://www.fingal.ie/local-environment-action-fund-leaf",
+      "source_url": "https://www.fingal.ie/local-environment-action-fund-leaf",
+      "reason": "Council page marks 2026 closed; deadline 17 July 2026 16:30 and allocations posted (file dated 2 Jan 2027). €1k–€25k, Fingal PPN and regular environmental enhancement groups, council indemnity, possible advance. IPB 2026 centenary launch confirms national initiative, not future local recurrence or termination. No next-round dates verified.",
+      "call_status": "",
+      "windows": [],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.fingal.ie/local-environment-action-fund-leaf",
+        "checked": "2027-01-02",
+        "finding": "2026 Who Can Apply and Submission Requirements require eligible Fingal groups, PPN, core environmental enhancement activity and council indemnity. No affirmative director-pay constitution clause or unpaid-director requirement, nor distinct operational-pay provision found. Form closed; next-round criteria unknown."
+      }
+    },
+    "life-clima-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2027-01-02",
+      "next_review": "2027-02-15",
+      "programme_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2026/call-fiche_life-2026-sap-clima_en.pdf",
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2026/call-fiche_life-2026-sap-clima_en.pdf",
+      "reason": "LIFE-2026-SAP-CLIMA closed 22 Sep 2026 at 17:00 Brussels (16:00 Ireland), opened 21 Apr. Climate adaptation topic €28m pot, indicative €1–5m project budget and 60% rate. 2025–27 work programme and previous 2025 call referenced; next distinct call not assumed. Employees/direct contracts and 7% eligible indirect costs under 2026 rules; high effort, substantial cofinance, partner route preferred. Results March 2027.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-09-22",
+          "time": "16:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2026/call-fiche_life-2026-sap-clima_en.pdf",
+        "checked": "2027-01-02",
+        "finding": "2026 call document sections 6–7 (pp.37–40) allows eligible-country public/private legal entities, capacity validation; sections 10 (pp.44–46) includes employee/direct contract costs, volunteers, 7% eligible indirect costs. No explicit constitution prohibition, unpaid-director requirement or special permission for separately paid director work identified. Grant Agreement and conflicts/eligibility rules apply; ask CINEA."
+      }
+    },
+    "life-nature-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2027-01-02",
+      "next_review": "2027-02-15",
+      "programme_url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/standard-action-projects-saps-nature-and-biodiversity-nature-1_en",
+      "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2026/call-fiche_life-2026-sap-nat_en.pdf",
+      "reason": "Official LIFE-2026-SAP-NAT-NATURE closed 22 Sep 2026 17:00 CEST (16:00 Ireland); opened 21 Apr. €166m topic pot; indicative €2–13m projects, up to 60% or higher for defined categories. Restoration of river connectivity/floodplains expressly relevant. 2026 call allows eligible project personnel, 7% eligible indirect costs, no financial support to third parties; no unrestricted core funding. Next distinct round not confirmed; seek experienced partner.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-09-22",
+          "time": "16:00"
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2026/call-fiche_life-2026-sap-nat_en.pdf",
+        "checked": "2027-01-02",
+        "finding": "2026 full call document eligibility section 6 (p.31 onward) accepts eligible-country legal public/private bodies; section 10 (pp.39–41) states personnel/direct contract and indirect-cost categories. No affirmative constitutional director-pay ban or unpaid-director condition, and distinct director operational employment/consultancy not expressly settled. Ask CINEA; NDRT arrangements unverified."
+      }
+    },
+    "meath-community-2026": {
+      "state": "recurring",
+      "basis": "official_recurring",
+      "checked": "2027-01-02",
+      "next_review": "2027-01-23",
+      "programme_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-grant-scheme",
+      "source_url": "https://www.meath.ie/system/files/media/file-uploads/2026-04/Item%206.1%20Management%20Report%20%28April%202026%29_Website_0.pdf",
+      "reason": "Council April 2026 management report confirms closure 13 March 2026; no hour verified. Official scheme page is closed, lists historic annual recipients 2017–26; categories resident associations, Tidy Towns, social inclusion, recreation/sport, festivals/events. No 2027 window or NDRT-specific category/cap confirmed. Council 2026 form/guidelines PDF link inaccessible; enquire about appropriate event category.",
+      "call_status": "closed",
+      "windows": [
+        {
+          "date": "2026-03-13",
+          "time": ""
+        }
+      ],
+      "retirement_evidence": "",
+      "successor_url": "",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://www.meath.ie/council/council-services/community/community-grants-and-initiatives/community-grant-scheme",
+        "checked": "2027-01-02",
+        "finding": "Official 2026 scheme page lists community categories but does not state director remuneration conditions; linked application/guidelines PDF could not be retrieved. No evidence for next-round constitution prohibition, unpaid-director rule or separate operational-pay treatment. Ask Community Department."
       }
     }
   },
