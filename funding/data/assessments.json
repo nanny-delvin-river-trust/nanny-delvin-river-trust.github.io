@@ -668,6 +668,124 @@
         "checked": "2026-12-30",
         "finding": "Phase 3 announcement has no eligibility handbook or director remuneration clauses. All three governance questions unknown; do not carry Phase 2 criteria forward. NDRT constitution and remuneration unverified."
       }
+    },
+    "d3f61617a6606ebf926e49d962": {
+      "title": "Free Rivers Fund · Regular Grant 2027",
+      "lead_url": "https://freerivers.org/apply/regular-grant/",
+      "source_url": "https://freerivers.org/apply/regular-grant/",
+      "checked": "2027-01-02",
+      "added_at": "2027-01-02T08:53:57Z",
+      "assessed_at": "2027-01-02T08:53:57Z",
+      "programme_id": "",
+      "call_status": "open",
+      "funder": "Free Rivers Fund",
+      "decision": "conditional",
+      "eligibility": "Irish CLG can apply: individuals, groups and registered organisations welcome, without requiring charitable/nonprofit registration. Conditional on a specific credible free-flowing river campaign or barrier-removal plan; generic water-quality, clean-up or biodiversity work is not sufficient. No qualifying NDRT barrier/site, permissions, budget, bank arrangements or other conditions verified.",
+      "criteria": [
+        {
+          "label": "Applicant / charity",
+          "status": "yes",
+          "finding": "Individuals, unregistered groups and registered organisations explicitly accepted; charity registration not required.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Geography",
+          "status": "yes",
+          "finding": "Form offers Europe and country; no Ireland exclusion. Africa applications cannot currently be processed.",
+          "source_url": "https://freerivers.org/apply/regular-grant/application-form/"
+        },
+        {
+          "label": "Activity",
+          "status": "conditional",
+          "finding": "A clear plan or ongoing campaign to restore or protect free-flowing rivers is required; removing barriers to sediment/fish migration or preventing new dams/hydropower are examples.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Exclusions",
+          "status": "yes",
+          "finding": "Routine clean-ups, general research, general renaturalisation/reforestation and work unrelated to free-flowing rivers are excluded.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Award amount",
+          "status": "yes",
+          "finding": "Usual individual award €1,000–€2,000; no explicit hard ceiling. Total funding depends on donations and eligible bids; no fixed programme pot published.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Funding mechanism",
+          "status": "conditional",
+          "finding": "Funder pays approved invoices in its own name or reimburses documented expenses; reimbursement/travel needs a bank account; transaction fees deducted. Not an unrestricted cash transfer.",
+          "source_url": "https://freerivers.org/wp-content/uploads/2021/04/info_for_applicants_and_grantees_v21.pdf"
+        },
+        {
+          "label": "Match",
+          "status": "unknown",
+          "finding": "No cash-match rule stated in the requirements, funding sheet or application form. Confirm if project-specific conditions apply.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Eligible expenses",
+          "status": "yes",
+          "finding": "Campaign-related legal fees, targeted research equipment, photography/film, travel and external services have been funded. No express salary or general core-cost rule.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        },
+        {
+          "label": "Application / reporting",
+          "status": "conditional",
+          "finding": "Short online form asks for location, threat, goals, steps, approximate costs and activity to date; asks for one brief photo/update; invoice/receipt evidence needed.",
+          "source_url": "https://freerivers.org/apply/regular-grant/application-form/"
+        },
+        {
+          "label": "Window",
+          "status": "yes",
+          "finding": "2027 application form explicitly closes 10 January 2027; time and time zone not published. Annual round begins 1 November; selection by end of January.",
+          "source_url": "https://freerivers.org/apply/regular-grant/application-form/"
+        },
+        {
+          "label": "Permissions / capacity",
+          "status": "unknown",
+          "finding": "No general permission/insurance/tax clearance threshold published; actual landowner/authority consent or other permissions for field/restoration work remain unverified.",
+          "source_url": "https://freerivers.org/apply/regular-grant/"
+        }
+      ],
+      "amount": "Typical individual grant €1,000–€2,000 of eligible project bills/expenses; not an expressly stated maximum. No fixed total pot: donation and eligible-applicant dependent.",
+      "deadline": "2027-01-10",
+      "deadline_time": "",
+      "scope": "Grassroots campaigns and interventions specifically preserving/restoring natural river flow, including barrier removal/prevention of new obstructions. Clean-ups, general research, general renaturalisation and reforestation expressly excluded. No generic water-quality or ongoing Trust salary promise.",
+      "coverage": {
+        "admin": {
+          "status": "unknown",
+          "finding": "Project expenses only; no express allowance for general administrator salary or unrestricted administration."
+        },
+        "project_staff": {
+          "status": "unknown",
+          "finding": "External project services (e.g. invoiced filmmaker/legal fees) evidenced; employment/payroll or paid Trust project staff not expressly confirmed."
+        },
+        "project_admin": {
+          "status": "conditional",
+          "finding": "Specific campaign-related approved documented bills may be payable; confirm administrative line items with funder. No overhead rate published."
+        },
+        "running": {
+          "status": "unknown",
+          "finding": "Fund reimburses or pays project-related bills; unrestricted ongoing Trust running costs not established."
+        }
+      },
+      "objective": "restoration",
+      "priority": "Medium",
+      "effort": "Low application burden: short form, campaign plan and approximate budget; reimbursement or invoices and one short progress update. Very near deadline; fieldwork permissions and any cash-flow need separate verification.",
+      "project_idea": "Possible targeted non-invasive barrier documentation and community outreach on a specific Nanny or Delvin obstruction, with a credible pathway to restore passage/flow. Only if the Board identifies a real relevant barrier and approved activity; not a general survey or clean-up.",
+      "action": "Identify one specific barrier or free-flow threat now and confirm eligible project expenses (and payment method) with the funder before the 10 January cutoff.",
+      "contact": "mail@freerivers.org",
+      "evidence_note": "2 Jan 2027: live official Regular Grant requirements and 2027 online application form inspected; linked one-page applicant/grantee payment PDF read from indexed official text (direct web retrieval unavailable). Form is live, explicitly states 10 January; hour/time zone unconfirmed. No application submitted. No NDRT governance, finances, staffing, membership, insurance, project permissions, partner or match assumed.",
+      "governance": {
+        "constitution_prohibition": "unknown",
+        "unpaid_directors": "unknown",
+        "director_operational_pay": "unknown",
+        "source_url": "https://freerivers.org/apply/regular-grant/",
+        "checked": "2027-01-02",
+        "finding": "Requirements and 2027 application form expressly allow individuals and unregistered groups, without requiring nonprofit registration. No explicit constitutional director-remuneration clause, unpaid-director condition or director-specific permission/restriction on operational work or consultancy for an incorporated applicant. Linked payment sheet covers invoiced services, not director pay approval. Ask funder if proposed."
+      }
     }
   }
 }
